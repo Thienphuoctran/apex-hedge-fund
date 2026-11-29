@@ -1,7 +1,7 @@
 {
   "report_title": "Apex Master CIO Final Investment Decision & Execution Blotter",
-  "generated_at_utc": "2026-11-29T04:10:48.407612+00:00",
-  "trading_date": "2026-11-29",
+  "generated_at_utc": "2026-11-29T22:45:55.930264+00:00",
+  "trading_date": "2026-11-30",
   "cio_desk_verdict": "ĐANG NẮM GIỮ 2 MÃ CỔ PHIẾU — GIÁM SÁT STOP 2XATR & TP1/TP2",
   "active_market_regime": {
     "as_of_date": "2026-11-20",
@@ -1023,17 +1023,17 @@
     "timestamp": "2026-11-26 18:26:26 UTC"
   },
   "temporal_context": {
-    "timestamp_iso": "2026-11-29T11:10:48.406177",
-    "date_str": "2026-11-29",
-    "date_vn": "29/11/2026",
-    "time_vn": "11:10:48",
-    "weekday_index": 6,
-    "weekday_vn": "Chủ Nhật",
-    "full_time_label_vn": "11:10:48 Chủ Nhật, ngày 29/11/2026",
-    "market_phase": "WEEKEND_CLOSED",
-    "market_phase_vn": "Nghỉ cuối tuần (Chủ Nhật) — Sàn HOSE/HNX đóng cửa, 0% rủi ro biến động",
+    "timestamp_iso": "2026-11-30T05:45:55.929370",
+    "date_str": "2026-11-30",
+    "date_vn": "30/11/2026",
+    "time_vn": "05:45:55",
+    "weekday_index": 0,
+    "weekday_vn": "Thứ Hai",
+    "full_time_label_vn": "05:45:55 Thứ Hai, ngày 30/11/2026",
+    "market_phase": "PRE_MARKET_PREPARATION",
+    "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Hai) — Chuẩn bị kế hoạch tác chiến",
     "is_trading_hours": false,
-    "next_session_note": "Phiên giao dịch tiếp theo mở cửa lúc 09:00 sáng Thứ Hai."
+    "next_session_note": "Đợi qua 09:15 (sau ATO) để quan sát cung cầu thực chất."
   },
   "completed_orders_history": [],
   "next_round_watchlist": []
