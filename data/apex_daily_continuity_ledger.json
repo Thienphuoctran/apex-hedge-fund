@@ -3,7 +3,7 @@
   "account_id": "105C307855",
   "chairman": "Trần Quốc Thiên Phước",
   "created_at": "2026-11-07 16:06:36",
-  "last_updated": "2026-11-29 05:32:39",
+  "last_updated": "2026-11-29 11:10:48",
   "historical_campaigns_completed": [
     {
       "campaign_id": "CAMPAIGN-VN-ROUND-01",
@@ -3341,7 +3341,7 @@
     },
     "2026-11-29": {
       "session_date": "2026-11-29",
-      "recorded_at": "2026-11-29 05:32:39",
+      "recorded_at": "2026-11-29 11:10:48",
       "total_stocks_scanned": 145,
       "total_sectors_scanned": 18,
       "market_breadth": {
@@ -3703,8 +3703,8 @@
   },
   "active_council_resolutions": {
     "resolution_id": "APEX-COUNCIL-11DEPT-ADAPTIVE-2026-11-29",
-    "generated_at": "05:32:16 Chủ Nhật, ngày 29/11/2026",
-    "execution_time_seconds": 23.33,
+    "generated_at": "11:10:30 Chủ Nhật, ngày 29/11/2026",
+    "execution_time_seconds": 17.54,
     "account_id": "105C307855",
     "account_cash_vnd": 15541117.0,
     "account_nav_vnd": 20051117.0,
@@ -4132,8 +4132,8 @@
     },
     "previous_session_continuity": {
       "has_previous_memory": true,
-      "last_session_date": "2026-11-28",
-      "what_we_did_last_session": "Phiên 2026-11-28: Hệ thống đã quét toàn diện 145 cổ phiếu thuộc 18 nhóm ngành trên 3 sàn HOSE/HNX/UPCoM. 10 Phòng ban đã họp tranh biện trực tiếp, loại bỏ thói quen chỉ nhìn vào 4 mã cũ (hạ bậc FPT do RS=18 gãy MA20, hạ bậc DGC do RS=22 yếu, loại MWG/FRT khỏi danh mục mua trực tiếp do 1 lô 100 CP chiếm >35% vốn 20M). Đã tuyển chọn bộ Tầm ngắm Vòng 2 đa ngành có RS 81-96 và BCTC hạng AAA/AA vừa khít quy mô vốn 20.16 triệu VNĐ.",
+      "last_session_date": "2026-11-29",
+      "what_we_did_last_session": "Phiên 2026-11-29: Hệ thống đã quét toàn diện 145 cổ phiếu thuộc 18 nhóm ngành trên 3 sàn HOSE/HNX/UPCoM. 10 Phòng ban đã họp tranh biện trực tiếp, loại bỏ thói quen chỉ nhìn vào 4 mã cũ (hạ bậc FPT do RS=18 gãy MA20, hạ bậc DGC do RS=22 yếu, loại MWG/FRT khỏi danh mục mua trực tiếp do 1 lô 100 CP chiếm >35% vốn 20M). Đã tuyển chọn bộ Tầm ngắm Vòng 2 đa ngành có RS 81-96 và BCTC hạng AAA/AA vừa khít quy mô vốn 20.16 triệu VNĐ.",
       "priority_watchlist": [
         {
           "code": "NT2",
@@ -4758,7 +4758,7 @@
   },
   "handover_briefing_for_next_session": {
     "generated_from_session": "2026-11-29",
-    "generated_at": "2026-11-29 05:32:39",
+    "generated_at": "2026-11-29 11:10:48",
     "account_cash_vnd": 15541117.0,
     "portfolio_status": "ACTIVE_HOLDINGS_FRIDAY_LIQUIDATION_PLANNED",
     "what_we_did_last_session": "Phiên 2026-11-29: Hệ thống đã quét toàn diện 145 cổ phiếu thuộc 18 nhóm ngành trên 3 sàn HOSE/HNX/UPCoM. 10 Phòng ban đã họp tranh biện trực tiếp, loại bỏ thói quen chỉ nhìn vào 4 mã cũ (hạ bậc FPT do RS=18 gãy MA20, hạ bậc DGC do RS=22 yếu, loại MWG/FRT khỏi danh mục mua trực tiếp do 1 lô 100 CP chiếm >35% vốn 20M). Đã tuyển chọn bộ Tầm ngắm Vòng 2 đa ngành có RS 81-96 và BCTC hạng AAA/AA vừa khít quy mô vốn 20.16 triệu VNĐ.",

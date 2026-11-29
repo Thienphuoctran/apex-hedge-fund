@@ -170,7 +170,7 @@
     }
   ],
   "tactical_regime": "HOLDING_WITH_RISK_PARITY_STOP",
-  "last_updated": "2026-11-29 05:32:39",
+  "last_updated": "2026-11-29 11:10:48",
   "tcbs_mcp_url": "https://mcp.tcbs.com.vn/mcp/tcinvest/",
   "current_campaign_phase": "ACTIVE_CAMPAIGN_HOLDING",
   "initial_capital_vnd": 20000000.0,
@@ -318,13 +318,13 @@
     }
   ],
   "temporal_context": {
-    "timestamp_iso": "2026-11-29T05:32:39.795136",
+    "timestamp_iso": "2026-11-29T11:10:48.406177",
     "date_str": "2026-11-29",
     "date_vn": "29/11/2026",
-    "time_vn": "05:32:39",
+    "time_vn": "11:10:48",
     "weekday_index": 6,
     "weekday_vn": "Chủ Nhật",
-    "full_time_label_vn": "05:32:39 Chủ Nhật, ngày 29/11/2026",
+    "full_time_label_vn": "11:10:48 Chủ Nhật, ngày 29/11/2026",
     "market_phase": "WEEKEND_CLOSED",
     "market_phase_vn": "Nghỉ cuối tuần (Chủ Nhật) — Sàn HOSE/HNX đóng cửa, 0% rủi ro biến động",
     "is_trading_hours": false,
