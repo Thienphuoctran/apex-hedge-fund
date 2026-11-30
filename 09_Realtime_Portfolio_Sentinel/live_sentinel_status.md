@@ -1,13 +1,13 @@
 # BẢNG GIÁM SÁT THỜI GIAN THỰC 2 ĐẦU & RADAR SĂN SÓNG 24/7 (PALMER & VICTOR SENTINEL)
-*Cập nhật gần nhất*: `2026-11-30 05:45:58`  
+*Cập nhật gần nhất*: `2026-11-30 11:44:39`  
 *Trạng thái hệ thống*: **`✅ TOÀN BỘ 9 PHÒNG BAN TRỰC CHIẾN 24/7 ỔN ĐỊNH`**  
 *Tổng số mã đang bảo vệ 2 đầu*: **`2 mã`** | *Radar Săn Sóng Mới*: **`8 mã VN + 6 mã Mỹ`**
 
 ## 1. Giám Sát Cổ Phiếu Đang Đầu Tư (Canh Chốt Lời TP1/TP2 & Canh Cắt Lỗ Stop 2xATR)
 | Mã CP | Thị Trường | Giá Hiện Tại | Biến Động | Ngưỡng Stop 2xATR | Cách Stop | Mục Tiêu TP1 | Cách TP1 | Vol Surge | Trạng Thái Tác Chiến |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **`TPB`** | VIETNAM | `12,100.00 VND` | `+0.83%` | `11,600.00 VND` | `+4.13%` | `13,350.00 VND` | `+10.33%` | `0.8x` | ✅ Đang canh 2 đầu |
-| **`HPG`** | VIETNAM | `19,900.00 VND` | `+1.53%` | `19,300.00 VND` | `+3.02%` | `22,300.00 VND` | `+12.06%` | `1.0x` | ✅ Đang canh 2 đầu |
+| **`TPB`** | VIETNAM | `12,150.00 VND` | `+0.41%` | `11,600.00 VND` | `+4.53%` | `13,350.00 VND` | `+9.88%` | `0.5x` | ✅ Đang canh 2 đầu |
+| **`HPG`** | VIETNAM | `20,000.00 VND` | `+0.50%` | `19,300.00 VND` | `+3.50%` | `22,300.00 VND` | `+11.50%` | `0.2x` | ✅ Đang canh 2 đầu |
 
 ## 2. Top Cơ Hội Sóng Mới Do Minh Quân & Alex Phát Hiện Thời Gian Thực
 | Chuyên Viên | Mã CP | Giá Hiện Tại | Tín Hiệu Sóng | Chất Lượng BCTC | Điểm Mua Chuẩn | Cắt Lỗ 2xATR | Chốt Lời TP1 |
