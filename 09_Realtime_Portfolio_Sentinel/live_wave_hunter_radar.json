@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 16:36:40",
+  "generated_at": "2026-11-30 18:27:51",
   "system_name": "Palmer Always-On Apex Sentinel & Realtime Wave Radar 24/7",
   "quality_guarantee": "100% BCTC Real Data • Zero Junk Stocks • OCF/LNST >= 1.0x • Beneish M Safe",
   "vn_total_scanned": 54,
@@ -319,67 +319,67 @@
     },
     {
       "market": "VIETNAM_CBTT",
-      "symbol": "VNM",
-      "form_or_type": "CO_TUC",
-      "date": "Fri, 27 Nov 26 1",
-      "headline": "Vinamilk thông báo tạm ứng cổ tức đợt 2 năm 2026 và kế hoạch tổ chức Đại hội đồng cổ đông bất thường",
-      "is_portfolio_holding": false
-    },
-    {
-      "market": "VIETNAM_CBTT",
-      "symbol": "GMD",
+      "symbol": "HCM",
       "form_or_type": "TIN_DOANH_NGHIEP",
-      "date": "Fri, 27 Nov 26 1",
-      "headline": "Khối ngoại bất ngờ mua ròng hơn 600 tỷ đồng trong ngày kỷ niệm 30 năm chứng khoán Việt Nam, cổ phiếu nào được “gom” mạnh nhất?",
+      "date": "Mon, 30 Nov 26 1",
+      "headline": "Không chỉ xây dựng 960 km metro, TP.HCM còn hướng tới thay đổi cách hàng triệu người dân sinh sống và làm việc quanh các ga TOD",
       "is_portfolio_holding": false
     },
     {
       "market": "VIETNAM_CBTT",
       "symbol": "HCM",
-      "form_or_type": "ESOP_PHAT_HANH",
-      "date": "Fri, 27 Nov 26 1",
-      "headline": "Vừa huy động 5.218 tỷ đồng trái phiếu với lãi suất lên tới 14,5%/năm, CII bất ngờ đổi phương án phân bổ vốn",
+      "form_or_type": "TIN_DOANH_NGHIEP",
+      "date": "Mon, 30 Nov 26 1",
+      "headline": "Phá dỡ tòa nhà 12 tầng mang tên người sáng lập Phú Mỹ Hưng sau hơn 20 năm, nhường chỗ cho tổ hợp 23 tầng gần 100.000 m2 sàn do công ty Nhật thiết kế",
       "is_portfolio_holding": false
     },
     {
       "market": "VIETNAM_CBTT",
-      "symbol": "SSI",
-      "form_or_type": "TIN_DOANH_NGHIEP",
-      "date": "Fri, 27 Nov 26 1",
-      "headline": "Ông Thomas Nguyễn: Chưa bao giờ tôi hào hứng với chứng khoán Việt Nam như lúc này",
-      "is_portfolio_holding": true
-    },
-    {
-      "market": "VIETNAM_CBTT",
-      "symbol": "PNJ",
-      "form_or_type": "TIN_DOANH_NGHIEP",
-      "date": "Fri, 27 Nov 26 1",
-      "headline": "Giá vàng hôm nay 27/11: PNJ tiếp tục mua vàng nhẫn thấp nhất thị trường",
+      "symbol": "CEO",
+      "form_or_type": "NGHI_QUYET_HDQT_DU_AN",
+      "date": "Mon, 30 Nov 26 1",
+      "headline": "Hai anh em trong một gia đình: Anh trai là Viện trưởng Viện Vật lý, em trai vừa được bổ nhiệm làm CEO Sunshine Group",
       "is_portfolio_holding": false
     },
     {
       "market": "VIETNAM_CBTT",
       "symbol": "FPT",
-      "form_or_type": "TIN_DOANH_NGHIEP",
-      "date": "Fri, 27 Nov 26 1",
-      "headline": "FPT muốn đưa taxi bay tốc độ 100km/h về Quảng Ninh, dự kiến thử nghiệm từ giữa năm 2027",
+      "form_or_type": "BCTC_KET_QUA_KINH_DOANH",
+      "date": "Mon, 30 Nov 26 1",
+      "headline": "Lợi nhuận tăng 10 lần, hãng chip Hàn Quốc xúc tiến xây nhà máy bán dẫn hơn 2.600 tỷ đồng cùng FPT",
       "is_portfolio_holding": true
     },
     {
       "market": "VIETNAM_CBTT",
-      "symbol": "BID,FPT,VCB",
+      "symbol": "CEO",
       "form_or_type": "TIN_DOANH_NGHIEP",
-      "date": "Fri, 27 Nov 26 0",
-      "headline": "Hiện tượng đáng chú ý tại FPT, VCB và BID sau phiên VN-Index giảm sâu gần 60 điểm",
-      "is_portfolio_holding": true
-    },
-    {
-      "market": "VIETNAM_CBTT",
-      "symbol": "CTD",
-      "form_or_type": "TIN_DOANH_NGHIEP",
-      "date": "Thu, 26 Nov 26 2",
-      "headline": "Chủ tịch Coteccons mua thành công cổ phiếu CTD như đăng ký",
+      "date": "Sun, 29 Nov 26 2",
+      "headline": "Ít ngày trước khi người thừa kế 37 tuổi đột ngột qua đời, gia tộc 11,7 tỷ USD đứng sau chuỗi GO! tại Việt Nam hé lộ khả năng trao quyền điều hành cho người ngoài",
       "is_portfolio_holding": false
+    },
+    {
+      "market": "VIETNAM_CBTT",
+      "symbol": "SAB",
+      "form_or_type": "BCTC_KET_QUA_KINH_DOANH",
+      "date": "Sun, 29 Nov 26 2",
+      "headline": "“Ông lớn” bia Sabeco (SAB) đối mặt áp lực kép từ thuế tiêu thụ đặc biệt và chi phí tăng cao",
+      "is_portfolio_holding": false
+    },
+    {
+      "market": "VIETNAM_CBTT",
+      "symbol": "MWG",
+      "form_or_type": "TIN_DOANH_NGHIEP",
+      "date": "Sun, 29 Nov 26 0",
+      "headline": "MWG bảo lãnh khoản vay cho Bách Hóa Xanh",
+      "is_portfolio_holding": true
+    },
+    {
+      "market": "VIETNAM_CBTT",
+      "symbol": "FPT",
+      "form_or_type": "TIN_DOANH_NGHIEP",
+      "date": "Sun, 29 Nov 26 0",
+      "headline": "FPT bắt tay đối tác Nhật Bản, đề xuất đưa phương tiện di chuyển như phim viễn tưởng đến Quảng Ninh",
+      "is_portfolio_holding": true
     }
   ],
   "departments_heartbeat": [
@@ -391,7 +391,7 @@
     {
       "dept": "Ban 2 (Global & VN) — Thẩm Định BCTC & Radar CBTT/SEC",
       "status": "🟢 ACTIVE 24/7",
-      "note": "Đã xác thực 54/54 BCTC VN, 383 hồ sơ SEC & 36 tin CBTT"
+      "note": "Đã xác thực 54/54 BCTC VN, 382 hồ sơ SEC & 42 tin CBTT"
     },
     {
       "dept": "Ban 3 (Global & VN) — Đọc Vị VSA & Sàng Lọc Wyckoff",
