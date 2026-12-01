@@ -1,0 +1,81 @@
+[
+  {
+    "id": "dir_2026-12-01_001",
+    "timestamp": "08:30:15",
+    "sender": "Minh Quân (Ban 7 VN)",
+    "role": "specialist",
+    "type": "morning_brief",
+    "content": "Kính trình Chủ tịch Trần Quốc Thiên Phước! Minh Quân đã kích hoạt Living War-Room V4.0 cho ngày 2026-12-01. Chế độ thị trường hiện tại: 🟡 HỒI PHỤC KỸ THUẬT / SPRING S3 (DƯỚI MA20 — THĂM DÒ CÓ CHỌN LỌC). Kỷ luật bất biến: KHÔNG ĐUA LỆNH ATO, kiên nhẫn chờ Khung Giờ Vàng 14h00 - 14h25!"
+  },
+  {
+    "id": "dir_2026-12-01_002",
+    "timestamp": "08:32:40",
+    "sender": "Victor (Ban 9 Live Sentinel)",
+    "role": "sentinel",
+    "type": "sentinel_brief",
+    "content": "Báo cáo Chủ tịch! Victor túc trực 24/7 bảo vệ danh mục SSOT ngày 2026-12-01. Tổng NAV live: 979 đ | Tiền mặt thật: 979 đ (100.0% Cash) | Đang nắm giữ: 0 CP (0 CP ≈ 0 đ) | Lãi đã chốt lũy kế: +51,117 đ. Bảng giá & Orderbook 3 bước giá đang được quét liên tục!"
+  },
+  {
+    "id": "cbtt_2026-12-01_CRITICAL_HCM_79683",
+    "key": "cbtt_2026-12-01_CRITICAL_HCM_79683",
+    "timestamp": "23:29:31",
+    "sender": "Hiền (Ban 10 CBTT Radar)",
+    "role": "specialist",
+    "type": "cbtt_critical",
+    "content": "[📊 BCTC MỚI — HCM] Điện Máy Xanh giải thể 4 chi nhánh tại TP.HCM, có cửa hàng đã kinh doanh hơn 15 năm (BCTC_KET_QUA_KINH_DOANH)"
+  },
+  {
+    "id": "cbtt_2026-12-01_CRITICAL_FPT_92615",
+    "key": "cbtt_2026-12-01_CRITICAL_FPT_92615",
+    "timestamp": "23:30:07",
+    "sender": "Hiền (Ban 10 CBTT Radar)",
+    "role": "specialist",
+    "type": "cbtt_critical",
+    "content": "[📊 BCTC MỚI — FPT] Lợi nhuận tăng 10 lần, hãng chip Hàn Quốc xúc tiến xây nhà máy bán dẫn cùng FPT (BCTC_KET_QUA_KINH_DOANH)"
+  },
+  {
+    "id": "cbtt_2026-12-01_CRITICAL_VIB_99867",
+    "key": "cbtt_2026-12-01_CRITICAL_VIB_99867",
+    "timestamp": "23:30:07",
+    "sender": "Hiền (Ban 10 CBTT Radar)",
+    "role": "specialist",
+    "type": "cbtt_critical",
+    "content": "[📊 BCTC MỚI — VIB] VIB 6 năm liên tiếp trong Top 50 công ty kinh doanh hiệu quả nhất Việt Nam (BCTC_KET_QUA_KINH_DOANH)"
+  },
+  {
+    "id": "cbtt_2026-12-01_RED_FLAG_DXG_28359",
+    "key": "cbtt_2026-12-01_RED_FLAG_DXG_28359",
+    "timestamp": "23:30:07",
+    "sender": "Hiền (Ban 10 CBTT Radar)",
+    "role": "sentinel",
+    "type": "cbtt_red_flag",
+    "content": "[🔴 RED FLAG — DXG] DXG bị xử phạt vi phạm hành chính về thuế (CANH_BAO_RUI_RO)"
+  },
+  {
+    "id": "sec_2026-12-01_TSLA_10-Q_2026-10-22",
+    "key": "sec_2026-12-01_TSLA_10-Q_2026-10-22",
+    "timestamp": "23:30:07",
+    "sender": "Hiền (Ban 10 SEC EDGAR)",
+    "role": "specialist",
+    "type": "sec_filing",
+    "content": "[📊 SEC 10-Q — TSLA] 10-Q (2026-10-22)"
+  },
+  {
+    "id": "sec_2026-12-01_AVGO_10-Q_2026-09-10",
+    "key": "sec_2026-12-01_AVGO_10-Q_2026-09-10",
+    "timestamp": "23:30:07",
+    "sender": "Hiền (Ban 10 SEC EDGAR)",
+    "role": "specialist",
+    "type": "sec_filing",
+    "content": "[📊 SEC 10-Q — AVGO] 10-Q (2026-09-10)"
+  },
+  {
+    "id": "sec_2026-12-01_INTC_10-Q_2026-10-30",
+    "key": "sec_2026-12-01_INTC_10-Q_2026-10-30",
+    "timestamp": "23:30:07",
+    "sender": "Hiền (Ban 10 SEC EDGAR)",
+    "role": "specialist",
+    "type": "sec_filing",
+    "content": "[📊 SEC 10-Q — INTC] 10-Q (2026-10-30)"
+  }
+]

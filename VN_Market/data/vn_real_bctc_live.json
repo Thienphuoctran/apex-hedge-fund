@@ -1,7 +1,7 @@
 {
   "data_provenance": "VIETCAP_IQ_OFFICIAL_LIVE_AND_MULTI_SOURCE_V7",
-  "crawled_at": "2026-11-27 01:24:45",
-  "elapsed_sec": 5.45,
+  "crawled_at": "2026-12-01 23:28:32",
+  "elapsed_sec": 7.3,
   "coverage_stats": {
     "requested_vn_tickers": 145,
     "bctc_loaded": 145,
@@ -29,50 +29,50 @@
     }
   },
   "macro_live": {
-    "fetched_at": "2026-11-27 01:24:40",
+    "fetched_at": "2026-12-01 23:28:25",
     "SP500": {
-      "value": 7182.78,
-      "change_pct": -0.25,
+      "value": 7403.38,
+      "change_pct": 0.8,
       "source": "YAHOO_FINANCE_LIVE"
     },
     "NASDAQ": {
-      "value": 23585.8,
-      "change_pct": -0.62,
+      "value": 24746.07,
+      "change_pct": 1.09,
       "source": "YAHOO_FINANCE_LIVE"
     },
     "VIX": {
-      "value": 26.8,
-      "change_pct": -5.27,
+      "value": 19.73,
+      "change_pct": -10.15,
       "source": "YAHOO_FINANCE_LIVE"
     },
     "US10Y": {
-      "value": 4.85,
-      "change_pct": -1.14,
+      "value": 5.05,
+      "change_pct": 2.62,
       "source": "YAHOO_FINANCE_LIVE"
     },
     "DXY": {
-      "value": 103.78,
-      "change_pct": 0.11,
+      "value": 104.63,
+      "change_pct": 0.23,
       "source": "YAHOO_FINANCE_LIVE"
     },
     "WTI_OIL": {
-      "value": 84.8,
-      "change_pct": 1.34,
+      "value": 86.26,
+      "change_pct": 4.68,
       "source": "YAHOO_FINANCE_LIVE"
     },
     "GOLD": {
-      "value": 3594.0,
-      "change_pct": 1.65,
+      "value": 3625.0,
+      "change_pct": -1.11,
       "source": "YAHOO_FINANCE_LIVE"
     },
     "VNM_ETF": {
-      "value": 16.58,
-      "change_pct": -0.78,
+      "value": 16.43,
+      "change_pct": 1.39,
       "source": "YAHOO_FINANCE_LIVE"
     },
     "USD_VND_LIVE": {
-      "value": 25825.0,
-      "change_pct": 0.19,
+      "value": 25985.0,
+      "change_pct": 0.62,
       "source": "YAHOO_FINANCE_LIVE"
     },
     "VN_GDP_GROWTH_LIVE": {

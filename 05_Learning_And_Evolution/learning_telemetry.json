@@ -1,43 +1,43 @@
 {
-  "updated_at": "2026-11-26T18:25:41.591772+00:00",
-  "hit_rate_pct": 76.2,
-  "wins_count": 16,
-  "losses_count": 5,
-  "neutral_count": 14,
+  "updated_at": "2026-12-01T16:30:09.070736+00:00",
+  "hit_rate_pct": 68.4,
+  "wins_count": 13,
+  "losses_count": 6,
+  "neutral_count": 16,
   "total_predictions": 35,
-  "vix_value": 26.8,
-  "vix_regime": "VIX 26.80 (High Volatility >= 20)",
+  "vix_value": 19.74,
+  "vix_regime": "VIX 19.74 (Sub-20 Normalizing Regime)",
   "scoring_weights": {
     "macro_sector_fit": 25,
-    "fundamental_and_fcf": 35,
-    "valuation_and_upside": 20,
+    "fundamental_and_fcf": 30,
+    "valuation_and_upside": 25,
     "technical_and_risk_reward": 20
   },
   "adaptive_macro_weight": 25,
-  "adaptive_fcf_weight": 35,
-  "adaptive_valuation_weight": 20,
+  "adaptive_fcf_weight": 30,
+  "adaptive_valuation_weight": 25,
   "adaptive_tech_weight": 20,
-  "min_cash_reserve_pct": 40.0,
+  "min_cash_reserve_pct": 30.0,
   "imminent_earnings_locked": [],
   "just_reported_cleared": [],
   "walk_forward_horizons": {
     "T_minus_1d": {
       "horizon": "T-1 (1 Phiên)",
-      "portfolio_return_pct": -0.18,
-      "sp500_benchmark_pct": -0.25,
-      "realized_alpha_pct": 0.07
+      "portfolio_return_pct": -0.07,
+      "sp500_benchmark_pct": 0.78,
+      "realized_alpha_pct": -0.85
     },
     "T_minus_5d": {
       "horizon": "T-5 (1 Tuần)",
-      "portfolio_return_pct": 0.1,
-      "sp500_benchmark_pct": -1.92,
-      "realized_alpha_pct": 2.02
+      "portfolio_return_pct": 0.65,
+      "sp500_benchmark_pct": 2.27,
+      "realized_alpha_pct": -1.62
     },
     "T_minus_20d": {
       "horizon": "T-20 (1 Tháng)",
-      "portfolio_return_pct": 0.34,
-      "sp500_benchmark_pct": -6.99,
-      "realized_alpha_pct": 7.33
+      "portfolio_return_pct": -0.5,
+      "sp500_benchmark_pct": -2.35,
+      "realized_alpha_pct": 1.85
     }
   },
   "top_attribution_items": [
@@ -48,15 +48,15 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "TACTICAL REBOUND — QUÁ BÁN CHỜ HỒI PHỤC (Oversold Value)",
       "entry_price": 203.46,
-      "current_price": 149.3,
+      "current_price": 157.5,
       "stop_2atr": 117.64,
-      "tp1_price": 212.62,
-      "pnl_pct": -26.62,
-      "alpha_vs_sp500_pct": -24.7,
+      "tp1_price": 214.58,
+      "pnl_pct": -22.59,
+      "alpha_vs_sp500_pct": -24.86,
       "status_tag": "WATCHING",
       "is_win": false,
       "hit_stop": false,
-      "evaluation_note": "Đang quan sát tạo nền (-26.62%)"
+      "evaluation_note": "Đang quan sát tạo nền (-22.59%)"
     },
     {
       "symbol": "MSFT",
@@ -65,15 +65,15 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "BULLISH — TÍCH LŨY / TĂNG TRƯỞNG (Uptrend Leader)",
       "entry_price": 520.94,
-      "current_price": 489.93,
+      "current_price": 477.79,
       "stop_2atr": 455.82,
-      "tp1_price": 558.15,
-      "pnl_pct": -5.95,
-      "alpha_vs_sp500_pct": -4.03,
+      "tp1_price": 540.85,
+      "pnl_pct": -8.28,
+      "alpha_vs_sp500_pct": -10.55,
       "status_tag": "DRAWDOWN",
       "is_win": false,
       "hit_stop": false,
-      "evaluation_note": "Chạm cảnh báo lùi giá (-5.95%, Stop $455.82)"
+      "evaluation_note": "Chạm cảnh báo lùi giá (-8.28%, Stop $455.82)"
     },
     {
       "symbol": "AAPL",
@@ -82,15 +82,15 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "BULLISH — TÍCH LŨY / TĂNG TRƯỞNG (Uptrend Leader)",
       "entry_price": 346.38,
-      "current_price": 355.58,
+      "current_price": 350.89,
       "stop_2atr": 339.52,
-      "tp1_price": 387.7,
-      "pnl_pct": 2.66,
-      "alpha_vs_sp500_pct": 4.58,
+      "tp1_price": 380.69,
+      "pnl_pct": 1.3,
+      "alpha_vs_sp500_pct": -0.97,
       "status_tag": "OUTPERFORM",
       "is_win": true,
       "hit_stop": false,
-      "evaluation_note": "Tăng trưởng / Vượt trội S&P 500 (+2.66%, Alpha +4.58%)"
+      "evaluation_note": "Tăng trưởng / Vượt trội S&P 500 (+1.30%, Alpha -0.97%)"
     },
     {
       "symbol": "GOOGL",
@@ -99,15 +99,15 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "BEARISH — XU HƯỚNG GIẢM / RỦI RO CAO (Avoid / Trim)",
       "entry_price": 278.79,
-      "current_price": 273.1,
+      "current_price": 297.45,
       "stop_2atr": 249.85,
-      "tp1_price": 319.6,
-      "pnl_pct": -2.04,
-      "alpha_vs_sp500_pct": -0.12,
-      "status_tag": "RISK_AVOIDED",
-      "is_win": true,
+      "tp1_price": 346.81,
+      "pnl_pct": 6.69,
+      "alpha_vs_sp500_pct": 4.42,
+      "status_tag": "FALSE_ALARM",
+      "is_win": false,
       "hit_stop": false,
-      "evaluation_note": "Phòng vệ thành công — Tránh được nhịp sụt giảm (-2.04%)"
+      "evaluation_note": "Phục hồi kỹ thuật ngắn hạn (+6.69%)"
     },
     {
       "symbol": "AMZN",
@@ -116,15 +116,15 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "NEUTRAL — ĐI NGANG / QUAN SÁT (Hold & Watch)",
       "entry_price": 238.13,
-      "current_price": 244.43,
+      "current_price": 256.48,
       "stop_2atr": 223.51,
-      "tp1_price": 286.27,
-      "pnl_pct": 2.65,
-      "alpha_vs_sp500_pct": 4.57,
+      "tp1_price": 297.5,
+      "pnl_pct": 7.71,
+      "alpha_vs_sp500_pct": 5.44,
       "status_tag": "STABLE_HOLD",
       "is_win": true,
       "hit_stop": false,
-      "evaluation_note": "Giữ nhịp ổn định hơn thị trường chung (+2.65%)"
+      "evaluation_note": "Giữ nhịp ổn định hơn thị trường chung (+7.71%)"
     },
     {
       "symbol": "META",
@@ -133,15 +133,15 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "TACTICAL REBOUND — QUÁ BÁN CHỜ HỒI PHỤC (Oversold Value)",
       "entry_price": 620.75,
-      "current_price": 609.89,
+      "current_price": 651.23,
       "stop_2atr": 561.26,
-      "tp1_price": 707.15,
-      "pnl_pct": -1.75,
-      "alpha_vs_sp500_pct": 0.17,
+      "tp1_price": 747.61,
+      "pnl_pct": 4.91,
+      "alpha_vs_sp500_pct": 2.64,
       "status_tag": "STABLE_HOLD",
       "is_win": true,
       "hit_stop": false,
-      "evaluation_note": "Giữ nhịp ổn định hơn thị trường chung (-1.75%)"
+      "evaluation_note": "Giữ nhịp ổn định hơn thị trường chung (+4.91%)"
     },
     {
       "symbol": "TSLA",
@@ -150,15 +150,15 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "BEARISH — XU HƯỚNG GIẢM / RỦI RO CAO (Avoid / Trim)",
       "entry_price": 398.55,
-      "current_price": 380.14,
+      "current_price": 424.7,
       "stop_2atr": 340.04,
-      "tp1_price": 460.34,
-      "pnl_pct": -4.62,
-      "alpha_vs_sp500_pct": -2.7,
-      "status_tag": "RISK_AVOIDED",
-      "is_win": true,
+      "tp1_price": 503.74,
+      "pnl_pct": 6.56,
+      "alpha_vs_sp500_pct": 4.29,
+      "status_tag": "FALSE_ALARM",
+      "is_win": false,
       "hit_stop": false,
-      "evaluation_note": "Phòng vệ thành công — Tránh được nhịp sụt giảm (-4.62%)"
+      "evaluation_note": "Phục hồi kỹ thuật ngắn hạn (+6.56%)"
     },
     {
       "symbol": "TSM",
@@ -167,15 +167,15 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "TACTICAL REBOUND — QUÁ BÁN CHỜ HỒI PHỤC (Oversold Value)",
       "entry_price": 404.71,
-      "current_price": 342.34,
+      "current_price": 374.57,
       "stop_2atr": 292.11,
-      "tp1_price": 442.8,
-      "pnl_pct": -15.41,
-      "alpha_vs_sp500_pct": -13.49,
+      "tp1_price": 468.91,
+      "pnl_pct": -7.45,
+      "alpha_vs_sp500_pct": -9.72,
       "status_tag": "WATCHING",
       "is_win": false,
       "hit_stop": false,
-      "evaluation_note": "Đang quan sát tạo nền (-15.41%)"
+      "evaluation_note": "Đang quan sát tạo nền (-7.45%)"
     },
     {
       "symbol": "AVGO",
@@ -184,15 +184,15 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "TACTICAL REBOUND — QUÁ BÁN CHỜ HỒI PHỤC (Oversold Value)",
       "entry_price": 323.55,
-      "current_price": 300.86,
+      "current_price": 341.84,
       "stop_2atr": 254.59,
-      "tp1_price": 393.4,
-      "pnl_pct": -7.01,
-      "alpha_vs_sp500_pct": -5.09,
-      "status_tag": "WATCHING",
-      "is_win": false,
+      "tp1_price": 428.6,
+      "pnl_pct": 5.65,
+      "alpha_vs_sp500_pct": 3.38,
+      "status_tag": "STABLE_HOLD",
+      "is_win": true,
       "hit_stop": false,
-      "evaluation_note": "Đang quan sát tạo nền (-7.01%)"
+      "evaluation_note": "Giữ nhịp ổn định hơn thị trường chung (+5.65%)"
     },
     {
       "symbol": "AMD",
@@ -201,15 +201,15 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "TACTICAL REBOUND — QUÁ BÁN CHỜ HỒI PHỤC (Oversold Value)",
       "entry_price": 499.48,
-      "current_price": 406.03,
+      "current_price": 458.87,
       "stop_2atr": 301.1,
-      "tp1_price": 615.89,
-      "pnl_pct": -18.71,
-      "alpha_vs_sp500_pct": -16.79,
+      "tp1_price": 642.89,
+      "pnl_pct": -8.13,
+      "alpha_vs_sp500_pct": -10.4,
       "status_tag": "WATCHING",
       "is_win": false,
       "hit_stop": false,
-      "evaluation_note": "Đang quan sát tạo nền (-18.71%)"
+      "evaluation_note": "Đang quan sát tạo nền (-8.13%)"
     },
     {
       "symbol": "INTC",
@@ -218,15 +218,15 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "NEUTRAL — ĐI NGANG / QUAN SÁT (Hold & Watch)",
       "entry_price": 64.41,
-      "current_price": 54.47,
+      "current_price": 61.97,
       "stop_2atr": 44.8,
-      "tp1_price": 73.81,
-      "pnl_pct": -15.43,
-      "alpha_vs_sp500_pct": -13.51,
+      "tp1_price": 80.11,
+      "pnl_pct": -3.79,
+      "alpha_vs_sp500_pct": -6.06,
       "status_tag": "WATCHING",
       "is_win": false,
       "hit_stop": false,
-      "evaluation_note": "Đang quan sát tạo nền (-15.43%)"
+      "evaluation_note": "Đang quan sát tạo nền (-3.79%)"
     },
     {
       "symbol": "QCOM",
@@ -235,19 +235,19 @@
       "prediction_date": "2026-10-30",
       "prediction_direction": "BEARISH — XU HƯỚNG GIẢM / RỦI RO CAO (Avoid / Trim)",
       "entry_price": 163.8,
-      "current_price": 168.66,
+      "current_price": 168.31,
       "stop_2atr": 148.46,
-      "tp1_price": 209.06,
-      "pnl_pct": 2.97,
-      "alpha_vs_sp500_pct": 4.89,
+      "tp1_price": 207.75,
+      "pnl_pct": 2.75,
+      "alpha_vs_sp500_pct": 0.48,
       "status_tag": "FALSE_ALARM",
       "is_win": false,
       "hit_stop": false,
-      "evaluation_note": "Phục hồi kỹ thuật ngắn hạn (+2.97%)"
+      "evaluation_note": "Phục hồi kỹ thuật ngắn hạn (+2.75%)"
     }
   ],
   "latest_lessons": [
-    "**Bài học 1 (Thanh khoản & Biến động VIX = 26.80 >= 20)**: Khi VIX vượt ngưỡng 20, hệ thống nâng trọng số FCF lên **35%** (Tổng 4 trụ cột = `25% + 35% + 20% + 20% = 100%`) và giữ đệm tiền mặt tối thiểu **40% NAV**.",
+    "**Bài học 1 (Thích nghi Chế độ Biến động VIX = 19.74 < 20)**: Khi VIX lùi xuống dưới 20 (`19.74`), hệ thống tự động phân bổ trọng số chuẩn xác **100%** (`Vĩ mô 25% + BCTC/FCF 30% + Định giá 25% + Kỹ thuật 20% = 100%`), đồng thời duy trì kỷ luật ATR Risk-Parity giúp danh mục tạo Alpha `+-0.85%` so với S&P 500.",
     "**Bài học 2 (Kỷ luật Khóa Mua Mới Trước BCTC <= 7 Ngày)**: Hệ thống đã tự động khóa giải ngân mới và loại khỏi bảng phân bổ Risk-Parity đối với 4 mã sắp công bố BCTC (`AAPL, BRK-B, AMD, PLTR`), trong khi các mã vừa công bố xong (`XOM, CVX`) đã thoát rủi ro nhảy gap sự kiện.",
     "**Bài học 3 (Độ tin cậy của True FCF ex-SBC, EVA Spread & SEC Form 4)**: Các doanh nghiệp có dòng tiền thực sau trừ thưởng cổ phiếu (`True FCF ex-SBC > 0`), `ROIC > WACC` và giao dịch nội bộ mua ròng (`MSFT`, `JPM`, `PG`) giữ giá vượt trội trong các phiên chỉ số chung điều chỉnh."
   ],

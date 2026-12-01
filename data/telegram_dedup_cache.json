@@ -1,47 +1,65 @@
 {
   "events": {
-    "-1004465270817_6_SEM_9cebf8c9c8977927ee2c4f7e": {
-      "ts": 1795653269.0358603,
-      "thread_id": 6,
-      "preview": "⚖️ *[BAN 12 — BÁO CÁO KIỂM SÁT THỂ CHẾ V2.0]*\n👤 *Tổng Kiểm Sát V"
-    },
-    "-1004465270817_6_EX_a0c7b0d7b1745e5c87026cfe": {
-      "ts": 1795568207.1533716,
-      "thread_id": 6,
-      "preview": "⚖️ *[BAN 12 — BÁO CÁO KIỂM SÁT THỂ CHẾ V2.0]*\n👤 *Tổng Kiểm Sát V"
-    },
-    "-1004465270817_4_SEM_9cebf8c9c8977927ee2c4f7e": {
-      "ts": 1795653269.7046726,
+    "-1004465270817_4_SEM_e66bdb13b551c34084c9f8be": {
+      "ts": 1796142607.7570775,
       "thread_id": 4,
-      "preview": "⚖️ *[BAN 12 — BÁO CÁO KIỂM SÁT THỂ CHẾ V2.0]*\n👤 *Tổng Kiểm Sát V"
+      "preview": "🚨 *[RADAR BÁO ĐỘNG CÔNG BỐ BCTC & BIẾN CỐ DOANH NGHIỆP]*\n📅 *Thời"
     },
-    "-1004465270817_4_EX_0ea35e5968781dd41f998478": {
-      "ts": 1795568208.0302966,
+    "-1004465270817_4_EX_1b436a62576dd79c46110d53": {
+      "ts": 1796142607.7570775,
       "thread_id": 4,
-      "preview": "⚖️ *[BAN 12 — BÁO CÁO KIỂM SÁT THỂ CHẾ V2.0]*\n👤 *Tổng Kiểm Sát V"
+      "preview": "🚨 *[RADAR BÁO ĐỘNG CÔNG BỐ BCTC & BIẾN CỐ DOANH NGHIỆP]*\n📅 *Thời"
     },
-    "-1004465270817_6_EX_8bbc68d0a10d68e0d03b8cfa": {
-      "ts": 1795653269.0358603,
-      "thread_id": 6,
-      "preview": "⚖️ *[BAN 12 — BÁO CÁO KIỂM SÁT THỂ CHẾ V2.0]*\n👤 *Tổng Kiểm Sát V"
-    },
-    "-1004465270817_4_EX_a042da40b37eeaa2beb452e1": {
-      "ts": 1795653269.7046726,
+    "-1004465270817_4_SEM_da157fe62e6ba098882cee30": {
+      "ts": 1796142658.8719144,
       "thread_id": 4,
-      "preview": "⚖️ *[BAN 12 — BÁO CÁO KIỂM SÁT THỂ CHẾ V2.0]*\n👤 *Tổng Kiểm Sát V"
+      "preview": "☀️ *[BẢN TIN KHAI SÁNG & SỔ LỆNH SÁNG SỚM]*\n📅 *Phiên Giao Dịch:*"
+    },
+    "-1004465270817_4_EX_8e6e87ca6f96d35ad1311dbd": {
+      "ts": 1796142658.8719144,
+      "thread_id": 4,
+      "preview": "☀️ *[BẢN TIN KHAI SÁNG & SỔ LỆNH SÁNG SỚM]*\n📅 *Phiên Giao Dịch:*"
+    },
+    "-1004465270817_4_SEM_075b3d14353f848de759cdd2": {
+      "ts": 1796142659.5099149,
+      "thread_id": 4,
+      "preview": "🇺🇸 *3. SỔ LỆNH PHỐ WALL / MỸ (Alex — Ban 7 Global)*\n━━━━━━━━━━━━"
+    },
+    "-1004465270817_4_EX_c7a066e56f993fad6f5f8726": {
+      "ts": 1796142659.5099149,
+      "thread_id": 4,
+      "preview": "🇺🇸 *3. SỔ LỆNH PHỐ WALL / MỸ (Alex — Ban 7 Global)*\n━━━━━━━━━━━━"
+    },
+    "-1004465270817_4_SEM_d5d545d0d04720dd0d057be8": {
+      "ts": 1796142660.13818,
+      "thread_id": 4,
+      "preview": "🇻🇳 *4. SỔ LỆNH TTCK VIỆT NAM (Minh Quân — Ban 7 VN)*\n━━━━━━━━━━━"
+    },
+    "-1004465270817_4_EX_58f2cb93d154b4b71879007a": {
+      "ts": 1796142660.13818,
+      "thread_id": 4,
+      "preview": "🇻🇳 *4. SỔ LỆNH TTCK VIỆT NAM (Minh Quân — Ban 7 VN)*\n━━━━━━━━━━━"
+    },
+    "-1004465270817_4_SEM_0d99130222d3a28fd594f06a": {
+      "ts": 1796142661.7635489,
+      "thread_id": 4,
+      "preview": "🩺 [PHÒNG TỔNG HỆ THỐNG] ĐỢT TỔNG RÀ SOÁT CHẤT LƯỢNG 9 PHÒNG BAN\n"
+    },
+    "-1004465270817_4_EX_6f0a5fb508d7f69a7a9f1bd3": {
+      "ts": 1796142661.7635489,
+      "thread_id": 4,
+      "preview": "🩺 [PHÒNG TỔNG HỆ THỐNG] ĐỢT TỔNG RÀ SOÁT CHẤT LƯỢNG 9 PHÒNG BAN\n"
     }
   },
   "quotas": {
-    "-1004465270817_6": {
-      "date": "2026-11-26",
-      "timestamps": [
-        1795653269.0358603
-      ]
-    },
     "-1004465270817_4": {
-      "date": "2026-11-26",
+      "date": "2026-12-01",
       "timestamps": [
-        1795653269.7046726
+        1796142607.7570775,
+        1796142658.8719144,
+        1796142659.5099149,
+        1796142660.13818,
+        1796142661.7635489
       ]
     }
   }
