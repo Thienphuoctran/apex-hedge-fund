@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 18:27:51",
+  "generated_at": "2026-12-01 10:47:59",
   "system_name": "Palmer Always-On Apex Sentinel & Realtime Wave Radar 24/7",
   "quality_guarantee": "100% BCTC Real Data • Zero Junk Stocks • OCF/LNST >= 1.0x • Beneish M Safe",
   "vn_total_scanned": 54,
@@ -296,9 +296,9 @@
     {
       "market": "US_SEC_EDGAR",
       "symbol": "GOOGL",
-      "form_or_type": "SEC Form 8-K",
-      "date": "2026-11-24",
-      "headline": "Hồ sơ SEC MATERIAL_EVENT_8K đã kiểm chứng 100%",
+      "form_or_type": "SEC Form 4",
+      "date": "2026-11-30",
+      "headline": "Hồ sơ SEC INSIDER_TRADING đã kiểm chứng 100%",
       "is_portfolio_holding": true
     },
     {
@@ -312,9 +312,33 @@
     {
       "market": "US_SEC_EDGAR",
       "symbol": "AAPL",
-      "form_or_type": "SEC Form 144",
-      "date": "2026-11-27",
+      "form_or_type": "SEC Form 4",
+      "date": "2026-11-30",
       "headline": "Hồ sơ SEC INSIDER_TRADING đã kiểm chứng 100%",
+      "is_portfolio_holding": false
+    },
+    {
+      "market": "VIETNAM_CBTT",
+      "symbol": "HCM",
+      "form_or_type": "BCTC_KET_QUA_KINH_DOANH",
+      "date": "Tue, 01 Dec 26 1",
+      "headline": "Điện Máy Xanh giải thể 4 chi nhánh tại TP.HCM, có cửa hàng đã kinh doanh hơn 15 năm",
+      "is_portfolio_holding": false
+    },
+    {
+      "market": "VIETNAM_CBTT",
+      "symbol": "HCM",
+      "form_or_type": "TIN_DOANH_NGHIEP",
+      "date": "Tue, 01 Dec 26 0",
+      "headline": "Đang xây 2 cao ốc trên đất vàng tại TP.HCM, đại gia Malaysia lại mạnh tay thâu tóm hơn 5.000 m² đất tại Thủ Thiêm",
+      "is_portfolio_holding": false
+    },
+    {
+      "market": "VIETNAM_CBTT",
+      "symbol": "PNJ",
+      "form_or_type": "NGHI_QUYET_HDQT_DU_AN",
+      "date": "Mon, 30 Nov 26 2",
+      "headline": "Các thành viên độc lập HĐQT xin từ nhiệm, PNJ sắp đại hội cổ đông bất thường",
       "is_portfolio_holding": false
     },
     {
@@ -356,30 +380,6 @@
       "date": "Sun, 29 Nov 26 2",
       "headline": "Ít ngày trước khi người thừa kế 37 tuổi đột ngột qua đời, gia tộc 11,7 tỷ USD đứng sau chuỗi GO! tại Việt Nam hé lộ khả năng trao quyền điều hành cho người ngoài",
       "is_portfolio_holding": false
-    },
-    {
-      "market": "VIETNAM_CBTT",
-      "symbol": "SAB",
-      "form_or_type": "BCTC_KET_QUA_KINH_DOANH",
-      "date": "Sun, 29 Nov 26 2",
-      "headline": "“Ông lớn” bia Sabeco (SAB) đối mặt áp lực kép từ thuế tiêu thụ đặc biệt và chi phí tăng cao",
-      "is_portfolio_holding": false
-    },
-    {
-      "market": "VIETNAM_CBTT",
-      "symbol": "MWG",
-      "form_or_type": "TIN_DOANH_NGHIEP",
-      "date": "Sun, 29 Nov 26 0",
-      "headline": "MWG bảo lãnh khoản vay cho Bách Hóa Xanh",
-      "is_portfolio_holding": true
-    },
-    {
-      "market": "VIETNAM_CBTT",
-      "symbol": "FPT",
-      "form_or_type": "TIN_DOANH_NGHIEP",
-      "date": "Sun, 29 Nov 26 0",
-      "headline": "FPT bắt tay đối tác Nhật Bản, đề xuất đưa phương tiện di chuyển như phim viễn tưởng đến Quảng Ninh",
-      "is_portfolio_holding": true
     }
   ],
   "departments_heartbeat": [
@@ -391,7 +391,7 @@
     {
       "dept": "Ban 2 (Global & VN) — Thẩm Định BCTC & Radar CBTT/SEC",
       "status": "🟢 ACTIVE 24/7",
-      "note": "Đã xác thực 54/54 BCTC VN, 382 hồ sơ SEC & 42 tin CBTT"
+      "note": "Đã xác thực 54/54 BCTC VN, 379 hồ sơ SEC & 51 tin CBTT"
     },
     {
       "dept": "Ban 3 (Global & VN) — Đọc Vị VSA & Sàng Lọc Wyckoff",

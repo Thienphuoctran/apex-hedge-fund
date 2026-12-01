@@ -1,13 +1,13 @@
 # BẢNG GIÁM SÁT THỜI GIAN THỰC 2 ĐẦU & RADAR SĂN SÓNG 24/7 (PALMER & VICTOR SENTINEL)
-*Cập nhật gần nhất*: `2026-11-30 18:27:51`  
+*Cập nhật gần nhất*: `2026-12-01 10:47:59`  
 *Trạng thái hệ thống*: **`✅ TOÀN BỘ 9 PHÒNG BAN TRỰC CHIẾN 24/7 ỔN ĐỊNH`**  
 *Tổng số mã đang bảo vệ 2 đầu*: **`2 mã`** | *Radar Săn Sóng Mới*: **`8 mã VN + 6 mã Mỹ`**
 
 ## 1. Giám Sát Cổ Phiếu Đang Đầu Tư (Canh Chốt Lời TP1/TP2 & Canh Cắt Lỗ Stop 2xATR)
 | Mã CP | Thị Trường | Giá Hiện Tại | Biến Động | Ngưỡng Stop 2xATR | Cách Stop | Mục Tiêu TP1 | Cách TP1 | Vol Surge | Trạng Thái Tác Chiến |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **`TPB`** | VIETNAM | `12,200.00 VND` | `+0.83%` | `11,600.00 VND` | `+4.92%` | `13,350.00 VND` | `+9.43%` | `0.7x` | ✅ Đang canh 2 đầu |
-| **`HPG`** | VIETNAM | `20,050.00 VND` | `+0.75%` | `19,300.00 VND` | `+3.74%` | `22,300.00 VND` | `+11.22%` | `0.7x` | ✅ Đang canh 2 đầu |
+| **`TPB`** | VIETNAM | `12,500.00 VND` | `+2.46%` | `11,600.00 VND` | `+7.20%` | `13,350.00 VND` | `+6.80%` | `0.6x` | ✅ Đang canh 2 đầu |
+| **`HPG`** | VIETNAM | `20,150.00 VND` | `+0.50%` | `19,300.00 VND` | `+4.22%` | `22,300.00 VND` | `+10.67%` | `0.4x` | ✅ Đang canh 2 đầu |
 
 ## 2. Top Cơ Hội Sóng Mới Do Minh Quân & Alex Phát Hiện Thời Gian Thực
 | Chuyên Viên | Mã CP | Giá Hiện Tại | Tín Hiệu Sóng | Chất Lượng BCTC | Điểm Mua Chuẩn | Cắt Lỗ 2xATR | Chốt Lời TP1 |
@@ -23,7 +23,7 @@
 
 ---
 
-## 3. Lịch Trình Tác Chiến & Kịch Bản Phòng Thủ (2026-11-30)
+## 3. Lịch Trình Tác Chiến & Kịch Bản Phòng Thủ (2026-12-01)
 *Chỉ huy tác chiến*: **Victor (Trưởng Ban Giám Sát Rủi Ro Trong Phiên & Chỉ Huy Tác Chiến Khẩn Cấp - Ban 9)**  
 *Tài khoản giao dịch*: **Chủ tịch Phước Trần (TCBS: 105C307855 - Tổng NAV: 20,051,117 VNĐ | Tiền mặt: 15,541,117 VNĐ [77.5%])**  
 
@@ -38,7 +38,7 @@
 
 ---
 
-## 4. Bảng Thông Số Danh Mục Thực Tế & Tiền Mặt SSOT (`2026-11-30`)
+## 4. Bảng Thông Số Danh Mục Thực Tế & Tiền Mặt SSOT (`2026-12-01`)
 | Mã CP | Tên Doanh Nghiệp | Vai Trò | Số Lượng CP | Vốn / Thị Giá | Giá Trị (VND) | % NAV | Hard Stop 2xATR | TP1 | TP2 | Trạng Thái Trực Chiến |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **`TPB`** | TPB | Vị thế Đang Nắm Giữ | **200 CP** | `Vốn 12,300 / Live 12,350 ₫` | `2,470,000 ₫` | `12.3%` | `11,600 ₫` | `13,350 ₫` | `14,450 ₫` | 🛡️ Đang bảo vệ 2 đầu |
