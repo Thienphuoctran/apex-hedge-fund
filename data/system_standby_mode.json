@@ -1,10 +1,10 @@
 {
   "version": "1.0",
-  "standby_active": true,
-  "mode_code": "MARKET_HIBERNATION_RECOVERY_RADAR",
+  "standby_active": false,
+  "mode_code": "ACTIVE_TRADING_MODE",
   "activated_at_ict": "2026-11-26 21:25:00 ICT",
   "activated_by": "Chủ tịch Trần Quốc Thiên Phước",
-  "reason": "Thị trường VN đang suy yếu diện rộng (VNI 1,629.68, Br20 6.5%, Buy-Up 38.3%); tạm dừng giao dịch & báo cáo intraday để bảo toàn vốn, duy trì cào dữ liệu, báo cáo cuối ngày James + Palmer và Victor 24/7 rà đáy/phục hồi.",
+  "reason": "Chủ tịch xác nhận quay lại giao dịch từ Thứ Tư 02/12/2026 & chốt số dư tất toán TCBS 979 đ (0 CP)",
   "keep_data_crawlers": true,
   "telegram_policy": {
     "eod_only_james_palmer": true,
@@ -22,9 +22,10 @@
     "min_breadth_advance_ratio_pct": 52.0,
     "min_breadth_ma20_pct": 23.0,
     "min_buy_up_pct": 58.0,
-    "ftd_min_vni_change_pct": 1.20,
+    "ftd_min_vni_change_pct": 1.2,
     "ftd_min_advance_ratio_pct": 60.0,
     "ftd_min_vol_pace_ratio": 1.05,
     "ftd_min_buy_up_pct": 62.0
-  }
+  },
+  "updated_at_ict": "2026-12-01 17:35:59 ICT"
 }
