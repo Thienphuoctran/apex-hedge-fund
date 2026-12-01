@@ -1,8 +1,8 @@
 {
   "report_title": "Apex Master CIO Final Investment Decision & Execution Blotter",
-  "generated_at_utc": "2026-12-01T16:30:58.235759+00:00",
-  "trading_date": "2026-12-01",
-  "cio_desk_verdict": "SẴN SÀNG TIỀN MẶT (20,000,000 ₫) — ĐANG THEO DÕI ĐIỂM GIẢI NGÂN ĐẠT CHUẨN",
+  "generated_at_utc": "2026-12-01T17:09:12.768915+00:00",
+  "trading_date": "2026-12-02",
+  "cio_desk_verdict": "100% TIỀN MẶT (979 ₫) — ĐÃ TẤT TOÁN VÒNG 1 (LÃI RÒNG +51,117 ₫) & ĐỢI TẦM NGẮM VÒNG 2",
   "active_market_regime": {
     "as_of_date": "2026-11-20",
     "vnindex_close": 1688.79,
@@ -93,17 +93,17 @@
   "active_scenario_primary": "S3_PANIC_WASHOUT_SPRING_REBOUND (WATCH_23_11)",
   "active_scenario_friday_exit": "S5_ACTIVE_HOLDINGS_FRIDAY_EXECUTION",
   "capital_summary": {
-    "total_nav_usd": 769.67,
-    "total_nav_vnd": 20000000.0,
+    "total_nav_usd": 0.04,
+    "total_nav_vnd": 979.0,
     "fx_rate_usd_vnd": 25985.0,
     "global_allocated_usd": 0.0,
     "global_allocated_vnd": 0.0,
     "global_allocated_pct": 0.0,
-    "vn_allocated_vnd": 0,
-    "vn_allocated_usd": 0,
+    "vn_allocated_vnd": 0.0,
+    "vn_allocated_usd": 0.0,
     "vn_allocated_pct": 0.0,
-    "dry_powder_usd": 769.67,
-    "dry_powder_vnd": 20000000.0,
+    "dry_powder_usd": 0.04,
+    "dry_powder_vnd": 979.0,
     "dry_powder_pct": 100.0,
     "realized_pnl_vnd": 51117.0
   },
@@ -719,25 +719,62 @@
     }
   ],
   "agent_zero_validation": {
-    "status": "VERIFIED_ALL_CASH_SYNCED",
+    "status": "VERIFIED_100_PERCENT_CASH_SYNCED",
     "sandbox_math_verified": true,
-    "portfolio_allocation_verified": "CHƯA GIẢI NGÂN (20,000,000 ₫) | 0 CP NẮM GIỮ | LÃI ĐÃ CHỐT +51,117 VNĐ",
+    "portfolio_allocation_verified": "100% TIỀN MẶT (979 VNĐ) | 0 CP NẮM GIỮ | LÃI ĐÃ CHỐT +51,117 VNĐ",
     "max_risk_locked_pct": 0.0,
-    "timestamp": "2026-12-01 16:30:58 UTC"
+    "timestamp": "00:09:12 Thứ Tư, ngày 02/12/2026"
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-01T23:30:58.234583",
-    "date_str": "2026-12-01",
-    "date_vn": "01/12/2026",
-    "time_vn": "23:30:58",
-    "weekday_index": 1,
-    "weekday_vn": "Thứ Ba",
-    "full_time_label_vn": "23:30:58 Thứ Ba, ngày 01/12/2026",
-    "market_phase": "AFTER_HOURS_CLOSED",
-    "market_phase_vn": "Ngoài giờ giao dịch (Thứ Ba sau 15h00) — Sàn HOSE/HNX đã đóng cửa",
+    "timestamp_iso": "2026-12-02T00:09:12.767675",
+    "date_str": "2026-12-02",
+    "date_vn": "02/12/2026",
+    "time_vn": "00:09:12",
+    "weekday_index": 2,
+    "weekday_vn": "Thứ Tư",
+    "full_time_label_vn": "00:09:12 Thứ Tư, ngày 02/12/2026",
+    "market_phase": "PRE_MARKET_PREPARATION",
+    "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Tư) — Chuẩn bị kế hoạch tác chiến",
     "is_trading_hours": false,
-    "next_session_note": "Hệ thống thực hiện kiểm toán EOD, rà soát BCTC và chuẩn bị cho phiên kế tiếp."
+    "next_session_note": "Đợi qua 09:15 (sau ATO) để quan sát cung cầu thực chất."
   },
-  "completed_orders_history": [],
+  "completed_orders_history": [
+    {
+      "campaign_id": "CAMPAIGN-VN-ROUND-01",
+      "period": "2026-11-04 -> 2026-11-06",
+      "status": "CLOSED_AND_SETTLED_100_PERCENT_CASH",
+      "initial_capital_vnd": 20000000.0,
+      "final_cash_tcbs_vnd": 20167119.0,
+      "net_realized_profit_after_tax_fee_vnd": 167119.0,
+      "net_return_pct": 0.8356,
+      "positions_traded_and_closed": [
+        {
+          "symbol": "HPG",
+          "shares_bought": 400,
+          "shares_sold": 400,
+          "remaining_shares": 0,
+          "entry_price": 21156.0,
+          "exit_status": "SOLD_100_PERCENT"
+        },
+        {
+          "symbol": "TCB",
+          "shares_bought": 300,
+          "shares_sold": 300,
+          "remaining_shares": 0,
+          "entry_price": 21356.0,
+          "exit_status": "SOLD_100_PERCENT"
+        },
+        {
+          "symbol": "MBB",
+          "shares_bought": 200,
+          "shares_sold": 200,
+          "remaining_shares": 0,
+          "entry_price": 18606.0,
+          "exit_status": "SOLD_100_PERCENT"
+        }
+      ],
+      "lesson_learned": "Chốt lời dứt khoát toàn bộ 900 CP trước kỳ nghỉ cuối tuần, bảo toàn 100% vốn + lãi thực nhận 20,167,119 ₫ trên TCInvest, triệt tiêu 100% rủi ro qua tuần (0% Weekend Risk)."
+    }
+  ],
   "next_round_watchlist": []
 }
