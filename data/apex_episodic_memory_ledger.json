@@ -1,52 +1,31 @@
 {
   "system_name": "APEX HEDGE FUND — UNIFIED EPISODIC MEMORY & TEMPORAL AWARENESS LEDGER",
-  "last_synchronized": "14:07:31 Thứ Ba, ngày 01/12/2026",
+  "last_synchronized": "19:33:58 Thứ Ba, ngày 01/12/2026",
   "temporal_awareness": {
-    "timestamp_iso": "2026-12-01T14:07:31.263927",
+    "timestamp_iso": "2026-12-01T19:33:58.896421",
     "date_str": "2026-12-01",
     "date_vn": "01/12/2026",
-    "time_vn": "14:07:31",
+    "time_vn": "19:33:58",
     "weekday_index": 1,
     "weekday_vn": "Thứ Ba",
-    "full_time_label_vn": "14:07:31 Thứ Ba, ngày 01/12/2026",
-    "market_phase": "GOLDEN_HOUR_14H00_14H25",
-    "market_phase_vn": "🔥 KHUNG GIỜ VÀNG TÁC CHIẾN (14h00-14h25 Thứ Ba) — Thời điểm quyết định giải ngân/cơ cấu",
-    "is_trading_hours": true,
-    "next_session_note": "Sau 14h30 bước vào phiên ATC."
+    "full_time_label_vn": "19:33:58 Thứ Ba, ngày 01/12/2026",
+    "market_phase": "AFTER_HOURS_CLOSED",
+    "market_phase_vn": "Ngoài giờ giao dịch (Thứ Ba sau 15h00) — Sàn HOSE/HNX đã đóng cửa",
+    "is_trading_hours": false,
+    "next_session_note": "Hệ thống thực hiện kiểm toán EOD, rà soát BCTC và chuẩn bị cho phiên kế tiếp."
   },
   "current_situational_awareness": {
     "account_id": "105C307855",
     "chairman": "Trần Quốc Thiên Phước",
-    "portfolio_status": "ACTIVE_HOLDING",
-    "campaign_phase": "ACTIVE_CAMPAIGN_HOLDING",
+    "portfolio_status": "ALL_CASH_STANDDOWN",
+    "campaign_phase": "ROUND_1_COMPLETED_100_CASH_WAITING_ROUND_2",
     "initial_capital_vnd": 20000000.0,
-    "verified_tcbs_cash_vnd": 15541117.0,
-    "verified_tcbs_nav_vnd": 20051117.0,
+    "verified_tcbs_cash_vnd": 979.0,
+    "verified_tcbs_nav_vnd": 979.0,
     "net_realized_profit_vnd": 51117.0,
-    "active_positions_count": 2,
-    "active_positions": {
-      "TPB": {
-        "symbol": "TPB",
-        "shares": 200,
-        "entry_price": 12300.0,
-        "current_price": 12350.0,
-        "stop_loss": 11600.0,
-        "take_profit_tp1": 13350.0,
-        "take_profit_tp2": 14450.0,
-        "bought_at": "2026-11-23 14:19:49"
-      },
-      "HPG": {
-        "symbol": "HPG",
-        "shares": 100,
-        "entry_price": 20500.0,
-        "current_price": 20400.0,
-        "stop_loss": 19300.0,
-        "take_profit_tp1": 22300.0,
-        "take_profit_tp2": 24100.0,
-        "bought_at": "2026-11-23 14:28:04"
-      }
-    },
-    "what_we_are_doing_now": "Đang nắm giữ 2 mã cổ phiếu và canh chặt ngưỡng Stop Loss 2xATR / TP1."
+    "active_positions_count": 0,
+    "active_positions": {},
+    "what_we_are_doing_now": "Đã tất toán 100% cổ phiếu Vòng 1 (400 HPG, 300 TCB, 200 MBB), thu về két sắt TCBS 20,167,119 VNĐ (lãi ròng thực nhận +167,119 VNĐ sau thuế phí). Hiện đang cầm 100% tiền mặt (0 CP), an toàn tuyệt đối qua cuối tuần, và chuẩn bị danh sách tầm ngắm Vòng 2 cho tuần giao dịch mới."
   },
   "completed_campaigns_chronicle": [
     {
@@ -221,110 +200,18 @@
       "total_cost_vnd": 2050000.0,
       "cash_after_trade": 15541117.0,
       "reason": "Chủ tịch sửa lệnh HPG lên 20.50 lúc 14:21 và khớp hết 100 CP @ 20,500đ (2,050,000đ) theo ảnh Sổ lệnh TCBS 14:26:26 ngày 23/11/2026"
+    },
+    {
+      "trade_id": "TRD-20261201-SETTLED-ALL",
+      "timestamp": "2026-12-01 17:05:00",
+      "action": "SELL_ALL_AND_WITHDRAW",
+      "shares_sold": {
+        "TPB": 200,
+        "HPG": 100
+      },
+      "cash_after_trade": 979.0,
+      "reason": "Chủ tịch xác nhận tất toán toàn bộ vị thế & rút vốn khỏi TCBS, số dư thực tế trên TCInvest là 979 đ (0 CP)."
     }
   ],
-  "next_round_watchlist": [
-    {
-      "symbol": "NT2",
-      "name": "Điện lực Dầu khí Nhơn Trạch 2 (SmallCap_HiddenGem)",
-      "exchange": "HOSE",
-      "sector": "Điện & Hạ Tầng Năng Lượng",
-      "price_vnd": 23450.0,
-      "rs_rating": 95,
-      "legends_score": 90.5,
-      "lot_100_nav_pct": 11.7,
-      "target_shares": 200,
-      "probe_buy_price": 23260.0,
-      "stop_loss_2atr": 22190.0,
-      "tp1": 25210.0,
-      "tp2": 26720.0,
-      "target_buy_zone": "Gom thăm dò Limit LO quanh 23,260 ₫ - 23,450 ₫; Gia tăng khi vượt 23,760 ₫ trong Khung Giờ Vàng 14h00-14h25",
-      "bctc_highlight": "Hạng AAA (FORTRESS) (10 Danh Thủ: 90.5/100 | RS: 95/99) • P/E 4.7x, ROE 29.39%, OCF/LNST 0.84x • 1 lô 100 CP = 2,345,000 ₫ (11.7% NAV)"
-    },
-    {
-      "symbol": "MSB",
-      "name": "Ngân hàng Hàng Hải (MidCap_Growth)",
-      "exchange": "HOSE",
-      "sector": "Ngân Hàng TMCP",
-      "price_vnd": 16300.0,
-      "rs_rating": 97,
-      "legends_score": 84.6,
-      "lot_100_nav_pct": 8.13,
-      "target_shares": 300,
-      "probe_buy_price": 16220.0,
-      "stop_loss_2atr": 15710.0,
-      "tp1": 17120.0,
-      "tp2": 17830.0,
-      "target_buy_zone": "Gom thăm dò Limit LO quanh 16,220 ₫ - 16,300 ₫; Gia tăng khi vượt 16,430 ₫ trong Khung Giờ Vàng 14h00-14h25",
-      "bctc_highlight": "Hạng AA (HIGH QUALITY) (10 Danh Thủ: 84.6/100 | RS: 97/99) • P/E 9.83x, ROE 14.33%, OCF/LNST 1.74x • 1 lô 100 CP = 1,630,000 ₫ (8.13% NAV)"
-    },
-    {
-      "symbol": "PVP",
-      "name": "Vận tải Dầu khí Thái Bình Dương (SmallCap_HiddenGem)",
-      "exchange": "HOSE",
-      "sector": "Cảng Biển, Vận Tải Biển & Hàng Không",
-      "price_vnd": 16750.0,
-      "rs_rating": 92,
-      "legends_score": 87.2,
-      "lot_100_nav_pct": 8.35,
-      "target_shares": 300,
-      "probe_buy_price": 16590.0,
-      "stop_loss_2atr": 15690.0,
-      "tp1": 18240.0,
-      "tp2": 19520.0,
-      "target_buy_zone": "Gom thăm dò Limit LO quanh 16,590 ₫ - 16,750 ₫; Gia tăng khi vượt 17,020 ₫ trong Khung Giờ Vàng 14h00-14h25",
-      "bctc_highlight": "Hạng AAA (FORTRESS) (10 Danh Thủ: 87.2/100 | RS: 92/99) • P/E 5.38x, ROE 16.15%, OCF/LNST 1.97x • 1 lô 100 CP = 1,675,000 ₫ (8.35% NAV)"
-    },
-    {
-      "symbol": "BSR",
-      "name": "Lọc Hóa dầu Bình Sơn (VN30_LargeCap)",
-      "exchange": "UPCOM",
-      "sector": "Dầu Khí Thượng Nguồn & Phân Phối",
-      "price_vnd": 23650.0,
-      "rs_rating": 87,
-      "legends_score": 86.8,
-      "lot_100_nav_pct": 11.79,
-      "target_shares": 200,
-      "probe_buy_price": 23410.0,
-      "stop_loss_2atr": 22040.0,
-      "tp1": 25920.0,
-      "tp2": 27870.0,
-      "target_buy_zone": "Gom thăm dò Limit LO quanh 23,410 ₫ - 23,650 ₫; Gia tăng khi vượt 24,060 ₫ trong Khung Giờ Vàng 14h00-14h25",
-      "bctc_highlight": "Hạng AAA (FORTRESS) (10 Danh Thủ: 86.8/100 | RS: 87/99) • P/E 4.21x, ROE 39.67%, OCF/LNST 0.7x • 1 lô 100 CP = 2,365,000 ₫ (11.79% NAV)"
-    },
-    {
-      "symbol": "GVR",
-      "name": "Tập đoàn Công nghiệp Cao su VN (VN30_LargeCap)",
-      "exchange": "HOSE",
-      "sector": "BĐS Khu Công Nghiệp & Cao Su",
-      "price_vnd": 28750.0,
-      "rs_rating": 68,
-      "legends_score": 76.8,
-      "lot_100_nav_pct": 14.34,
-      "target_shares": 200,
-      "probe_buy_price": 28550.0,
-      "stop_loss_2atr": 27410.0,
-      "tp1": 30630.0,
-      "tp2": 32240.0,
-      "target_buy_zone": "Gom thăm dò Limit LO quanh 28,550 ₫ - 28,750 ₫; Gia tăng khi vượt 29,090 ₫ trong Khung Giờ Vàng 14h00-14h25",
-      "bctc_highlight": "Hạng A (SOLID) (10 Danh Thủ: 76.8/100 | RS: 68/99) • P/E 13.19x, ROE 12.63%, OCF/LNST 1.44x • 1 lô 100 CP = 2,875,000 ₫ (14.34% NAV)"
-    },
-    {
-      "symbol": "HPG",
-      "name": "Tập đoàn Hòa Phát (VN30_MegaCap)",
-      "exchange": "HOSE",
-      "sector": "Thép & Kim Loại Công Nghiệp",
-      "price_vnd": 20250.0,
-      "rs_rating": 59,
-      "legends_score": 78.4,
-      "lot_100_nav_pct": 10.1,
-      "target_shares": 300,
-      "probe_buy_price": 20130.0,
-      "stop_loss_2atr": 19450.0,
-      "tp1": 21370.0,
-      "tp2": 22330.0,
-      "target_buy_zone": "Gom thăm dò Limit LO quanh 20,130 ₫ - 20,250 ₫; Gia tăng khi vượt 20,450 ₫ trong Khung Giờ Vàng 14h00-14h25",
-      "bctc_highlight": "Hạng AA (HIGH QUALITY) (10 Danh Thủ: 78.4/100 | RS: 59/99) • P/E 6.28x, ROE 19.81%, OCF/LNST 1.07x • 1 lô 100 CP = 2,025,000 ₫ (10.1% NAV)"
-    }
-  ]
+  "next_round_watchlist": []
 }

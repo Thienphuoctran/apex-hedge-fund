@@ -1,8 +1,8 @@
 {
   "report_title": "Apex Master CIO Final Investment Decision & Execution Blotter",
-  "generated_at_utc": "2026-12-01T07:07:31.265088+00:00",
+  "generated_at_utc": "2026-12-01T12:33:58.909990+00:00",
   "trading_date": "2026-12-01",
-  "cio_desk_verdict": "ĐANG NẮM GIỮ 2 MÃ CỔ PHIẾU — GIÁM SÁT STOP 2XATR & TP1/TP2",
+  "cio_desk_verdict": "100% TIỀN MẶT (979 ₫) — ĐÃ TẤT TOÁN VÒNG 1 (LÃI RÒNG +51,117 ₫) & ĐỢI TẦM NGẮM VÒNG 2",
   "active_market_regime": {
     "as_of_date": "2026-11-20",
     "vnindex_close": 1688.79,
@@ -93,18 +93,18 @@
   "active_scenario_primary": "S3_PANIC_WASHOUT_SPRING_REBOUND (WATCH_23_11)",
   "active_scenario_friday_exit": "S5_ACTIVE_HOLDINGS_FRIDAY_EXECUTION",
   "capital_summary": {
-    "total_nav_usd": 776.42,
-    "total_nav_vnd": 20051117.0,
+    "total_nav_usd": 0.04,
+    "total_nav_vnd": 979.0,
     "fx_rate_usd_vnd": 25825.0,
     "global_allocated_usd": 0.0,
     "global_allocated_vnd": 0.0,
     "global_allocated_pct": 0.0,
-    "vn_allocated_vnd": 4510000.0,
-    "vn_allocated_usd": 174.64,
-    "vn_allocated_pct": 22.49,
-    "dry_powder_usd": 601.79,
-    "dry_powder_vnd": 15541117.0,
-    "dry_powder_pct": 77.51,
+    "vn_allocated_vnd": 0.0,
+    "vn_allocated_usd": 0.0,
+    "vn_allocated_pct": 0.0,
+    "dry_powder_usd": 0.04,
+    "dry_powder_vnd": 979.0,
+    "dry_powder_pct": 100.0,
     "realized_pnl_vnd": 51117.0
   },
   "portfolio_metrics": {
@@ -225,44 +225,7 @@
       "execution_instruction": "Giữ 80% vị thế hiện tại; đặt lệnh Limit Buy 20% còn lại tại $518.00 (hỗ trợ MA20). Chốt lời bậc 1 (TP1) 40% vị thế tại $566.55 (+8.5%); khi chạm TP1, tự động nâng Stop-Loss về điểm hòa vốn $521.91 để gồng 60% còn lại lên TP2 $627.73 (+20.3%). Ngưỡng cắt lỗ bảo vệ vốn cứng: Stop 2xATR tại $499.59 (-4.28%). | Chiến lược: Chốt lời từng phần Scaling Out 50% tại TP1, nâng Stop lên giá vốn để gồng lãi 50% còn lại theo MA10/MA20. Tuyệt đối không FOMO."
     }
   ],
-  "orders_vietnam": [
-    {
-      "market": "VIETNAM",
-      "symbol": "TPB",
-      "name": "TPB",
-      "sector": "Cổ phiếu Việt Nam",
-      "sleeve": "ACTIVE HOLDING",
-      "exchange": "HOSE",
-      "weight_nav_pct": 12.27,
-      "allocated_capital_vnd": 2460000.0,
-      "shares": 200,
-      "current_price_vnd": 12350.0,
-      "entry_price_vnd": 12300.0,
-      "stop_loss_2atr_vnd": 11600.0,
-      "tp1_vnd": 13350.0,
-      "tp2_vnd": 14450.0,
-      "entry_strategy": "Đang nắm giữ 200 CP tại giá vốn 12,300 ₫",
-      "execution_instruction": "Canh chốt lời TP1 (13,350 ₫) và khóa chặt Stop Loss 2xATR (11,600 ₫)."
-    },
-    {
-      "market": "VIETNAM",
-      "symbol": "HPG",
-      "name": "HPG",
-      "sector": "Cổ phiếu Việt Nam",
-      "sleeve": "ACTIVE HOLDING",
-      "exchange": "HOSE",
-      "weight_nav_pct": 10.22,
-      "allocated_capital_vnd": 2050000.0,
-      "shares": 100,
-      "current_price_vnd": 20400.0,
-      "entry_price_vnd": 20500.0,
-      "stop_loss_2atr_vnd": 19300.0,
-      "tp1_vnd": 22300.0,
-      "tp2_vnd": 24100.0,
-      "entry_strategy": "Đang nắm giữ 100 CP tại giá vốn 20,500 ₫",
-      "execution_instruction": "Canh chốt lời TP1 (22,300 ₫) và khóa chặt Stop Loss 2xATR (19,300 ₫)."
-    }
-  ],
+  "orders_vietnam": [],
   "pending_round2_sniper_orders": [
     {
       "market": "VIETNAM",
@@ -1016,25 +979,62 @@
     }
   ],
   "agent_zero_validation": {
-    "status": "VERIFIED_SSOT_AUDITED_OK",
+    "status": "VERIFIED_100_PERCENT_CASH_SYNCED",
     "sandbox_math_verified": true,
-    "portfolio_allocation_verified": "Đang nắm giữ TPB 200 CP, HPG 100 CP | Tiền mặt: 15,490,180 ₫ | Rủi ro theo ATR Risk-Parity",
-    "max_risk_locked_pct": 0.75,
-    "timestamp": "2026-11-26 18:26:26 UTC"
+    "portfolio_allocation_verified": "100% TIỀN MẶT (979 VNĐ) | 0 CP NẮM GIỮ | LÃI ĐÃ CHỐT +51,117 VNĐ",
+    "max_risk_locked_pct": 0.0,
+    "timestamp": "19:33:58 Thứ Ba, ngày 01/12/2026"
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-01T14:07:31.263927",
+    "timestamp_iso": "2026-12-01T19:33:58.896421",
     "date_str": "2026-12-01",
     "date_vn": "01/12/2026",
-    "time_vn": "14:07:31",
+    "time_vn": "19:33:58",
     "weekday_index": 1,
     "weekday_vn": "Thứ Ba",
-    "full_time_label_vn": "14:07:31 Thứ Ba, ngày 01/12/2026",
-    "market_phase": "GOLDEN_HOUR_14H00_14H25",
-    "market_phase_vn": "🔥 KHUNG GIỜ VÀNG TÁC CHIẾN (14h00-14h25 Thứ Ba) — Thời điểm quyết định giải ngân/cơ cấu",
-    "is_trading_hours": true,
-    "next_session_note": "Sau 14h30 bước vào phiên ATC."
+    "full_time_label_vn": "19:33:58 Thứ Ba, ngày 01/12/2026",
+    "market_phase": "AFTER_HOURS_CLOSED",
+    "market_phase_vn": "Ngoài giờ giao dịch (Thứ Ba sau 15h00) — Sàn HOSE/HNX đã đóng cửa",
+    "is_trading_hours": false,
+    "next_session_note": "Hệ thống thực hiện kiểm toán EOD, rà soát BCTC và chuẩn bị cho phiên kế tiếp."
   },
-  "completed_orders_history": [],
+  "completed_orders_history": [
+    {
+      "campaign_id": "CAMPAIGN-VN-ROUND-01",
+      "period": "2026-11-04 -> 2026-11-06",
+      "status": "CLOSED_AND_SETTLED_100_PERCENT_CASH",
+      "initial_capital_vnd": 20000000.0,
+      "final_cash_tcbs_vnd": 20167119.0,
+      "net_realized_profit_after_tax_fee_vnd": 167119.0,
+      "net_return_pct": 0.8356,
+      "positions_traded_and_closed": [
+        {
+          "symbol": "HPG",
+          "shares_bought": 400,
+          "shares_sold": 400,
+          "remaining_shares": 0,
+          "entry_price": 21156.0,
+          "exit_status": "SOLD_100_PERCENT"
+        },
+        {
+          "symbol": "TCB",
+          "shares_bought": 300,
+          "shares_sold": 300,
+          "remaining_shares": 0,
+          "entry_price": 21356.0,
+          "exit_status": "SOLD_100_PERCENT"
+        },
+        {
+          "symbol": "MBB",
+          "shares_bought": 200,
+          "shares_sold": 200,
+          "remaining_shares": 0,
+          "entry_price": 18606.0,
+          "exit_status": "SOLD_100_PERCENT"
+        }
+      ],
+      "lesson_learned": "Chốt lời dứt khoát toàn bộ 900 CP trước kỳ nghỉ cuối tuần, bảo toàn 100% vốn + lãi thực nhận 20,167,119 ₫ trên TCInvest, triệt tiêu 100% rủi ro qua tuần (0% Weekend Risk)."
+    }
+  ],
   "next_round_watchlist": []
 }

@@ -5,7 +5,7 @@
   "account_id": "105C307855",
   "cash_balance_vnd": 15541117.0,
   "total_nav_vnd": 20051117.0,
-  "status": "ACTIVE_HOLDING",
+  "status": "ALL_POSITIONS_CLOSED_100_PERCENT_CASH",
   "architecture": "5_BLOCS_UNIFIED_APEX_V7",
   "ten_commandments": [
     {
@@ -88,8 +88,8 @@
     "14:20",
     "15:45"
   ],
-  "enforced_strategy": "RISK_PARITY_STOP_2XATR",
-  "realized_cash_vnd": 15541117.0,
+  "enforced_strategy": "100_PERCENT_CASH_PROTECTED",
+  "realized_cash_vnd": 979.0,
   "realized_pnl_vnd": 51117.0,
-  "audit_timestamp": "2026-12-01_14h07_dynamic_sync"
+  "audit_timestamp": "2026-12-01_19h33_dynamic_sync"
 }
