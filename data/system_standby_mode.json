@@ -1,10 +1,10 @@
 {
   "version": "1.0",
-  "standby_active": false,
-  "mode_code": "ACTIVE_TRADING_MODE",
-  "activated_at_ict": "2026-11-26 21:25:00 ICT",
+  "standby_active": true,
+  "mode_code": "MARKET_HIBERNATION_RECOVERY_RADAR",
+  "activated_at_ict": "2026-12-02 13:07:09 ICT",
   "activated_by": "Chủ tịch Trần Quốc Thiên Phước",
-  "reason": "Chủ tịch xác nhận quay lại giao dịch từ Thứ Tư 02/12/2026 & chốt số dư tất toán TCBS 979 đ (0 CP)",
+  "reason": "Phiên 02/12/2026 13:05 suy yếu diện rộng (ALLSHARE -0.65% 61T/175G, VNX50 -0.66% 9T/40G, HNX30 -1.59% 1T/21G) -> Chủ tịch chỉ thị bỏ qua, bật lại Ngủ Đông chờ Victor báo phục hồi.",
   "keep_data_crawlers": true,
   "telegram_policy": {
     "eod_only_james_palmer": true,
@@ -27,5 +27,5 @@
     "ftd_min_vol_pace_ratio": 1.05,
     "ftd_min_buy_up_pct": 62.0
   },
-  "updated_at_ict": "2026-12-01 17:35:59 ICT"
+  "updated_at_ict": "2026-12-02 13:07:09 ICT"
 }
