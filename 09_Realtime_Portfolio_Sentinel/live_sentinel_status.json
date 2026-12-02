@@ -1,5 +1,5 @@
 {
-  "last_scan_utc": "2026-12-01T17:09:12.770074+00:00",
+  "last_scan_utc": "2026-12-02T13:59:57.749792+00:00",
   "total_positions_monitored": 0,
   "emergency_alerts_active": 0,
   "take_profit_alerts_active": 0,
@@ -23,17 +23,17 @@
     ]
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-02T00:09:12.767675",
+    "timestamp_iso": "2026-12-02T20:59:57.747386",
     "date_str": "2026-12-02",
     "date_vn": "02/12/2026",
-    "time_vn": "00:09:12",
+    "time_vn": "20:59:57",
     "weekday_index": 2,
     "weekday_vn": "Thứ Tư",
-    "full_time_label_vn": "00:09:12 Thứ Tư, ngày 02/12/2026",
-    "market_phase": "PRE_MARKET_PREPARATION",
-    "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Tư) — Chuẩn bị kế hoạch tác chiến",
+    "full_time_label_vn": "20:59:57 Thứ Tư, ngày 02/12/2026",
+    "market_phase": "AFTER_HOURS_CLOSED",
+    "market_phase_vn": "Ngoài giờ giao dịch (Thứ Tư sau 15h00) — Sàn HOSE/HNX đã đóng cửa",
     "is_trading_hours": false,
-    "next_session_note": "Đợi qua 09:15 (sau ATO) để quan sát cung cầu thực chất."
+    "next_session_note": "Hệ thống thực hiện kiểm toán EOD, rà soát BCTC và chuẩn bị cho phiên kế tiếp."
   },
   "cash_balance_vnd": 979.0,
   "realized_pnl_vnd": 51117.0,
