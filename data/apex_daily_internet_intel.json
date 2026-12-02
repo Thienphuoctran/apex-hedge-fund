@@ -1,11 +1,11 @@
 {
   "engine": "APEX_DAILY_INTERNET_INTEL_CRAWLER_V7",
-  "crawled_at": "2026-12-01 23:28:32",
-  "crawl_date": "2026-12-01",
-  "elapsed_sec": 42.12,
+  "crawled_at": "2026-12-02 12:46:16",
+  "crawl_date": "2026-12-02",
+  "elapsed_sec": 51.74,
   "target_tickers_count": 39,
   "freshness_sla": {
-    "crawled_at_ict": "2026-12-01 23:28:32",
+    "crawled_at_ict": "2026-12-02 12:46:16",
     "bctc_age_hours": 0.0,
     "bctc_stocks_count": 145,
     "latest_ohlcv_bar_date": "2026-11-23",
@@ -14,25 +14,25 @@
     "sla_status": "HEALTHY"
   },
   "summary_counts": {
-    "total_news_articles": 546,
-    "corp_vietcap_cafef_articles": 305,
+    "total_news_articles": 396,
+    "corp_vietcap_cafef_articles": 150,
     "rss_articles": 250,
     "rss_sources_online": 13,
-    "tickers_with_live_news": 39,
+    "tickers_with_live_news": 30,
     "verified_ir_portals": 11,
     "tavily_live_hits": 0,
     "sec_edgar_filings": 6,
-    "sqlite_fts_indexed": 546
+    "sqlite_fts_indexed": 396
   },
   "bctc_and_ohlcv_freshness": {
     "vn_bctc_exists": true,
     "us_bctc_exists": true,
-    "vn_crawled_at": "2026-12-01 23:28:32",
+    "vn_crawled_at": "2026-12-02 12:46:15",
     "vn_age_hours": 0.0,
     "vn_stocks_count": 145,
     "latest_ohlcv_bar_date": "2026-11-23",
     "vnindex_last_close": 1697.14,
-    "us_crawled_at": "2026-12-01 23:28:32",
+    "us_crawled_at": "2026-12-02 12:46:15",
     "us_stocks_count": 12,
     "is_fresh_under_24h": true,
     "latest_quarter_distribution": {
@@ -44,8 +44,8 @@
   "ticker_corporate_intel": {
     "BAF": {
       "symbol": "BAF",
-      "news_count": 9,
-      "avg_sentiment": 0.271,
+      "news_count": 5,
+      "avg_sentiment": 0.488,
       "positive_count": 5,
       "negative_count": 0,
       "latest_headline": "BAF: “Phép thử” với BAF",
@@ -121,14 +121,27 @@
     },
     "BID": {
       "symbol": "BID",
-      "news_count": 9,
-      "avg_sentiment": 0.2,
-      "positive_count": 4,
+      "news_count": 5,
+      "avg_sentiment": 0.45,
+      "positive_count": 5,
       "negative_count": 0,
-      "latest_headline": "BID: BIDV tài trợ hơn 70% vốn cho dự án xử lý khí thải nhiệt điện Hải Phòng",
-      "latest_date": "2026-12-01 19:00:00",
+      "latest_headline": "BID: Huy động thêm 460 tỷ đồng qua kênh trái phiếu",
+      "latest_date": "2026-12-02 11:32:00",
       "errors": [],
       "top_items": [
+        {
+          "symbol": "BID",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/FireAnt",
+          "title": "BID: Huy động thêm 460 tỷ đồng qua kênh trái phiếu",
+          "summary": "BIDV vừa huy động thành công 460 tỷ đồng qua phát hành trái phiếu trong nước, kỳ hạn 5 năm và lãi suất cố định 8,2%/năm.",
+          "url": "https://fireant.vn/bai-viet/bid-huy-dong-them-460-ty-dong-qua-kenh-trai-phieu/42997011",
+          "published_at": "2026-12-02 11:32:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.45,
+          "category": "DIVIDEND_ESOP",
+          "urgency": "MEDIUM"
+        },
         {
           "symbol": "BID",
           "source_channel": "VIETCAP_AI_NEWS",
@@ -180,32 +193,32 @@
           "sentiment_score": 0.45,
           "category": "DIVIDEND_ESOP",
           "urgency": "MEDIUM"
-        },
-        {
-          "symbol": "BID",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/FireAnt",
-          "title": "BID: Chuyên gia của BIDV: Phát hiện tài khoản khách hàng có rất nhiều tiền, đừng vội gợi ý khách đầu tư",
-          "summary": "Theo vị chuyên gia, cá nhân hóa ở mức độ tốt đòi hỏi AI phải đưa ra những gợi ý có lý do, trong khi nhân viên ngân hàng trực tiếp tương tác cần tôn trọng lựa chọn của khách hàng.",
-          "url": "https://fireant.vn/bai-viet/bid-chuyen-gia-cua-bidv-phat-hien-tai-khoan-khach-hang-co-rat-nhieu-tien-dung-voi-goi-y-khach-dau-tu/42965393",
-          "published_at": "2026-11-30 11:09:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
         }
       ]
     },
     "BSR": {
       "symbol": "BSR",
-      "news_count": 9,
-      "avg_sentiment": 0.357,
-      "positive_count": 6,
+      "news_count": 5,
+      "avg_sentiment": 0.642,
+      "positive_count": 5,
       "negative_count": 0,
-      "latest_headline": "BSR: BSR – IC mở rộng kết nối nghiên cứu, công nghệ và nguồn nhân lực",
-      "latest_date": "2026-12-01 17:06:00",
+      "latest_headline": "BSR: BSR bàn giao mặt bằng dự án 1,5 tỷ USD mở rộng nhà máy lọc dầu đầu tiên tại Việt Nam",
+      "latest_date": "2026-12-02 09:32:00",
       "errors": [],
       "top_items": [
+        {
+          "symbol": "BSR",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Người quan sát",
+          "title": "BSR: BSR bàn giao mặt bằng dự án 1,5 tỷ USD mở rộng nhà máy lọc dầu đầu tiên tại Việt Nam",
+          "summary": "Sau gần 10 tháng san lấp, liên danh nhà thầu EPC đã tiếp nhận 36,3ha mặt bằng tại Dung Quất để khảo sát và triển khai các công việc theo hợp đồng.",
+          "url": "https://nguoiquansat.vn/bsr-ban-giao-mat-bang-du-an-1-5-ty-usd-mo-rong-nha-may-loc-dau-dau-tien-tai-viet-nam-331226.html",
+          "published_at": "2026-12-02 09:32:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.61,
+          "category": "MACRO_SBV_FED",
+          "urgency": "HIGH"
+        },
         {
           "symbol": "BSR",
           "source_channel": "VIETCAP_AI_NEWS",
@@ -257,164 +270,58 @@
           "sentiment_score": 0.77,
           "category": "MACRO_SBV_FED",
           "urgency": "HIGH"
-        },
-        {
-          "symbol": "BSR",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/Markettimes",
-          "title": "BSR: Nhìn lại một thập niên bền bỉ kiến tạo \"lá chắn\" an toàn tại BSR",
-          "summary": "Nhà máy Lọc dầu (NMLD) Dung Quất chính thức đạt mốc 60 triệu giờ công an toàn, không xảy ra tai nạn lao động mất ngày công vào ngày 25/11.",
-          "url": "https://markettimes.vn/nhin-lai-mot-thap-nien-ben-bi-kien-tao-la-chan-an-toan-tai-bsr-134857.html",
-          "published_at": "2026-11-26 10:47:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.45,
-          "category": "MACRO_SBV_FED",
-          "urgency": "HIGH"
         }
       ]
     },
     "CEO": {
       "symbol": "CEO",
-      "news_count": 4,
+      "news_count": 0,
       "avg_sentiment": 0.0,
       "positive_count": 0,
       "negative_count": 0,
-      "latest_headline": "CEO: Báo cáo tài chính quý 3/2026 (công ty mẹ)",
-      "latest_date": "02/11/2026 15:23",
+      "latest_headline": "",
+      "latest_date": "",
       "errors": [
         "Vietcap:The read operation timed out"
       ],
-      "top_items": [
-        {
-          "symbol": "CEO",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "CEO: Báo cáo tài chính quý 3/2026 (công ty mẹ)",
-          "summary": "[CEO - CafeF Doanh nghiệp @ 02/11/2026 15:23] CEO: Báo cáo tài chính quý 3/2026 (công ty mẹ)",
-          "url": "https://cafef.vn/du-lieu/CEO-3012530/ceo-bao-cao-tai-chinh-quy-32026-cong-ty-me.chn?utm_source=du-lieu.chn",
-          "published_at": "02/11/2026 15:23",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "BCTC_EARNINGS",
-          "urgency": "HIGH"
-        },
-        {
-          "symbol": "CEO",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "CEO: Báo cáo tài chính quý 3/2026",
-          "summary": "[CEO - CafeF Doanh nghiệp @ 02/11/2026 15:21] CEO: Báo cáo tài chính quý 3/2026",
-          "url": "https://cafef.vn/du-lieu/CEO-3012516/ceo-bao-cao-tai-chinh-quy-32026.chn?utm_source=du-lieu.chn",
-          "published_at": "02/11/2026 15:21",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "BCTC_EARNINGS",
-          "urgency": "HIGH"
-        },
-        {
-          "symbol": "CEO",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "CEO Group lập thêm một công ty con",
-          "summary": "[CEO - CafeF Doanh nghiệp @ 23/09/2026 16:15] CEO Group lập thêm một công ty con",
-          "url": "https://cafef.vn/ceo-group-lap-them-mot-cong-ty-con-188260923161517652.chn?utm_source=du-lieu.chn",
-          "published_at": "23/09/2026 16:15",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "CEO",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "CEO: Nghị quyết HĐQT góp vốn thành lập công ty con",
-          "summary": "[CEO - CafeF Doanh nghiệp @ 22/09/2026 00:00] CEO: Nghị quyết HĐQT góp vốn thành lập công ty con",
-          "url": "https://cafef.vn/du-lieu/CEO-2981598/ceo-nghi-quyet-hdqt-gop-von-thanh-lap-cong-ty-con.chn?utm_source=du-lieu.chn",
-          "published_at": "22/09/2026 00:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        }
-      ]
+      "top_items": []
     },
     "CII": {
       "symbol": "CII",
-      "news_count": 4,
+      "news_count": 0,
       "avg_sentiment": 0.0,
       "positive_count": 0,
       "negative_count": 0,
-      "latest_headline": "CII: Báo cáo thay đổi phương án sử dụng vốn trái phiếu chuyển đổi CII426001",
-      "latest_date": "26/11/2026 16:30",
+      "latest_headline": "",
+      "latest_date": "",
       "errors": [
         "Vietcap:The read operation timed out"
       ],
-      "top_items": [
-        {
-          "symbol": "CII",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "CII: Báo cáo thay đổi phương án sử dụng vốn trái phiếu chuyển đổi CII426001",
-          "summary": "[CII - CafeF Doanh nghiệp @ 26/11/2026 16:30] CII: Báo cáo thay đổi phương án sử dụng vốn trái phiếu chuyển đổi CII426001",
-          "url": "https://cafef.vn/du-lieu/CII-3029398/cii-bao-cao-thay-doi-phuong-an-su-dung-von-trai-phieu-chuyen-doi-cii426001.chn?utm_source=du-lieu.chn",
-          "published_at": "26/11/2026 16:30",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "CII",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "CII: Nhận được công văn của UBCKNN về tài liệu báo cáo kết quả chào bán trái phiếu chuyển đổi ra công chúng",
-          "summary": "[CII - CafeF Doanh nghiệp @ 26/11/2026 14:17] CII: Nhận được công văn của UBCKNN về tài liệu báo cáo kết quả chào bán trái phiếu chuyển đổi ra công chúng",
-          "url": "https://cafef.vn/du-lieu/CII-3029211/cii-nhan-duoc-cong-van-cua-ubcknn-ve-tai-lieu-bao-cao-ket-qua-chao-ban-trai-phieu-chuyen-doi-ra-cong-chung.chn?utm_source=du-lieu.chn",
-          "published_at": "26/11/2026 14:17",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "CII",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "CII: Nghị quyết HĐQT thông qua điều chỉnh phương án sử dụng vốn Trái phiếu chuyển đổi CII426001",
-          "summary": "[CII - CafeF Doanh nghiệp @ 26/11/2026 00:00] CII: Nghị quyết HĐQT thông qua điều chỉnh phương án sử dụng vốn Trái phiếu chuyển đổi CII426001",
-          "url": "https://cafef.vn/du-lieu/CII-3029206/cii-nghi-quyet-hdqt-thong-qua-dieu-chinh-phuong-an-su-dung-von-trai-phieu-chuyen-doi-cii426001.chn?utm_source=du-lieu.chn",
-          "published_at": "26/11/2026 00:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "CII",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "CII: Báo cáo kết quả đợt chào bán trái phiếu CII426001",
-          "summary": "[CII - CafeF Doanh nghiệp @ 25/11/2026 15:33] CII: Báo cáo kết quả đợt chào bán trái phiếu CII426001",
-          "url": "https://cafef.vn/du-lieu/CII-3028476/cii-bao-cao-ket-qua-dot-chao-ban-trai-phieu-cii426001.chn?utm_source=du-lieu.chn",
-          "published_at": "25/11/2026 15:33",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        }
-      ]
+      "top_items": []
     },
     "CTG": {
       "symbol": "CTG",
-      "news_count": 9,
-      "avg_sentiment": 0.168,
-      "positive_count": 3,
+      "news_count": 5,
+      "avg_sentiment": 0.204,
+      "positive_count": 2,
       "negative_count": 0,
-      "latest_headline": "CTG: Ngân hàng tăng rao bán nợ, từ vài trăm nghìn đến hàng chục tỷ đồng",
-      "latest_date": "2026-12-01 17:50:00",
+      "latest_headline": "CTG: Tổng tài sản của một ngân hàng Big4 bất ngờ giảm hơn 10.000 tỷ đồng – Lần đầu tiên thu hẹp quy mô sau 5 năm",
+      "latest_date": "2026-12-02 10:59:00",
       "errors": [],
       "top_items": [
+        {
+          "symbol": "CTG",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/FireAnt",
+          "title": "CTG: Tổng tài sản của một ngân hàng Big4 bất ngờ giảm hơn 10.000 tỷ đồng – Lần đầu tiên thu hẹp quy mô sau 5 năm",
+          "summary": "Sau 19 quý tăng trưởng liên tiếp, tổng tài sản của ngân hàng này bất ngờ sụt giảm trong quý III/2026. Tuy nhiên, dư nợ cho vay và tiền gửi khách hàng vẫn tăng thêm hàng chục nghìn tỷ đồng, trong khi lợi nhuận 9 tháng tăng gần 34% so với cùng kỳ.",
+          "url": "https://fireant.vn/bai-viet/ctg-tong-tai-san-cua-mot-ngan-hang-big4-bat-ngo-giam-hon-10000-ty-dong-lan-dau-tien-thu-hep-quy-mo-sau-5-nam/42996009",
+          "published_at": "2026-12-02 10:59:00",
+          "sentiment_label": "Neutral",
+          "sentiment_score": -0.04,
+          "category": "BCTC_EARNINGS",
+          "urgency": "HIGH"
+        },
         {
           "symbol": "CTG",
           "source_channel": "VIETCAP_AI_NEWS",
@@ -466,94 +373,28 @@
           "sentiment_score": 0.0,
           "category": "MARKET_GENERAL",
           "urgency": "NORMAL"
-        },
-        {
-          "symbol": "CTG",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/Người quan sát",
-          "title": "CTG: VietinBank sắp chào bán 4.000 tỷ đồng trái phiếu",
-          "summary": "VietinBank chuẩn bị chào bán 4.000 tỷ đồng trái phiếu kỳ hạn 6 năm để bổ sung vốn cấp 2 và phục vụ hoạt động cho vay.",
-          "url": "https://nguoiquansat.vn/vietinbank-sap-chao-ban-4-000-ty-dong-trai-phieu-330199.html",
-          "published_at": "2026-11-26 14:21:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.45,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
         }
       ]
     },
     "DGC": {
       "symbol": "DGC",
-      "news_count": 4,
+      "news_count": 0,
       "avg_sentiment": 0.0,
       "positive_count": 0,
       "negative_count": 0,
-      "latest_headline": "DGC: Quyết định về việc đưa cổ phiếu ra khỏi diện hạn chế giao dịch",
-      "latest_date": "01/12/2026 14:32",
+      "latest_headline": "",
+      "latest_date": "",
       "errors": [
         "Vietcap:The read operation timed out"
       ],
-      "top_items": [
-        {
-          "symbol": "DGC",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "DGC: Quyết định về việc đưa cổ phiếu ra khỏi diện hạn chế giao dịch",
-          "summary": "[DGC - CafeF Doanh nghiệp @ 01/12/2026 14:32] DGC: Quyết định về việc đưa cổ phiếu ra khỏi diện hạn chế giao dịch",
-          "url": "https://cafef.vn/du-lieu/DGC-3032854/dgc-quyet-dinh-ve-viec-dua-co-phieu-ra-khoi-dien-han-che-giao-dich.chn?utm_source=du-lieu.chn",
-          "published_at": "01/12/2026 14:32",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "DGC",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "DGC: Thông báo về tình trạng chứng khoán của cổ phiếu",
-          "summary": "[DGC - CafeF Doanh nghiệp @ 01/12/2026 14:31] DGC: Thông báo về tình trạng chứng khoán của cổ phiếu",
-          "url": "https://cafef.vn/du-lieu/DGC-3032853/dgc-thong-bao-ve-tinh-trang-chung-khoan-cua-co-phieu.chn?utm_source=du-lieu.chn",
-          "published_at": "01/12/2026 14:31",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "DGC",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "DGC: Thông báo giao dịch cổ phiếu của người có liên quan của Người nội bộ Nguyễn Thị Lan",
-          "summary": "[DGC - CafeF Doanh nghiệp @ 01/12/2026 14:30] DGC: Thông báo giao dịch cổ phiếu của người có liên quan của Người nội bộ Nguyễn Thị Lan",
-          "url": "https://cafef.vn/du-lieu/DGC-3032852/dgc-thong-bao-giao-dich-co-phieu-cua-nguoi-co-lien-quan-cua-nguoi-noi-bo-nguyen-thi-lan.chn?utm_source=du-lieu.chn",
-          "published_at": "01/12/2026 14:30",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MA_INSIDER",
-          "urgency": "MEDIUM"
-        },
-        {
-          "symbol": "DGC",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "Thấy gì từ việc loạt \"ngôi sao\" một thời PNJ, FPT, DGC lao dốc 60-85% từ đỉnh?",
-          "summary": "[DGC - CafeF Doanh nghiệp @ 26/11/2026 00:02] Thấy gì từ việc loạt \"ngôi sao\" một thời PNJ, FPT, DGC lao dốc 60-85% từ đỉnh?",
-          "url": "https://cafef.vn/thay-gi-tu-viec-loat-ngoi-sao-mot-thoi-pnj-fpt-dgc-lao-doc-6085-tu-dinh-188261125110420162.chn?utm_source=du-lieu.chn",
-          "published_at": "26/11/2026 00:02",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        }
-      ]
+      "top_items": []
     },
     "DPM": {
       "symbol": "DPM",
-      "news_count": 9,
-      "avg_sentiment": 0.263,
-      "positive_count": 6,
-      "negative_count": 1,
+      "news_count": 5,
+      "avg_sentiment": 0.482,
+      "positive_count": 5,
+      "negative_count": 0,
       "latest_headline": "DPM: Đạm Phú Mỹ nâng kế hoạch lợi nhuận năm 2026 lên hơn gấp đôi",
       "latest_date": "2026-11-09 10:39:00",
       "errors": [],
@@ -627,8 +468,8 @@
     },
     "FPT": {
       "symbol": "FPT",
-      "news_count": 9,
-      "avg_sentiment": 0.131,
+      "news_count": 5,
+      "avg_sentiment": 0.236,
       "positive_count": 3,
       "negative_count": 1,
       "latest_headline": "FPT: Tự doanh bán ròng hơn trăm tỷ đồng, FPT chịu áp lực lớn nhất",
@@ -704,9 +545,9 @@
     },
     "GAS": {
       "symbol": "GAS",
-      "news_count": 9,
-      "avg_sentiment": 0.286,
-      "positive_count": 6,
+      "news_count": 5,
+      "avg_sentiment": 0.482,
+      "positive_count": 5,
       "negative_count": 0,
       "latest_headline": "GAS: Doanh nghiệp Việt bắt tay 'ông lớn' năng lượng châu Âu, phát triển dự án LNG công suất 54.600 tấn/năm",
       "latest_date": "2026-11-27 11:00:00",
@@ -781,8 +622,8 @@
     },
     "HDB": {
       "symbol": "HDB",
-      "news_count": 9,
-      "avg_sentiment": 0.136,
+      "news_count": 5,
+      "avg_sentiment": 0.244,
       "positive_count": 3,
       "negative_count": 0,
       "latest_headline": "HDB: HDBank dự kiến huy động 10.000 tỷ đồng trái phiếu",
@@ -858,80 +699,40 @@
     },
     "HDG": {
       "symbol": "HDG",
-      "news_count": 4,
-      "avg_sentiment": -0.2,
+      "news_count": 0,
+      "avg_sentiment": 0.0,
       "positive_count": 0,
-      "negative_count": 3,
-      "latest_headline": "HDG: Giải trình biến động KQKD trên BCTC quý 3/2026 so với cùng kỳ năm trước",
-      "latest_date": "02/11/2026 16:57",
+      "negative_count": 0,
+      "latest_headline": "",
+      "latest_date": "",
       "errors": [
         "Vietcap:The read operation timed out"
       ],
-      "top_items": [
-        {
-          "symbol": "HDG",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "HDG: Giải trình biến động KQKD trên BCTC quý 3/2026 so với cùng kỳ năm trước",
-          "summary": "[HDG - CafeF Doanh nghiệp @ 02/11/2026 16:57] HDG: Giải trình biến động KQKD trên BCTC quý 3/2026 so với cùng kỳ năm trước",
-          "url": "https://cafef.vn/du-lieu/HDG-3012734/hdg-giai-trinh-bien-dong-kqkd-tren-bctc-quy-32026-so-voi-cung-ky-nam-truoc.chn?utm_source=du-lieu.chn",
-          "published_at": "02/11/2026 16:57",
-          "sentiment_label": "Negative",
-          "sentiment_score": -0.2,
-          "category": "BCTC_EARNINGS",
-          "urgency": "HIGH"
-        },
-        {
-          "symbol": "HDG",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "Tập đoàn Hà Đô bị phạt và truy thu thuế hơn 3 tỷ đồng",
-          "summary": "[HDG - CafeF Doanh nghiệp @ 19/10/2026 16:14] Tập đoàn Hà Đô bị phạt và truy thu thuế hơn 3 tỷ đồng",
-          "url": "https://cafef.vn/tap-doan-ha-do-bi-phat-va-truy-thu-thue-hon-3-ty-dong-188261019155547581.chn?utm_source=du-lieu.chn",
-          "published_at": "19/10/2026 16:14",
-          "sentiment_label": "Negative",
-          "sentiment_score": -0.2,
-          "category": "RISK_WARNING",
-          "urgency": "HIGH"
-        },
-        {
-          "symbol": "HDG",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "HDG: Thông báo Quyết định của Thuế Tp. Hà Nội về việc xử phạt vi phạm hành chính về thuế",
-          "summary": "[HDG - CafeF Doanh nghiệp @ 19/10/2026 13:21] HDG: Thông báo Quyết định của Thuế Tp. Hà Nội về việc xử phạt vi phạm hành chính về thuế",
-          "url": "https://cafef.vn/du-lieu/HDG-3001217/hdg-thong-bao-quyet-dinh-cua-thue-tp-ha-noi-ve-viec-xu-phat-vi-pham-hanh-chinh-ve-thue.chn?utm_source=du-lieu.chn",
-          "published_at": "19/10/2026 13:21",
-          "sentiment_label": "Negative",
-          "sentiment_score": -0.4,
-          "category": "RISK_WARNING",
-          "urgency": "HIGH"
-        },
-        {
-          "symbol": "HDG",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "Hà Đô nhận chuyển nhượng cổ phần Điện gió Bình Gia từ 2 lãnh đạo",
-          "summary": "[HDG - CafeF Doanh nghiệp @ 22/09/2026 08:05] Hà Đô nhận chuyển nhượng cổ phần Điện gió Bình Gia từ 2 lãnh đạo",
-          "url": "https://cafef.vn/ha-do-nhan-chuyen-nhuong-co-phan-dien-gio-binh-gia-tu-2-lanh-dao-188260922073631542.chn?utm_source=du-lieu.chn",
-          "published_at": "22/09/2026 08:05",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        }
-      ]
+      "top_items": []
     },
     "HPG": {
       "symbol": "HPG",
-      "news_count": 9,
-      "avg_sentiment": 0.2,
+      "news_count": 5,
+      "avg_sentiment": 0.36,
       "positive_count": 4,
       "negative_count": 0,
-      "latest_headline": "HPG: Tạm dừng xây 'cú đấm thép' 86.000 tỷ đồng, tỷ phú Trần Đình Long dồn lực cho nước đi mới",
-      "latest_date": "2026-12-01 09:56:00",
+      "latest_headline": "HPG: Hòa Phát lập công ty 100 tỷ đồng, con trai tỷ phú Trần Đình Long được giao quản lý vốn",
+      "latest_date": "2026-12-01 23:07:29",
       "errors": [],
       "top_items": [
+        {
+          "symbol": "HPG",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Vietstock",
+          "title": "HPG: Hòa Phát lập công ty 100 tỷ đồng, con trai tỷ phú Trần Đình Long được giao quản lý vốn",
+          "summary": "Hòa Phát (HOSE: HPG) vừa thành lập thêm một công ty con có vốn điều lệ 100 tỷ đồng trong lĩnh vực nguyên vật liệu. Đáng chú ý, người được giao quản lý phần vốn góp gần như toàn bộ của tập đoàn tại doanh nghiệp mới là ông Trần Vũ Minh, con trai Chủ tịch Trần Đình Long.",
+          "url": "https://vietstock.vn/2026/12/hoa-phat-lap-cong-ty-100-ty-dong-con-trai-ty-phu-tran-dinh-long-duoc-giao-quan-ly-von-737-1519821.htm",
+          "published_at": "2026-12-01 23:07:29",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.45,
+          "category": "MARKET_GENERAL",
+          "urgency": "NORMAL"
+        },
         {
           "symbol": "HPG",
           "source_channel": "VIETCAP_AI_NEWS",
@@ -983,26 +784,13 @@
           "sentiment_score": 0.45,
           "category": "MARKET_GENERAL",
           "urgency": "NORMAL"
-        },
-        {
-          "symbol": "HPG",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/Người quan sát",
-          "title": "HPG: Doanh nghiệp Trung Quốc cân nhắc mua thép của tỷ phú Trần Đình Long sau chuyến khảo sát trực tiếp tại Việt Nam",
-          "summary": "Một doanh nghiệp Trung Quốc đang tìm kiếm nguồn cung ống thép chất lượng cao, trong đó sản phẩm của Hòa Phát (HPG) thu hút sự quan tâm nhờ lợi thế về giá bán và tiến độ giao hàng.",
-          "url": "https://nguoiquansat.vn/doanh-nghiep-trung-quoc-can-nhac-mua-thep-cua-ty-phu-tran-dinh-long-sau-chuyen-khao-sat-truc-tiep-tai-viet-nam-330560.html",
-          "published_at": "2026-11-28 10:21:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.45,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
         }
       ]
     },
     "KDH": {
       "symbol": "KDH",
-      "news_count": 9,
-      "avg_sentiment": 0.25,
+      "news_count": 5,
+      "avg_sentiment": 0.45,
       "positive_count": 5,
       "negative_count": 0,
       "latest_headline": "KDH: Nhóm VinaCapital mua thêm 1 triệu cổ phiếu Nhà Khang Điền (KDH)",
@@ -1078,8 +866,8 @@
     },
     "MBB": {
       "symbol": "MBB",
-      "news_count": 9,
-      "avg_sentiment": 0.321,
+      "news_count": 5,
+      "avg_sentiment": 0.578,
       "positive_count": 5,
       "negative_count": 0,
       "latest_headline": "MBB: Mirae Asset nâng giá mục tiêu MBB, dự báo tăng trưởng tín dụng cả năm đạt 31,5%",
@@ -1155,14 +943,27 @@
     },
     "MSB": {
       "symbol": "MSB",
-      "news_count": 9,
-      "avg_sentiment": 0.236,
+      "news_count": 5,
+      "avg_sentiment": 0.36,
       "positive_count": 4,
       "negative_count": 0,
-      "latest_headline": "MSB: Chào bán 2.000 tỷ đồng trái phiếu ra công chúng",
-      "latest_date": "2026-12-01 16:06:00",
+      "latest_headline": "MSB: MSB chào bán cổ phiếu, tăng vốn điều lệ",
+      "latest_date": "2026-12-02 11:00:00",
       "errors": [],
       "top_items": [
+        {
+          "symbol": "MSB",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Tạp chí Diễn đàn Doanh nghiệp",
+          "title": "MSB: MSB chào bán cổ phiếu, tăng vốn điều lệ",
+          "summary": "Ngân hàng TMCP Hàng Hải Việt Nam (HOSE: MSB) vừa chính thức thông báo triển khai phương án chào bán thêm cổ phiếu ra công chúng cho cổ đông hiện hữu sau khi được Ủy ban Chứng khoán Nhà nước (UBCKNN) cấp Giấy chứng nhận đăng ký chào bán...",
+          "url": "https://diendandoanhnghiep.vn/msb-chao-ban-co-phieu-tang-von-dieu-le-10188320.html",
+          "published_at": "2026-12-02 11:00:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.45,
+          "category": "MARKET_GENERAL",
+          "urgency": "NORMAL"
+        },
         {
           "symbol": "MSB",
           "source_channel": "VIETCAP_AI_NEWS",
@@ -1214,164 +1015,58 @@
           "sentiment_score": 0.45,
           "category": "DIVIDEND_ESOP",
           "urgency": "MEDIUM"
-        },
-        {
-          "symbol": "MSB",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/FireAnt",
-          "title": "MSB: Ngân hàng tăng vốn, thêm nguồn lực cho tăng trưởng tín dụng",
-          "summary": "Tăng vốn điều lệ không chỉ giúp các ngân hàng củng cố năng lực tài chính, nâng cao khả năng đáp ứng các chuẩn mực an toàn vốn mà còn tạo thêm dư địa để mở rộng tín dụng, đáp ứng nhu cầu vốn ngày càng lớn của nền kinh tế.",
-          "url": "https://fireant.vn/bai-viet/msb-ngan-hang-tang-von-them-nguon-luc-cho-tang-truong-tin-dung/42955671",
-          "published_at": "2026-11-28 06:43:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.77,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
         }
       ]
     },
     "MSH": {
       "symbol": "MSH",
-      "news_count": 4,
-      "avg_sentiment": -0.1,
-      "positive_count": 0,
-      "negative_count": 2,
-      "latest_headline": "MSH: 26.11.2026, ngày GDKHQ tạm ứng cổ tức năm 2026 bằng tiền (4.000 đ/cp)",
-      "latest_date": "20/11/2026 00:00",
-      "errors": [
-        "Vietcap:The read operation timed out"
-      ],
-      "top_items": [
-        {
-          "symbol": "MSH",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "MSH: 26.11.2026, ngày GDKHQ tạm ứng cổ tức năm 2026 bằng tiền (4.000 đ/cp)",
-          "summary": "[MSH - CafeF Doanh nghiệp @ 20/11/2026 00:00] MSH: 26.11.2026, ngày GDKHQ tạm ứng cổ tức năm 2026 bằng tiền (4.000 đ/cp)",
-          "url": "https://cafef.vn/du-lieu/MSH-3025589/msh-26112026-ngay-gdkhq-tam-ung-co-tuc-nam-2026-bang-tien-4000-dcp.chn?utm_source=du-lieu.chn",
-          "published_at": "20/11/2026 00:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "DIVIDEND_ESOP",
-          "urgency": "MEDIUM"
-        },
-        {
-          "symbol": "MSH",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "MSH: Nghị quyết HĐQT thông qua kết quả hoạt động sản xuất kinh doanh và tình hình tài chính Quý III và 9 tháng năm 2026",
-          "summary": "[MSH - CafeF Doanh nghiệp @ 13/11/2026 00:00] MSH: Nghị quyết HĐQT thông qua kết quả hoạt động sản xuất kinh doanh và tình hình tài chính Quý III và 9 tháng năm 2026",
-          "url": "https://cafef.vn/du-lieu/MSH-3021291/msh-nghi-quyet-hdqt-thong-qua-ket-qua-hoat-dong-san-xuat-kinh-doanh-va-tinh-hinh-tai-chinh-quy-iii-va-9-thang-nam-2026.chn?utm_source=du-lieu.chn",
-          "published_at": "13/11/2026 00:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "MSH",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "MSH: Giải trình BCTC Riêng quý 3/2026 so với cùng kỳ năm trước",
-          "summary": "[MSH - CafeF Doanh nghiệp @ 02/11/2026 10:39] MSH: Giải trình BCTC Riêng quý 3/2026 so với cùng kỳ năm trước",
-          "url": "https://cafef.vn/du-lieu/MSH-3012136/msh-giai-trinh-bctc-rieng-quy-32026-so-voi-cung-ky-nam-truoc.chn?utm_source=du-lieu.chn",
-          "published_at": "02/11/2026 10:39",
-          "sentiment_label": "Negative",
-          "sentiment_score": -0.2,
-          "category": "BCTC_EARNINGS",
-          "urgency": "HIGH"
-        },
-        {
-          "symbol": "MSH",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "MSH: Giải trình BCTC HN soát xét bán niên năm 2026 so với cùng kỳ năm trước",
-          "summary": "[MSH - CafeF Doanh nghiệp @ 03/09/2026 11:23] MSH: Giải trình BCTC HN soát xét bán niên năm 2026 so với cùng kỳ năm trước",
-          "url": "https://cafef.vn/du-lieu/MSH-2968074/msh-giai-trinh-bctc-hn-soat-xet-ban-nien-nam-2026-so-voi-cung-ky-nam-truoc.chn?utm_source=du-lieu.chn",
-          "published_at": "03/09/2026 11:23",
-          "sentiment_label": "Negative",
-          "sentiment_score": -0.2,
-          "category": "BCTC_EARNINGS",
-          "urgency": "HIGH"
-        }
-      ]
-    },
-    "MSN": {
-      "symbol": "MSN",
-      "news_count": 4,
+      "news_count": 0,
       "avg_sentiment": 0.0,
       "positive_count": 0,
       "negative_count": 0,
-      "latest_headline": "MSN: Tài liệu lấy ý kiến cổ đông bằng văn bản",
-      "latest_date": "25/11/2026 15:24",
+      "latest_headline": "",
+      "latest_date": "",
       "errors": [
         "Vietcap:The read operation timed out"
       ],
-      "top_items": [
-        {
-          "symbol": "MSN",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "MSN: Tài liệu lấy ý kiến cổ đông bằng văn bản",
-          "summary": "[MSN - CafeF Doanh nghiệp @ 25/11/2026 15:24] MSN: Tài liệu lấy ý kiến cổ đông bằng văn bản",
-          "url": "https://cafef.vn/du-lieu/MSN-3028453/msn-tai-lieu-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu.chn",
-          "published_at": "25/11/2026 15:24",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "MSN",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "Sáu \"gia tộc\" trên sàn sau gần 11 tháng: Vingroup thêm gần 500.000 tỷ đồng, họ Hòa Phát vượt họ FPT",
-          "summary": "[MSN - CafeF Doanh nghiệp @ 24/11/2026 07:52] Sáu \"gia tộc\" trên sàn sau gần 11 tháng: Vingroup thêm gần 500.000 tỷ đồng, họ Hòa Phát vượt họ FPT",
-          "url": "https://cafef.vn/sau-gia-toc-tren-san-sau-gan-11-thang-vingroup-them-gan-500000-ty-dong-ho-hoa-phat-vuot-ho-fpt-188261123235903489.chn?utm_source=du-lieu.chn",
-          "published_at": "24/11/2026 07:52",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "MSN",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "Từ chiếc ly ăn được đến đường sắt cao tốc, ông Phạm Nhật Vượng, bà Nguyễn Thị Phương Thảo và các tỷ phú đã làm gì với cuộc sống của chúng ta?",
-          "summary": "[MSN - CafeF Doanh nghiệp @ 14/11/2026 00:02] Từ chiếc ly ăn được đến đường sắt cao tốc, ông Phạm Nhật Vượng, bà Nguyễn Thị Phương Thảo và các tỷ phú đã làm gì với cuộc sống của chúng ta?",
-          "url": "https://cafef.vn/tu-chiec-ly-an-duoc-den-duong-sat-cao-toc-ong-pham-nhat-vuong-ba-nguyen-thi-phuong-thao-va-cac-ty-phu-da-lam-gi-voi-cuoc-song-cua-chung-ta-188261113234819332.chn?utm_source=du-lieu.chn",
-          "published_at": "14/11/2026 00:02",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "MSN",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "MSN: Con ông Nguyễn Đăng Quang - Chủ tịch HĐQT đã bán 8.496.800 cp",
-          "summary": "[MSN - CafeF Doanh nghiệp @ 13/11/2026 00:00] MSN: Con ông Nguyễn Đăng Quang - Chủ tịch HĐQT đã bán 8.496.800 cp",
-          "url": "https://cafef.vn/du-lieu/MSN-3021239/msn-con-ong-nguyen-dang-quang-chu-tich-hdqt-da-ban-8496800-cp.chn?utm_source=du-lieu.chn",
-          "published_at": "13/11/2026 00:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        }
-      ]
+      "top_items": []
+    },
+    "MSN": {
+      "symbol": "MSN",
+      "news_count": 0,
+      "avg_sentiment": 0.0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "latest_headline": "",
+      "latest_date": "",
+      "errors": [
+        "Vietcap:The read operation timed out"
+      ],
+      "top_items": []
     },
     "MWG": {
       "symbol": "MWG",
-      "news_count": 8,
-      "avg_sentiment": 0.087,
-      "positive_count": 3,
+      "news_count": 5,
+      "avg_sentiment": 0.05,
+      "positive_count": 2,
       "negative_count": 2,
-      "latest_headline": "MWG: Bảo lãnh khoản vay cho Bách Hóa Xanh",
-      "latest_date": "2026-11-29 06:50:00",
+      "latest_headline": "MWG: Dòng Tiền Lớn Định Hình Thị Trường Chứng Khoán Việt Nam",
+      "latest_date": "2026-12-02 09:50:36",
       "errors": [],
       "top_items": [
+        {
+          "symbol": "MWG",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Vnbusiness",
+          "title": "MWG: Dòng Tiền Lớn Định Hình Thị Trường Chứng Khoán Việt Nam",
+          "summary": "Hơn 120.000 tỷ đồng trong danh mục các quỹ đầu tư đang tập trung vào 50 cổ phiếu có thanh khoản cao nhất. Sự hội tụ này không chỉ phản ánh tiêu chuẩn lựa chọn khắt khe của dòng vốn tổ chức, mà còn đặt ra câu hỏi về khả năng hấp thụ vốn và mức độ phân hóa của thị trường.",
+          "url": "https://vnbusiness.vn/dong-tien-lon-dang-dinh-hinh-cuoc-choi-tren-thi-truong-chung-khoan.html",
+          "published_at": "2026-12-02 09:50:36",
+          "sentiment_label": "Neutral",
+          "sentiment_score": 0.0,
+          "category": "MARKET_GENERAL",
+          "urgency": "NORMAL"
+        },
         {
           "symbol": "MWG",
           "source_channel": "VIETCAP_AI_NEWS",
@@ -1423,26 +1118,13 @@
           "sentiment_score": -0.2,
           "category": "RISK_WARNING",
           "urgency": "HIGH"
-        },
-        {
-          "symbol": "MWG",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/CafeF",
-          "title": "MWG: “Cỗ máy” thu hơn 600 tỷ mỗi ngày của ông Nguyễn Đức Tài lớn cỡ nào?",
-          "summary": "Ước tính riêng trong tháng 10, hệ thống bán lẻ trong tay ông Nguyễn Đức Tài đạt doanh thu gần 19.300 tỷ đồng, tương ứng bình quân mỗi ngày trong tháng thu hơn 600 tỷ đồng.",
-          "url": "https://cafef.vn/co-may-thu-hon-600-ty-moi-ngay-cua-ong-nguyen-duc-tai-lon-co-nao-188261116135116654.chn",
-          "published_at": "2026-11-16 13:51:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.45,
-          "category": "BCTC_EARNINGS",
-          "urgency": "HIGH"
         }
       ]
     },
     "NAB": {
       "symbol": "NAB",
-      "news_count": 9,
-      "avg_sentiment": 0.268,
+      "news_count": 5,
+      "avg_sentiment": 0.482,
       "positive_count": 5,
       "negative_count": 0,
       "latest_headline": "NAB: Nam A Bank triển khai gói tín dụng ưu đãi 5.000 tỉ đồng dịp cuối năm",
@@ -1518,85 +1200,21 @@
     },
     "NLG": {
       "symbol": "NLG",
-      "news_count": 9,
-      "avg_sentiment": 0.028,
-      "positive_count": 2,
-      "negative_count": 1,
-      "latest_headline": "NLG: Hiệu ứng MSCI mờ nhạt, khối ngoại quay đầu bán ròng gần 650 tỷ đồng",
-      "latest_date": "2026-12-01 09:19:00",
-      "errors": [],
-      "top_items": [
-        {
-          "symbol": "NLG",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/VietnamFinance",
-          "title": "NLG: Hiệu ứng MSCI mờ nhạt, khối ngoại quay đầu bán ròng gần 650 tỷ đồng",
-          "summary": "Phiên cơ cấu danh mục của MSCI ngày 30/11 không tạo ra sự đột biến về dòng vốn ngoại trên thị trường chứng khoán Việt Nam.",
-          "url": "https://vietnamfinance.vn/hieu-ung-msci-mo-nhat-khoi-ngoai-quay-dau-ban-rong-gan-650-ty-dong-d154488.html",
-          "published_at": "2026-12-01 09:19:00",
-          "sentiment_label": "Negative",
-          "sentiment_score": -0.65,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "NLG",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/FireAnt",
-          "title": "NLG: Thêm 4 dự án tổ chức, cá nhân nước ngoài được phép sở hữu nhà ở",
-          "summary": "TP.HCM vừa công bố danh mục 4 dự án đầu tư xây dựng nhà ở trên địa bàn mà tổ chức, cá nhân nước ngoài được phép sở hữu nhà ở (đợt 17, 18).",
-          "url": "https://fireant.vn/bai-viet/nlg-them-4-du-an-to-chuc-ca-nhan-nuoc-ngoai-duoc-phep-so-huu-nha-o/42966163",
-          "published_at": "2026-11-30 11:36:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "NLG",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/VietnamFinance",
-          "title": "NLG: MSCI cơ cấu danh mục, 15 cổ phiếu Việt Nam trước phép thử dòng vốn ngoại ngày 30/11",
-          "summary": "Phiên giao dịch cuối tháng 11/2026 sẽ chứng kiến những thay đổi đáng kể trong danh mục cổ phiếu Việt Nam thuộc hệ thống chỉ số thị trường cận biên của MSCI.",
-          "url": "https://vietnamfinance.vn/msci-co-cau-danh-muc-15-co-phieu-viet-nam-truoc-phep-thu-dong-von-ngoai-ngay-30-11-d154376.html",
-          "published_at": "2026-11-29 11:05:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "NLG",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/VietnamFinance",
-          "title": "NLG: 34 năm Nam Long hiện thực hóa triết lý ‘bất động sản giá trị thực’",
-          "summary": "Khi chìa khóa trao tay, khi cư dân dọn về ở và nhịp sống của cộng đồng bắt đầu, đó cũng là lúc giá trị thực của một khu đô thị được kiểm chứng. Với Nam Long, giá trị lâu dài và bền vững nhất của một bất động sản đến từ chính sức sống đô thị và hạnh phúc của cư dân.",
-          "url": "https://vietnamfinance.vn/34-nam-nam-long-hien-thuc-hoa-triet-ly-bat-dong-san-gia-tri-thuc-d153743.html",
-          "published_at": "2026-11-16 13:10:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.45,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "NLG",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/Người quan sát",
-          "title": "NLG: Sở hữu gần 680ha đất sạch, Nam Long (NLG) được dự báo lãi tăng gần 4 lần trong năm 2027",
-          "summary": "Năm 2027, lợi nhuận sau thuế của Nam Long (NLG) được dự báo đạt gần 2.500 tỷ đồng.",
-          "url": "https://nguoiquansat.vn/so-huu-gan-680ha-dat-sach-nam-long-nlg-duoc-du-bao-lai-tang-gan-4-lan-trong-nam-2027-328320.html",
-          "published_at": "2026-11-15 22:56:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.45,
-          "category": "BCTC_EARNINGS",
-          "urgency": "HIGH"
-        }
-      ]
+      "news_count": 0,
+      "avg_sentiment": 0.0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "latest_headline": "",
+      "latest_date": "",
+      "errors": [
+        "Vietcap:The read operation timed out"
+      ],
+      "top_items": []
     },
     "NT2": {
       "symbol": "NT2",
-      "news_count": 9,
-      "avg_sentiment": 0.168,
+      "news_count": 5,
+      "avg_sentiment": 0.302,
       "positive_count": 4,
       "negative_count": 1,
       "latest_headline": "NT2: Giá vốn hàng bán tăng mạnh, NT2 vẫn tăng 57% lãi sau thuế 9 tháng",
@@ -1672,8 +1290,8 @@
     },
     "PC1": {
       "symbol": "PC1",
-      "news_count": 9,
-      "avg_sentiment": -0.216,
+      "news_count": 5,
+      "avg_sentiment": -0.388,
       "positive_count": 0,
       "negative_count": 4,
       "latest_headline": "PC1: Backlog xây lắp xuống đáy 2 năm, quý cuối năm được dự báo kém sắc",
@@ -1749,8 +1367,8 @@
     },
     "POW": {
       "symbol": "POW",
-      "news_count": 9,
-      "avg_sentiment": 0.056,
+      "news_count": 5,
+      "avg_sentiment": 0.1,
       "positive_count": 3,
       "negative_count": 2,
       "latest_headline": "POW: Vừa nâng kế hoạch lợi nhuận năm 2026 gấp 4,4 lần, PV Power tiếp tục báo tin đáng chú ý",
@@ -1826,74 +1444,85 @@
     },
     "PVD": {
       "symbol": "PVD",
-      "news_count": 4,
-      "avg_sentiment": 0.0,
-      "positive_count": 0,
+      "news_count": 5,
+      "avg_sentiment": 0.578,
+      "positive_count": 5,
       "negative_count": 0,
-      "latest_headline": "PVD: Nghị quyết HĐQT về việc chấp thuận Thỏa thuận cấp bảo lãnh với PVD Overseas",
-      "latest_date": "23/11/2026 00:00",
-      "errors": [
-        "Vietcap:The read operation timed out"
-      ],
+      "latest_headline": "PVD: Từng bị ông lớn dầu khí quốc tế từ bỏ, mỏ khí tỷ USD ngoài khơi Việt Nam bất ngờ kích hoạt chiến dịch mới",
+      "latest_date": "2026-11-06 15:44:00",
+      "errors": [],
       "top_items": [
         {
           "symbol": "PVD",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "PVD: Nghị quyết HĐQT về việc chấp thuận Thỏa thuận cấp bảo lãnh với PVD Overseas",
-          "summary": "[PVD - CafeF Doanh nghiệp @ 23/11/2026 00:00] PVD: Nghị quyết HĐQT về việc chấp thuận Thỏa thuận cấp bảo lãnh với PVD Overseas",
-          "url": "https://cafef.vn/du-lieu/PVD-3027288/pvd-nghi-quyet-hdqt-ve-viec-chap-thuan-thoa-thuan-cap-bao-lanh-voi-pvd-overseas.chn?utm_source=du-lieu.chn",
-          "published_at": "23/11/2026 00:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Người quan sát",
+          "title": "PVD: Từng bị ông lớn dầu khí quốc tế từ bỏ, mỏ khí tỷ USD ngoài khơi Việt Nam bất ngờ kích hoạt chiến dịch mới",
+          "summary": "Từng bị ông lớn dầu khí quốc tế từ bỏ, cụm mỏ Hải Thạch - Mộc Tinh đã mang về doanh thu hơn 4,8 tỷ USD sau 10 năm khai thác thương mại và đang chuẩn bị bước vào chiến dịch khoan mới.",
+          "url": "https://nguoiquansat.vn/tung-bi-ong-lon-dau-khi-quoc-te-tu-bo-mo-khi-ty-usd-ngoai-khoi-viet-nam-bat-ngo-kich-hoat-chien-dich-moi-326555.html",
+          "published_at": "2026-11-06 15:44:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.45,
+          "category": "BCTC_EARNINGS",
+          "urgency": "HIGH"
+        },
+        {
+          "symbol": "PVD",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Người quan sát",
+          "title": "PVD: Bắt tay 'ông lớn' Nhật Bản, PV Drilling chốt hợp đồng cung cấp giàn khoan cho chiến dịch năm 2027",
+          "summary": "Bên cạnh hợp đồng cung cấp giàn khoan, PV Drilling còn ký thêm các hợp đồng dịch vụ phụ trợ thông qua hai đơn vị thành viên, phục vụ chiến dịch khoan mở rộng tại cụm mỏ Sao Vàng - Đại Nguyệt.",
+          "url": "https://nguoiquansat.vn/bat-tay-ong-lon-nhat-ban-pv-drilling-chot-hop-dong-cung-cap-gian-khoan-cho-chien-dich-nam-2027-323837.html",
+          "published_at": "2026-10-24 09:09:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.61,
+          "category": "MACRO_SBV_FED",
+          "urgency": "HIGH"
+        },
+        {
+          "symbol": "PVD",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Người quan sát",
+          "title": "PVD: 'Cỗ máy' có thể khoan sâu 10.700m của PV Drilling (PVD) được kéo thành công về Việt Nam sau hải trình 11.600km",
+          "summary": "Giàn khoan tự nâng PV DRILLING X của PV Drilling (PVD) đã hoàn thành hành trình hơn 11.600km từ Namibia về Việt Nam, mở đường cho kế hoạch đưa thiết bị vào vận hành thương mại từ quý II/2027.",
+          "url": "https://nguoiquansat.vn/co-may-co-the-khoan-sau-10-700m-cua-pv-drilling-pvd-duoc-keo-thanh-cong-ve-viet-nam-sau-hai-trinh-11-600km-323764.html",
+          "published_at": "2026-10-23 23:45:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.61,
           "category": "MARKET_GENERAL",
           "urgency": "NORMAL"
         },
         {
           "symbol": "PVD",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "PVD: Nghị quyết HĐQT về việc chấp thuận điều chỉnh giá trị các hợp đồng và giao dịch dự kiến phát sinh trong năm 2026 với người có liên quan",
-          "summary": "[PVD - CafeF Doanh nghiệp @ 17/11/2026 00:00] PVD: Nghị quyết HĐQT về việc chấp thuận điều chỉnh giá trị các hợp đồng và giao dịch dự kiến phát sinh trong năm 2026 với người có liên quan",
-          "url": "https://cafef.vn/du-lieu/PVD-3023613/pvd-nghi-quyet-hdqt-ve-viec-chap-thuan-dieu-chinh-gia-tri-cac-hop-dong-va-giao-dich-du-kien-phat-sinh-trong-nam-2026-voi-nguoi-co-lien-quan.chn?utm_source=du-lieu.chn",
-          "published_at": "17/11/2026 00:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Người quan sát",
+          "title": "PVD: Mỏ dầu 1 USD bị nước ngoài bỏ lại nay mang về 4,5 tỷ USD cho Việt Nam có bước tiến mới",
+          "summary": "Mỏ Đại Hùng vừa ghi dấu bước tiến mới khi phương pháp luận, số liệu kiểm kê và các biện pháp giảm phát thải khí nhà kính được trao chứng nhận, mở ra cơ sở cho quá trình vận hành bền vững hơn.",
+          "url": "https://nguoiquansat.vn/mo-dau-1-usd-bi-nuoc-ngoai-bo-lai-nay-mang-ve-4-5-ty-usd-cho-viet-nam-co-buoc-tien-moi-315784.html",
+          "published_at": "2026-09-12 13:03:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.45,
+          "category": "MACRO_SBV_FED",
+          "urgency": "HIGH"
         },
         {
           "symbol": "PVD",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "PVD: Các Nghị quyết HĐQT số 04/11/2026 và 05/11/2026 ngày 12/11/2026",
-          "summary": "[PVD - CafeF Doanh nghiệp @ 13/11/2026 00:00] PVD: Các Nghị quyết HĐQT số 04/11/2026 và 05/11/2026 ngày 12/11/2026",
-          "url": "https://cafef.vn/du-lieu/PVD-3021251/pvd-cac-nghi-quyet-hdqt-so-04112026-va-05112026-ngay-12112026.chn?utm_source=du-lieu.chn",
-          "published_at": "13/11/2026 00:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "PVD",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "PVD: Nghị quyết HĐQT chấp thuận Sửa đổi, bổ sung số 02 của Hợp đồng số 1107/25/T-N4/KB1-PVDRILLING",
-          "summary": "[PVD - CafeF Doanh nghiệp @ 09/11/2026 00:00] PVD: Nghị quyết HĐQT chấp thuận Sửa đổi, bổ sung số 02 của Hợp đồng số 1107/25/T-N4/KB1-PVDRILLING",
-          "url": "https://cafef.vn/du-lieu/PVD-3017747/pvd-nghi-quyet-hdqt-chap-thuan-sua-doi-bo-sung-so-02-cua-hop-dong-so-110725tn4kb1pvdrilling.chn?utm_source=du-lieu.chn",
-          "published_at": "09/11/2026 00:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/CafeF",
+          "title": "PVD: Giá thuê giàn khoan chịu áp lực ngắn hạn, \"ông lớn\" dầu khí vẫn được dự báo tăng trưởng mạnh",
+          "summary": "CTCK vẫn duy trì kỳ vọng tăng trưởng lợi nhuận trong các năm tới nhờ mở rộng đội giàn và sự phục hồi của mảng dịch vụ giếng khoan.",
+          "url": "https://cafef.vn/gia-thue-gian-khoan-chiu-ap-luc-ngan-han-ong-lon-dau-khi-van-duoc-du-bao-tang-truong-manh-188260901220505686.chn",
+          "published_at": "2026-09-02 00:03:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.77,
+          "category": "BCTC_EARNINGS",
+          "urgency": "HIGH"
         }
       ]
     },
     "PVT": {
       "symbol": "PVT",
-      "news_count": 9,
-      "avg_sentiment": 0.171,
+      "news_count": 5,
+      "avg_sentiment": 0.308,
       "positive_count": 3,
       "negative_count": 1,
       "latest_headline": "PVT: Lợi nhuận quý 3/2026 tăng 40%, cổ phiếu PVTrans vẫn giảm sàn, vốn hóa mất hơn 800 tỷ đồng",
@@ -1969,8 +1598,8 @@
     },
     "QTP": {
       "symbol": "QTP",
-      "news_count": 9,
-      "avg_sentiment": 0.321,
+      "news_count": 5,
+      "avg_sentiment": 0.578,
       "positive_count": 5,
       "negative_count": 0,
       "latest_headline": "QTP: Sớm vượt kế hoạch lợi nhuận, Nhiệt điện Quảng Ninh sắp tạm ứng 315 tỷ đồng cổ tức",
@@ -2046,14 +1675,40 @@
     },
     "SHB": {
       "symbol": "SHB",
-      "news_count": 9,
-      "avg_sentiment": 0.168,
-      "positive_count": 3,
+      "news_count": 5,
+      "avg_sentiment": 0.392,
+      "positive_count": 4,
       "negative_count": 0,
-      "latest_headline": "SHB: SHB niêm yết bổ sung 200 triệu cổ phiếu đợt chào bán riêng lẻ",
-      "latest_date": "2026-11-30 20:03:00",
+      "latest_headline": "SHB: SHB niêm yết thành công 229 triệu SGD trái phiếu tại Singapore",
+      "latest_date": "2026-12-02 10:52:00",
       "errors": [],
       "top_items": [
+        {
+          "symbol": "SHB",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Người quan sát",
+          "title": "SHB: SHB niêm yết thành công 229 triệu SGD trái phiếu tại Singapore",
+          "summary": "SHB vừa niêm yết thành công 229 triệu SGD trái phiếu tại Sở Giao dịch Chứng khoán Singapore.",
+          "url": "https://nguoiquansat.vn/shb-niem-yet-thanh-cong-229-trieu-sgd-trai-phieu-tai-singapore-331261.html",
+          "published_at": "2026-12-02 10:52:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.45,
+          "category": "DIVIDEND_ESOP",
+          "urgency": "MEDIUM"
+        },
+        {
+          "symbol": "SHB",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/FireAnt",
+          "title": "SHB: Tổng giám đốc SHB chia sẻ kinh nghiệm kết nối vốn quốc tế với các dự án phát triển bền vững",
+          "summary": "Tiến sĩ Ngô Thu Hà, Tổng Giám đốc Ngân hàng TMCP Sài Gòn – Hà Nội (SHB), chia sẻ kinh nghiệm huy động và kết nối nguồn vốn quốc tế với nhu cầu phát triển của doanh nghiệp.",
+          "url": "https://fireant.vn/bai-viet/shb-tong-giam-doc-shb-chia-se-kinh-nghiem-ket-noi-von-quoc-te-voi-cac-du-an-phat-trien-ben-vung/42995263",
+          "published_at": "2026-12-02 10:36:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.45,
+          "category": "MARKET_GENERAL",
+          "urgency": "NORMAL"
+        },
         {
           "symbol": "SHB",
           "source_channel": "VIETCAP_AI_NEWS",
@@ -2092,39 +1747,13 @@
           "sentiment_score": 0.61,
           "category": "MARKET_GENERAL",
           "urgency": "NORMAL"
-        },
-        {
-          "symbol": "SHB",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/FireAnt",
-          "title": "SHB: Tài khoản Vietcombank, VietinBank, BIDV, Agribank, Sacombank, SHB,... tự động bị khóa/đóng trong trường hợp sau",
-          "summary": "Một tài khoản thanh toán lâu không phát sinh giao dịch có thể bị chuyển sang trạng thái không hoạt động, bị thu phí duy trì hằng tháng hoặc bị ngân hàng đóng. Mốc thời gian và điều kiện số dư được mỗi ngân hàng quy định khác nhau.",
-          "url": "https://fireant.vn/bai-viet/shb-tai-khoan-vietcombank-vietinbank-bidv-agribank-sacombank-shb-tu-dong-bi-khoa-dong-trong-truong-hop-sau/42955908",
-          "published_at": "2026-11-28 08:21:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "SHB",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/Người quan sát",
-          "title": "SHB: Giới trẻ rủ nhau lên gác mái chợ Đồng Xuân: góc chill mới giữa lòng phố cổ",
-          "summary": "Men theo những bậc thang cam lên nóc chợ, công chúng lần đầu được khám phá gác mái Đồng Xuân – không gian đọc sách lộng gió, nhìn ra phố cổ. Không gian nghệ thuật được SHB đồng hành trong khuôn khổ Lễ hội Thiết kế Sáng tạo Hà Nội 2026 nhanh chóng trở thành điểm hẹn của giới trẻ, biến ngôi chợ 137 tuổi thành điểm hẹn mớ",
-          "url": "https://nguoiquansat.vn/gioi-tre-ru-nhau-len-gac-mai-cho-dong-xuan-goc-chill-moi-giua-long-pho-co-330483.html",
-          "published_at": "2026-11-27 20:19:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.45,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
         }
       ]
     },
     "SSI": {
       "symbol": "SSI",
-      "news_count": 9,
-      "avg_sentiment": 0.181,
+      "news_count": 5,
+      "avg_sentiment": 0.326,
       "positive_count": 4,
       "negative_count": 1,
       "latest_headline": "SSI: CEO SSI Nguyễn Đức Thông: “Công nghệ thay đổi từng ngày, lợi thế cạnh tranh bền vững phải xây từ con người”",
@@ -2200,14 +1829,27 @@
     },
     "TCB": {
       "symbol": "TCB",
-      "news_count": 9,
-      "avg_sentiment": 0.268,
-      "positive_count": 6,
+      "news_count": 5,
+      "avg_sentiment": 0.45,
+      "positive_count": 5,
       "negative_count": 0,
-      "latest_headline": "TCB: Sáng 1/12, cổ phiếu Techcombank bất ngờ tăng trần, khối lượng giao dịch cao đột biến",
-      "latest_date": "2026-12-01 11:23:00",
+      "latest_headline": "TCB: Techcombank (TCB) thông qua phương án thành lập ngân hàng con tại VIFC",
+      "latest_date": "2026-12-01 15:15:00",
       "errors": [],
       "top_items": [
+        {
+          "symbol": "TCB",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Tin nhanh chứng khoán",
+          "title": "TCB: Techcombank (TCB) thông qua phương án thành lập ngân hàng con tại VIFC",
+          "summary": "Ngân hàng TMCP Kỹ thương Việt Nam (Techcombank, mã TCB) đã được cổ đông thông qua phương án thành lập ngân hàng thương mại TNHH MTV do TCB sở hữu 100% vốn tại Trung tâm Tài chính quốc tế Việt Nam (VIFC), với vốn điều lệ dự kiến 3.000 tỷ đồng.",
+          "url": "https://www.tinnhanhchungkhoan.vn/techcombank-tcb-thong-qua-phuong-an-thanh-lap-ngan-hang-con-tai-vifc-post402419.html",
+          "published_at": "2026-12-01 15:15:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.45,
+          "category": "MARKET_GENERAL",
+          "urgency": "NORMAL"
+        },
         {
           "symbol": "TCB",
           "source_channel": "VIETCAP_AI_NEWS",
@@ -2259,26 +1901,13 @@
           "sentiment_score": 0.45,
           "category": "MARKET_GENERAL",
           "urgency": "NORMAL"
-        },
-        {
-          "symbol": "TCB",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/FireAnt",
-          "title": "TCB: Techcombank mua lại trước hạn lô trái phiếu 2.000 tỷ đồng",
-          "summary": "Techcombank vừa thực hiện mua lại trước hạn toàn bộ lô trái phiếu mã TCB12523 có tổng giá trị phát hành 2.000 tỷ đồng.",
-          "url": "https://fireant.vn/bai-viet/tcb-techcombank-mua-lai-truoc-han-lo-trai-phieu-2000-ty-dong/42976801",
-          "published_at": "2026-12-01 09:36:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.45,
-          "category": "DIVIDEND_ESOP",
-          "urgency": "MEDIUM"
         }
       ]
     },
     "TPB": {
       "symbol": "TPB",
-      "news_count": 9,
-      "avg_sentiment": 0.2,
+      "news_count": 5,
+      "avg_sentiment": 0.36,
       "positive_count": 4,
       "negative_count": 0,
       "latest_headline": "TPB: TPBank chấp thuận cho công ty con sử dụng tên thương hiệu 'Tiên Phong'",
@@ -2354,14 +1983,27 @@
     },
     "VCB": {
       "symbol": "VCB",
-      "news_count": 9,
-      "avg_sentiment": 0.2,
+      "news_count": 5,
+      "avg_sentiment": 0.36,
       "positive_count": 4,
       "negative_count": 0,
-      "latest_headline": "VCB: Vietcombank công bố lãi suất cho vay bình quân tháng 10",
-      "latest_date": "2026-12-01 14:52:00",
+      "latest_headline": "VCB: Ngân hàng Nhật Bản nắm 15% cổ phần Vietcombank muốn tăng cho vay tại Việt Nam",
+      "latest_date": "2026-12-02 11:05:00",
       "errors": [],
       "top_items": [
+        {
+          "symbol": "VCB",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Người quan sát",
+          "title": "VCB: Ngân hàng Nhật Bản nắm 15% cổ phần Vietcombank muốn tăng cho vay tại Việt Nam",
+          "summary": "Sau chuyến thăm Nhật Bản của Tổng Bí thư, Chủ tịch nước Tô Lâm, Tổng Giám đốc Mizuho sang Việt Nam, khẳng định đẩy mạnh cho vay quốc tế.",
+          "url": "https://nguoiquansat.vn/ngan-hang-nhat-ban-nam-15-co-phan-vietcombank-muon-tang-cho-vay-tai-viet-nam-331267.html",
+          "published_at": "2026-12-02 11:05:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.45,
+          "category": "MARKET_GENERAL",
+          "urgency": "NORMAL"
+        },
         {
           "symbol": "VCB",
           "source_channel": "VIETCAP_AI_NEWS",
@@ -2413,26 +2055,13 @@
           "sentiment_score": 0.45,
           "category": "MARKET_GENERAL",
           "urgency": "NORMAL"
-        },
-        {
-          "symbol": "VCB",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/FireAnt",
-          "title": "VCB: Vietcombank và KN Holdings ký kết thỏa thuận hợp tác toàn diện",
-          "summary": "Ngân hàng Vietcombank và KN Holdings ký thỏa thuận hợp tác toàn diện, kết hợp năng lực thu xếp vốn với các dự án bất động sản, năng lượng xanh và khu công nghiệp.",
-          "url": "https://fireant.vn/bai-viet/vcb-vietcombank-va-kn-holdings-ky-ket-thoa-thuan-hop-tac-toan-dien/42932189",
-          "published_at": "2026-11-26 15:49:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.45,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
         }
       ]
     },
     "VHM": {
       "symbol": "VHM",
-      "news_count": 9,
-      "avg_sentiment": 0.15,
+      "news_count": 5,
+      "avg_sentiment": 0.27,
       "positive_count": 4,
       "negative_count": 1,
       "latest_headline": "VHM: Dự án nhà ở xã hội 5.800 tỷ đồng của Vinhomes (VHM) chuẩn bị mở bán thêm gần 900 căn hộ",
@@ -2508,8 +2137,8 @@
     },
     "VIB": {
       "symbol": "VIB",
-      "news_count": 9,
-      "avg_sentiment": 0.136,
+      "news_count": 5,
+      "avg_sentiment": 0.244,
       "positive_count": 3,
       "negative_count": 1,
       "latest_headline": "VIB: Đón cơ hội tối ưu thanh khoản từ giải pháp hoán đổi ngoại tệ",
@@ -2585,14 +2214,40 @@
     },
     "VIC": {
       "symbol": "VIC",
-      "news_count": 9,
-      "avg_sentiment": 0.2,
+      "news_count": 5,
+      "avg_sentiment": 0.36,
       "positive_count": 4,
       "negative_count": 0,
-      "latest_headline": "VIC: Thương vụ mua nhà máy ô tô 370 triệu USD của VinFast tại Mexico: Tiền mua đến từ đâu?",
-      "latest_date": "2026-12-01 19:00:00",
+      "latest_headline": "VIC: Siêu dự án đường sắt 5,6 tỷ USD do VinSpeed của tỷ phú Phạm Nhật Vượng đầu tư có thông tin mới",
+      "latest_date": "2026-12-02 11:27:00",
       "errors": [],
       "top_items": [
+        {
+          "symbol": "VIC",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/Markettimes",
+          "title": "VIC: Siêu dự án đường sắt 5,6 tỷ USD do VinSpeed của tỷ phú Phạm Nhật Vượng đầu tư có thông tin mới",
+          "summary": "Khi đi vào khai thác, tuyến đường sắt được kỳ vọng rút ngắn thời gian di chuyển giữa Hà Nội và Quảng Ninh từ hơn 2 giờ xuống còn khoảng 23 phút.",
+          "url": "https://markettimes.vn/sieu-du-an-duong-sat-5-6-ty-usd-do-vinspeed-cua-ty-phu-pham-nhat-vuong-dau-tu-co-thong-tin-moi-135088.html",
+          "published_at": "2026-12-02 11:27:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.45,
+          "category": "MARKET_GENERAL",
+          "urgency": "NORMAL"
+        },
+        {
+          "symbol": "VIC",
+          "source_channel": "VIETCAP_AI_NEWS",
+          "source_name": "Vietcap/VietnamFinance",
+          "title": "VIC: Vingroup, Hoàng Huy, Đại An... nộp hàng nghìn tỷ tiền sử dụng đất cho Hải Phòng",
+          "summary": "11 tháng đầu năm 2026, Hải Phòng ước thu đạt 95.832 tỷ đồng, loạt doanh nghiệp đóng góp ngân sách gồm: Vingroup, Vinfast, Hoàng Huy, Hòa Phát,...",
+          "url": "https://vietnamfinance.vn/vingroup-hoang-huy-dai-an-nop-hang-nghin-ty-tien-su-dung-dat-cho-hai-phong-d154444.html",
+          "published_at": "2026-12-02 07:19:00",
+          "sentiment_label": "Positive",
+          "sentiment_score": 0.45,
+          "category": "MARKET_GENERAL",
+          "urgency": "NORMAL"
+        },
         {
           "symbol": "VIC",
           "source_channel": "VIETCAP_AI_NEWS",
@@ -2631,105 +2286,26 @@
           "sentiment_score": 0.45,
           "category": "MARKET_GENERAL",
           "urgency": "NORMAL"
-        },
-        {
-          "symbol": "VIC",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/Người quan sát",
-          "title": "VIC: VinFast quyết định thâu tóm nhà máy ô tô công suất 200.000 xe/năm tại Mexico với giá 370 triệu USD",
-          "summary": "VinFast mua lại 100% vốn tại đơn vị sở hữu nhà máy sản xuất ô tô Mercedes-Benz và Nissan tại Mexico.",
-          "url": "https://nguoiquansat.vn/vinfast-quyet-dinh-thau-tom-nha-may-o-to-cong-suat-200-000-xe-nam-tai-mexico-voi-gia-370-trieu-usd-330975.html",
-          "published_at": "2026-11-30 22:09:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.45,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "VIC",
-          "source_channel": "VIETCAP_AI_NEWS",
-          "source_name": "Vietcap/VietnamFinance",
-          "title": "VIC: VinFast chi 370 triệu USD mua lại nhà máy Mercedes-Benz và Nissan tại Mexico",
-          "summary": "Tối 30/11, VinFast công bố mua lại 100% vốn tại Công ty Cooperation Manufacturing Plant Aguascalientes, S.A.P.I. de C.V. (COMPAS) - đơn vị sở hữu nhà máy sản xuất ô tô Mercedes-Benz và Nissan ở Mexico.",
-          "url": "https://vietnamfinance.vn/vinfast-chi-370-trieu-usd-mua-lai-nha-may-mercedes-benz-va-nissan-tai-mexico-d154454.html",
-          "published_at": "2026-11-30 22:09:00",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.45,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
         }
       ]
     },
     "VIX": {
       "symbol": "VIX",
-      "news_count": 4,
+      "news_count": 0,
       "avg_sentiment": 0.0,
       "positive_count": 0,
       "negative_count": 0,
-      "latest_headline": "VIX: Nghị quyết HĐQT thông qua hạn mức tín dụng tại Techcombank",
-      "latest_date": "30/10/2026 00:00",
+      "latest_headline": "",
+      "latest_date": "",
       "errors": [
         "Vietcap:The read operation timed out"
       ],
-      "top_items": [
-        {
-          "symbol": "VIX",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "VIX: Nghị quyết HĐQT thông qua hạn mức tín dụng tại Techcombank",
-          "summary": "[VIX - CafeF Doanh nghiệp @ 30/10/2026 00:00] VIX: Nghị quyết HĐQT thông qua hạn mức tín dụng tại Techcombank",
-          "url": "https://cafef.vn/du-lieu/VIX-3010762/vix-nghi-quyet-hdqt-thong-qua-han-muc-tin-dung-tai-techcombank.chn?utm_source=du-lieu.chn",
-          "published_at": "30/10/2026 00:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "VIX",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "CTCK với danh mục tự doanh cổ phiếu hàng đầu thị trường sở hữu trên 1% vốn VPBank",
-          "summary": "[VIX - CafeF Doanh nghiệp @ 09/10/2026 10:53] CTCK với danh mục tự doanh cổ phiếu hàng đầu thị trường sở hữu trên 1% vốn VPBank",
-          "url": "https://cafef.vn/ctck-voi-danh-muc-tu-doanh-co-phieu-hang-dau-thi-truong-so-huu-tren-1-von-vpbank-188261009105014103.chn?utm_source=du-lieu.chn",
-          "published_at": "09/10/2026 10:53",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "VIX",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "Danh mục cổ phiếu ngân hàng khủng của VIX: lộ diện số cổ phiếu VPBank trị giá hơn 2.700 tỷ đồng cùng hàng nghìn tỷ rót vào Eximbank, TCB",
-          "summary": "[VIX - CafeF Doanh nghiệp @ 09/10/2026 10:50] Danh mục cổ phiếu ngân hàng khủng của VIX: lộ diện số cổ phiếu VPBank trị giá hơn 2.700 tỷ đồng cùng hàng nghìn tỷ rót vào Eximbank, TCB",
-          "url": "https://cafef.vn/danh-muc-co-phieu-ngan-hang-khung-cua-vix-lo-dien-so-co-phieu-vpbank-tri-gia-hon-2700-ty-dong-cung-hang-nghin-ty-rot-vao-eximbank-tcb-18826100810213419.chn?utm_source=du-lieu.chn",
-          "published_at": "09/10/2026 10:50",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "VIX",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "Những địa chỉ đắt giá nhất Việt Nam: 1 góc ở Long Biên “chứa” hơn 2,35 triệu tỷ đồng, phố Lê Duẩn đứng đầu Tp. Hồ Chí Minh",
-          "summary": "[VIX - CafeF Doanh nghiệp @ 05/10/2026 00:01] Những địa chỉ đắt giá nhất Việt Nam: 1 góc ở Long Biên “chứa” hơn 2,35 triệu tỷ đồng, phố Lê Duẩn đứng đầu Tp. Hồ Chí Minh",
-          "url": "https://cafef.vn/nhung-dia-chi-dat-gia-nhat-viet-nam-1-goc-o-long-bien-chua-hon-235-trieu-ty-dong-pho-le-duan-dung-dau-tp-ho-chi-minh-188261004220321717.chn?utm_source=du-lieu.chn",
-          "published_at": "05/10/2026 00:01",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        }
-      ]
+      "top_items": []
     },
     "VND": {
       "symbol": "VND",
-      "news_count": 9,
-      "avg_sentiment": 0.153,
+      "news_count": 5,
+      "avg_sentiment": 0.276,
       "positive_count": 2,
       "negative_count": 0,
       "latest_headline": "VND: Công ty chứng khoán duy nhất góp mặt trong cả hai bảng xếp hạng Top 50 của Forbes Việt Nam",
@@ -2805,74 +2381,21 @@
     },
     "VNM": {
       "symbol": "VNM",
-      "news_count": 4,
-      "avg_sentiment": 0.04,
-      "positive_count": 1,
+      "news_count": 0,
+      "avg_sentiment": 0.0,
+      "positive_count": 0,
       "negative_count": 0,
-      "latest_headline": "Vinamilk thông báo tạm ứng cổ tức đợt 2 năm 2026 và kế hoạch tổ chức Đại hội đồng cổ đông bất thường",
-      "latest_date": "27/11/2026 19:00",
+      "latest_headline": "",
+      "latest_date": "",
       "errors": [
         "Vietcap:The read operation timed out"
       ],
-      "top_items": [
-        {
-          "symbol": "VNM",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "Vinamilk thông báo tạm ứng cổ tức đợt 2 năm 2026 và kế hoạch tổ chức Đại hội đồng cổ đông bất thường",
-          "summary": "[VNM - CafeF Doanh nghiệp @ 27/11/2026 19:00] Vinamilk thông báo tạm ứng cổ tức đợt 2 năm 2026 và kế hoạch tổ chức Đại hội đồng cổ đông bất thường",
-          "url": "https://cafef.vn/vinamilk-thong-bao-tam-ung-co-tuc-dot-2-nam-2026-va-ke-hoach-to-chuc-dai-hoi-dong-co-dong-bat-thuong-188261127190101247.chn?utm_source=du-lieu.chn",
-          "published_at": "27/11/2026 19:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "DIVIDEND_ESOP",
-          "urgency": "MEDIUM"
-        },
-        {
-          "symbol": "VNM",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "VNM: Nghị quyết HĐQT thông qua chi trả tạm ứng cổ tức đợt 2 năm 2026 bằng tiền và tổ chức ĐHĐCĐ bất thường",
-          "summary": "[VNM - CafeF Doanh nghiệp @ 27/11/2026 00:00] VNM: Nghị quyết HĐQT thông qua chi trả tạm ứng cổ tức đợt 2 năm 2026 bằng tiền và tổ chức ĐHĐCĐ bất thường",
-          "url": "https://cafef.vn/du-lieu/VNM-3030318/vnm-nghi-quyet-hdqt-thong-qua-chi-tra-tam-ung-co-tuc-dot-2-nam-2026-bang-tien-va-to-chuc-dhdcd-bat-thuong.chn?utm_source=du-lieu.chn",
-          "published_at": "27/11/2026 00:00",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "DIVIDEND_ESOP",
-          "urgency": "MEDIUM"
-        },
-        {
-          "symbol": "VNM",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "Công ty của tỷ phú Phạm Nhật Vượng đánh bật PV GAS khỏi top 10 lớn nhất thị trường, Vinamilk đứng trước nguy cơ rời top 20",
-          "summary": "[VNM - CafeF Doanh nghiệp @ 25/11/2026 00:02] Công ty của tỷ phú Phạm Nhật Vượng đánh bật PV GAS khỏi top 10 lớn nhất thị trường, Vinamilk đứng trước nguy cơ rời top 20",
-          "url": "https://cafef.vn/cong-ty-cua-ty-phu-pham-nhat-vuong-danh-bat-pv-gas-khoi-top-10-lon-nhat-thi-truong-vinamilk-dung-truoc-nguy-co-roi-top-20-188261124092013834.chn?utm_source=du-lieu.chn",
-          "published_at": "25/11/2026 00:02",
-          "sentiment_label": "Positive",
-          "sentiment_score": 0.16,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        },
-        {
-          "symbol": "VNM",
-          "source_channel": "CAFEF_TYPE_1",
-          "source_name": "CafeF Doanh nghiệp",
-          "title": "Cổ phiếu Vinamilk xuống đáy 13 tháng",
-          "summary": "[VNM - CafeF Doanh nghiệp @ 19/11/2026 10:43] Cổ phiếu Vinamilk xuống đáy 13 tháng",
-          "url": "https://cafef.vn/co-phieu-vinamilk-xuong-day-13-thang-188261119104347096.chn?utm_source=du-lieu.chn",
-          "published_at": "19/11/2026 10:43",
-          "sentiment_label": "Neutral",
-          "sentiment_score": 0.0,
-          "category": "MARKET_GENERAL",
-          "urgency": "NORMAL"
-        }
-      ]
+      "top_items": []
     },
     "VPB": {
       "symbol": "VPB",
-      "news_count": 9,
-      "avg_sentiment": 0.236,
+      "news_count": 5,
+      "avg_sentiment": 0.424,
       "positive_count": 4,
       "negative_count": 0,
       "latest_headline": "VPB: Moody’s nâng xếp hạng tín nhiệm của VPBank lên Ba2, củng cố vị thế trên thị trường tài chính quốc tế",
@@ -2957,9 +2480,9 @@
       "error": null
     },
     {
-      "source": "CafeF - Tài chính Ngân hàng",
+      "source": "CafeF - Chứng khoán",
       "market": "VN",
-      "url": "https://cafef.vn/tai-chinh-ngan-hang.rss",
+      "url": "https://cafef.vn/thi-truong-chung-khoan.rss",
       "ok": true,
       "count": 20,
       "error": null
@@ -2981,9 +2504,9 @@
       "error": null
     },
     {
-      "source": "CafeF - Chứng khoán",
+      "source": "CafeF - Tài chính Ngân hàng",
       "market": "VN",
-      "url": "https://cafef.vn/thi-truong-chung-khoan.rss",
+      "url": "https://cafef.vn/tai-chinh-ngan-hang.rss",
       "ok": true,
       "count": 20,
       "error": null
@@ -2997,17 +2520,17 @@
       "error": null
     },
     {
-      "source": "VnEconomy - Chứng khoán",
+      "source": "VnEconomy - Tài chính",
       "market": "VN",
-      "url": "https://vneconomy.vn/chung-khoan.rss",
+      "url": "https://vneconomy.vn/tai-chinh.rss",
       "ok": true,
       "count": 20,
       "error": null
     },
     {
-      "source": "VnEconomy - Tài chính",
+      "source": "VnEconomy - Chứng khoán",
       "market": "VN",
-      "url": "https://vneconomy.vn/tai-chinh.rss",
+      "url": "https://vneconomy.vn/chung-khoan.rss",
       "ok": true,
       "count": 20,
       "error": null
@@ -3037,17 +2560,17 @@
       "error": null
     },
     {
-      "source": "Vietstock - Doanh nghiệp",
+      "source": "Vietstock - Hoạt động KD",
       "market": "VN",
-      "url": "https://vietstock.vn/739/kinh-doanh/doanh-nghiep.rss",
+      "url": "https://vietstock.vn/737/doanh-nghiep/hoat-dong-kinh-doanh.rss",
       "ok": true,
       "count": 20,
       "error": null
     },
     {
-      "source": "Vietstock - Hoạt động KD",
+      "source": "Vietstock - Doanh nghiệp",
       "market": "VN",
-      "url": "https://vietstock.vn/737/doanh-nghiep/hoat-dong-kinh-doanh.rss",
+      "url": "https://vietstock.vn/739/kinh-doanh/doanh-nghiep.rss",
       "ok": true,
       "count": 20,
       "error": null
@@ -3495,6 +3018,22 @@
   ],
   "top_priority_headlines": [
     {
+      "item_id": "5fcecda8fa407a23",
+      "market": "VN",
+      "category": "BCTC_EARNINGS",
+      "urgency": "HIGH",
+      "sentiment_score": -0.04,
+      "tickers": [
+        "CTG"
+      ],
+      "sector": "CTG",
+      "title": "CTG: Tổng tài sản của một ngân hàng Big4 bất ngờ giảm hơn 10.000 tỷ đồng – Lần đầu tiên thu hẹp quy mô sau 5 năm",
+      "summary": "Sau 19 quý tăng trưởng liên tiếp, tổng tài sản của ngân hàng này bất ngờ sụt giảm trong quý III/2026. Tuy nhiên, dư nợ cho vay và tiền gửi khách hàng vẫn tăng thêm hàng chục nghìn tỷ đồng, trong khi lợi nhuận 9 tháng tăng gần 34% so với cùng kỳ.",
+      "source_name": "Vietcap/FireAnt",
+      "source_url": "https://fireant.vn/bai-viet/ctg-tong-tai-san-cua-mot-ngan-hang-big4-bat-ngo-giam-hon-10000-ty-dong-lan-dau-tien-thu-hep-quy-mo-sau-5-nam/42996009",
+      "published_at": "2026-12-02 10:59:00"
+    },
+    {
       "item_id": "c7b3519cdf57199f",
       "market": "VN",
       "category": "MACRO_SBV_FED",
@@ -3509,22 +3048,6 @@
       "source_name": "Vietcap/Người quan sát",
       "source_url": "https://nguoiquansat.vn/vpbank-tiep-tuc-ha-lai-suat-tiet-kiem-sau-yeu-cau-cua-ngan-hang-nha-nuoc-330301.html",
       "published_at": "2026-11-26 21:51:00"
-    },
-    {
-      "item_id": "431d9ed98400fb16",
-      "market": "VN",
-      "category": "BCTC_EARNINGS",
-      "urgency": "HIGH",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "HPG"
-      ],
-      "sector": "HPG",
-      "title": "CTCK dự báo bất ngờ về lợi nhuận Hoà Phát năm 2027",
-      "summary": "[HPG - CafeF Doanh nghiệp @ 27/11/2026 00:05] CTCK dự báo bất ngờ về lợi nhuận Hoà Phát năm 2027",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-hoa-phat-nam-2027-188261126212607123.chn?utm_source=du-lieu.chn",
-      "published_at": "27/11/2026 00:05"
     },
     {
       "item_id": "daa4e864bbaaf84b",
@@ -3623,6 +3146,86 @@
       "published_at": "2026-11-20 20:04:00"
     },
     {
+      "item_id": "e5d26ec840195841",
+      "market": "VN",
+      "category": "MARKET_GENERAL",
+      "urgency": "NORMAL",
+      "sentiment_score": 0.45,
+      "tickers": [
+        "CTG"
+      ],
+      "sector": "CTG",
+      "title": "CTG: VietinBank dự kiến huy động thêm 4.000 tỷ đồng qua trái phiếu để cho vay bất động sản",
+      "summary": "Sau khi huy động thành công 12.000 tỷ đồng từ đợt chào bán trái phiếu đầu tiên, VietinBank tiếp tục triển khai đợt 2 với quy mô 4.000 tỷ đồng, kỳ hạn 6 năm.",
+      "source_name": "Vietcap/Người quan sát",
+      "source_url": "https://nguoiquansat.vn/vietinbank-du-kien-huy-dong-them-4-000-ty-dong-qua-trai-phieu-de-cho-vay-bat-dong-san-330795.html",
+      "published_at": "2026-11-30 09:14:00"
+    },
+    {
+      "item_id": "1c8fd4ead5019b65",
+      "market": "VN",
+      "category": "MARKET_GENERAL",
+      "urgency": "NORMAL",
+      "sentiment_score": 0.45,
+      "tickers": [
+        "HPG"
+      ],
+      "sector": "HPG",
+      "title": "HPG: Hòa Phát lập công ty 100 tỷ đồng, con trai tỷ phú Trần Đình Long được giao quản lý vốn",
+      "summary": "Hòa Phát (HOSE: HPG) vừa thành lập thêm một công ty con có vốn điều lệ 100 tỷ đồng trong lĩnh vực nguyên vật liệu. Đáng chú ý, người được giao quản lý phần vốn góp gần như toàn bộ của tập đoàn tại doanh nghiệp mới là ông Trần Vũ Minh, con trai Chủ tịch Trần Đình Long.",
+      "source_name": "Vietcap/Vietstock",
+      "source_url": "https://vietstock.vn/2026/12/hoa-phat-lap-cong-ty-100-ty-dong-con-trai-ty-phu-tran-dinh-long-duoc-giao-quan-ly-von-737-1519821.htm",
+      "published_at": "2026-12-01 23:07:29"
+    },
+    {
+      "item_id": "2a3a8f8984d37205",
+      "market": "VN",
+      "category": "MARKET_GENERAL",
+      "urgency": "NORMAL",
+      "sentiment_score": 0.45,
+      "tickers": [
+        "HPG"
+      ],
+      "sector": "HPG",
+      "title": "HPG: Hòa Phát dự kiến cung cấp 660.000 tấn thép cuộn cán nóng cho POSCO Việt Nam",
+      "summary": "Cuối tuần qua, tại Hà Nội, Tập đoàn Hòa Phát đã ký kết biên bản ghi nhớ với POSCO Việt Nam về cung ứng 660.000 tấn thép cuộn cán nóng (HRC) trong giai đoạn 2027 - 2029. Sự kiện mở ra cơ hội để hai bên đẩy mạnh hợp tác kỹ thuật, phát triển các mác thép HRC mới, nâng cao năng lực cạnh tranh tại thị trường trong nước và q",
+      "source_name": "Vietcap/FireAnt",
+      "source_url": "https://fireant.vn/bai-viet/hpg-hoa-phat-du-kien-cung-cap-660000-tan-thep-cuon-can-nong-cho-posco-viet-nam/42972392",
+      "published_at": "2026-11-30 16:59:00"
+    },
+    {
+      "item_id": "4ba33b637b9c7093",
+      "market": "VN",
+      "category": "MARKET_GENERAL",
+      "urgency": "NORMAL",
+      "sentiment_score": 0.45,
+      "tickers": [
+        "HPG"
+      ],
+      "sector": "HPG",
+      "title": "HPG: Công ty nhà Hòa Phát vừa xuất 8.000 tấn tôn đầu tiên sang Nhật Bản có động thái mới",
+      "summary": "Tôn Hòa Phát tiếp tục đầu tư hệ thống điện mặt trời áp mái, hướng tới giảm chi phí sản xuất và đáp ứng yêu cầu về năng lượng sạch.",
+      "source_name": "Vietcap/Người quan sát",
+      "source_url": "https://nguoiquansat.vn/cong-ty-nha-hoa-phat-vua-xuat-8-000-tan-ton-dau-tien-sang-nhat-ban-co-dong-thai-moi-330804.html",
+      "published_at": "2026-11-30 09:49:00"
+    },
+    {
+      "item_id": "c8fcae3fafda5a22",
+      "market": "VN",
+      "category": "MARKET_GENERAL",
+      "urgency": "NORMAL",
+      "sentiment_score": 0.45,
+      "tickers": [
+        "HPG"
+      ],
+      "sector": "HPG",
+      "title": "HPG: Hòa Phát đầu tư hơn 700 tỷ thành lập công ty về Nguyên vật liệu và Năng lượng Tái tạo Hòa Phát",
+      "summary": "Hội đồng quản trị Hòa Phát đã ủy quyền cho ông Trần Vũ Minh, con trai Chủ tịch Trần Đình Long, quản lý toàn bộ phần vốn góp của tập đoàn tại doanh nghiệp mới.",
+      "source_name": "Vietcap/VnEconomy",
+      "source_url": "https://vneconomy.vn/hoa-phat-dau-tu-hon-700-ty-thanh-lap-cong-ty-ve-nguyen-vat-lieu-va-nang-luong-tai-tao-hoa-phat.htm",
+      "published_at": "2026-11-29 09:30:00"
+    },
+    {
       "item_id": "c919d74d3f154f28",
       "market": "VN",
       "category": "MARKET_GENERAL",
@@ -3687,102 +3290,6 @@
       "published_at": "2026-11-19 16:59:00"
     },
     {
-      "item_id": "e5d26ec840195841",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.45,
-      "tickers": [
-        "CTG"
-      ],
-      "sector": "CTG",
-      "title": "CTG: VietinBank dự kiến huy động thêm 4.000 tỷ đồng qua trái phiếu để cho vay bất động sản",
-      "summary": "Sau khi huy động thành công 12.000 tỷ đồng từ đợt chào bán trái phiếu đầu tiên, VietinBank tiếp tục triển khai đợt 2 với quy mô 4.000 tỷ đồng, kỳ hạn 6 năm.",
-      "source_name": "Vietcap/Người quan sát",
-      "source_url": "https://nguoiquansat.vn/vietinbank-du-kien-huy-dong-them-4-000-ty-dong-qua-trai-phieu-de-cho-vay-bat-dong-san-330795.html",
-      "published_at": "2026-11-30 09:14:00"
-    },
-    {
-      "item_id": "3d703a1825e1789f",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.45,
-      "tickers": [
-        "CTG"
-      ],
-      "sector": "CTG",
-      "title": "CTG: VietinBank sắp chào bán 4.000 tỷ đồng trái phiếu",
-      "summary": "VietinBank chuẩn bị chào bán 4.000 tỷ đồng trái phiếu kỳ hạn 6 năm để bổ sung vốn cấp 2 và phục vụ hoạt động cho vay.",
-      "source_name": "Vietcap/Người quan sát",
-      "source_url": "https://nguoiquansat.vn/vietinbank-sap-chao-ban-4-000-ty-dong-trai-phieu-330199.html",
-      "published_at": "2026-11-26 14:21:00"
-    },
-    {
-      "item_id": "2a3a8f8984d37205",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.45,
-      "tickers": [
-        "HPG"
-      ],
-      "sector": "HPG",
-      "title": "HPG: Hòa Phát dự kiến cung cấp 660.000 tấn thép cuộn cán nóng cho POSCO Việt Nam",
-      "summary": "Cuối tuần qua, tại Hà Nội, Tập đoàn Hòa Phát đã ký kết biên bản ghi nhớ với POSCO Việt Nam về cung ứng 660.000 tấn thép cuộn cán nóng (HRC) trong giai đoạn 2027 - 2029. Sự kiện mở ra cơ hội để hai bên đẩy mạnh hợp tác kỹ thuật, phát triển các mác thép HRC mới, nâng cao năng lực cạnh tranh tại thị trường trong nước và q",
-      "source_name": "Vietcap/FireAnt",
-      "source_url": "https://fireant.vn/bai-viet/hpg-hoa-phat-du-kien-cung-cap-660000-tan-thep-cuon-can-nong-cho-posco-viet-nam/42972392",
-      "published_at": "2026-11-30 16:59:00"
-    },
-    {
-      "item_id": "4ba33b637b9c7093",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.45,
-      "tickers": [
-        "HPG"
-      ],
-      "sector": "HPG",
-      "title": "HPG: Công ty nhà Hòa Phát vừa xuất 8.000 tấn tôn đầu tiên sang Nhật Bản có động thái mới",
-      "summary": "Tôn Hòa Phát tiếp tục đầu tư hệ thống điện mặt trời áp mái, hướng tới giảm chi phí sản xuất và đáp ứng yêu cầu về năng lượng sạch.",
-      "source_name": "Vietcap/Người quan sát",
-      "source_url": "https://nguoiquansat.vn/cong-ty-nha-hoa-phat-vua-xuat-8-000-tan-ton-dau-tien-sang-nhat-ban-co-dong-thai-moi-330804.html",
-      "published_at": "2026-11-30 09:49:00"
-    },
-    {
-      "item_id": "c8fcae3fafda5a22",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.45,
-      "tickers": [
-        "HPG"
-      ],
-      "sector": "HPG",
-      "title": "HPG: Hòa Phát đầu tư hơn 700 tỷ thành lập công ty về Nguyên vật liệu và Năng lượng Tái tạo Hòa Phát",
-      "summary": "Hội đồng quản trị Hòa Phát đã ủy quyền cho ông Trần Vũ Minh, con trai Chủ tịch Trần Đình Long, quản lý toàn bộ phần vốn góp của tập đoàn tại doanh nghiệp mới.",
-      "source_name": "Vietcap/VnEconomy",
-      "source_url": "https://vneconomy.vn/hoa-phat-dau-tu-hon-700-ty-thanh-lap-cong-ty-ve-nguyen-vat-lieu-va-nang-luong-tai-tao-hoa-phat.htm",
-      "published_at": "2026-11-29 09:30:00"
-    },
-    {
-      "item_id": "12666df0c0ff556b",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.45,
-      "tickers": [
-        "HPG"
-      ],
-      "sector": "HPG",
-      "title": "HPG: Doanh nghiệp Trung Quốc cân nhắc mua thép của tỷ phú Trần Đình Long sau chuyến khảo sát trực tiếp tại Việt Nam",
-      "summary": "Một doanh nghiệp Trung Quốc đang tìm kiếm nguồn cung ống thép chất lượng cao, trong đó sản phẩm của Hòa Phát (HPG) thu hút sự quan tâm nhờ lợi thế về giá bán và tiến độ giao hàng.",
-      "source_name": "Vietcap/Người quan sát",
-      "source_url": "https://nguoiquansat.vn/doanh-nghiep-trung-quoc-can-nhac-mua-thep-cua-ty-phu-tran-dinh-long-sau-chuyen-khao-sat-truc-tiep-tai-viet-nam-330560.html",
-      "published_at": "2026-11-28 10:21:00"
-    },
-    {
       "item_id": "1f572fb90083d325",
       "market": "VN",
       "category": "MARKET_GENERAL",
@@ -3837,150 +3344,6 @@
       "published_at": "Tue, 01 Dec 2026 14:34:42 GMT"
     },
     {
-      "item_id": "12a1596688f11972",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "VPB"
-      ],
-      "sector": "VPB",
-      "title": "VPB: Nghị quyết HĐQT thông qua ký thỏa thuận bảo mật thông tin giữa SMBC, SMBCCF và VPBank",
-      "summary": "[VPB - CafeF Doanh nghiệp @ 30/11/2026 00:00] VPB: Nghị quyết HĐQT thông qua ký thỏa thuận bảo mật thông tin giữa SMBC, SMBCCF và VPBank",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/du-lieu/VPB-3032598/vpb-nghi-quyet-hdqt-thong-qua-ky-thoa-thuan-bao-mat-thong-tin-giua-smbc-smbccf-va-vpbank.chn?utm_source=du-lieu.chn",
-      "published_at": "30/11/2026 00:00"
-    },
-    {
-      "item_id": "012ee923b3269432",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "VPB"
-      ],
-      "sector": "VPB",
-      "title": "VPB: Nghị quyết HĐQT về ngày đăng ký cuối cùng để thực hiện quyền lấy ý kiến cổ đông bằng văn bản lần 2 năm 2026",
-      "summary": "[VPB - CafeF Doanh nghiệp @ 27/11/2026 00:00] VPB: Nghị quyết HĐQT về ngày đăng ký cuối cùng để thực hiện quyền lấy ý kiến cổ đông bằng văn bản lần 2 năm 2026",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/du-lieu/VPB-3029881/vpb-nghi-quyet-hdqt-ve-ngay-dang-ky-cuoi-cung-de-thuc-hien-quyen-lay-y-kien-co-dong-bang-van-ban-lan-2-nam-2026.chn?utm_source=du-lieu.chn",
-      "published_at": "27/11/2026 00:00"
-    },
-    {
-      "item_id": "7a39ff33ff230333",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "VPB"
-      ],
-      "sector": "VPB",
-      "title": "VPB: Nghị quyết HĐQT phê duyệt phương án mua lại trước hạn trái phiếu VPB12517",
-      "summary": "[VPB - CafeF Doanh nghiệp @ 25/11/2026 00:00] VPB: Nghị quyết HĐQT phê duyệt phương án mua lại trước hạn trái phiếu VPB12517",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/du-lieu/VPB-3028466/vpb-nghi-quyet-hdqt-phe-duyet-phuong-an-mua-lai-truoc-han-trai-phieu-vpb12517.chn?utm_source=du-lieu.chn",
-      "published_at": "25/11/2026 00:00"
-    },
-    {
-      "item_id": "241b033fbeb8ace1",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "VPB"
-      ],
-      "sector": "VPB",
-      "title": "VPB: Nghị quyết HĐQT phê duyệt, chấp thuận phương án mua lại trước hạn Trái phiếu VPB12516",
-      "summary": "[VPB - CafeF Doanh nghiệp @ 06/11/2026 00:00] VPB: Nghị quyết HĐQT phê duyệt, chấp thuận phương án mua lại trước hạn Trái phiếu VPB12516",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/du-lieu/VPB-3016273/vpb-nghi-quyet-hdqt-phe-duyet-chap-thuan-phuong-an-mua-lai-truoc-han-trai-phieu-vpb12516.chn?utm_source=du-lieu.chn",
-      "published_at": "06/11/2026 00:00"
-    },
-    {
-      "item_id": "f5a95c31d898e364",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "TPB"
-      ],
-      "sector": "TPB",
-      "title": "TPB: Thẻ tín dụng nội địa tăng 63%, vượt 7,4 triệu thẻ",
-      "summary": "Đến hết tháng 9/2026, cả nước có hơn 7,4 triệu thẻ tín dụng nội địa lưu hành, tăng 63% so với cùng kỳ, mở thêm kênh vay chính thức cho người lao động.",
-      "source_name": "Vietcap/FireAnt",
-      "source_url": "https://fireant.vn/bai-viet/tpb-the-tin-dung-noi-dia-tang-63-vuot-7-4-trieu-the/42847968",
-      "published_at": "2026-11-19 15:22:00"
-    },
-    {
-      "item_id": "ba23e2e6ecd88eb3",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "TPB"
-      ],
-      "sector": "TPB",
-      "title": "TPB: Thông báo về ngày đăng ký cuối cùng để thực hiện quyền ứng cử, đề cử nhân sự dự kiến bầu bổ sung thành viên HĐQT nhiệm kỳ 2023-2028",
-      "summary": "[TPB - CafeF Doanh nghiệp @ 26/11/2026 00:00] TPB: Thông báo về ngày đăng ký cuối cùng để thực hiện quyền ứng cử, đề cử nhân sự dự kiến bầu bổ sung thành viên HĐQT nhiệm kỳ 2023-2028",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/du-lieu/TPB-3029102/tpb-thong-bao-ve-ngay-dang-ky-cuoi-cung-de-thuc-hien-quyen-ung-cu-de-cu-nhan-su-du-kien-bau-bo-sung-thanh-vien-hdqt-nhiem-ky-20232028.chn?utm_source=du-lieu.chn",
-      "published_at": "26/11/2026 00:00"
-    },
-    {
-      "item_id": "c290dc5e3a1fb105",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "TPB"
-      ],
-      "sector": "TPB",
-      "title": "TPB: Nghị quyết HĐQT tham vấn cấp cao việc thay đổi tên, sửa đổi, bổ sung Điều lệ CTCP Quản lý Quỹ Việt Cátt",
-      "summary": "[TPB - CafeF Doanh nghiệp @ 26/11/2026 00:00] TPB: Nghị quyết HĐQT tham vấn cấp cao việc thay đổi tên, sửa đổi, bổ sung Điều lệ CTCP Quản lý Quỹ Việt Cátt",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/du-lieu/TPB-3029465/tpb-nghi-quyet-hdqt-tham-van-cap-cao-viec-thay-doi-ten-sua-doi-bo-sung-dieu-le-ctcp-quan-ly-quy-viet-catt.chn?utm_source=du-lieu.chn",
-      "published_at": "26/11/2026 00:00"
-    },
-    {
-      "item_id": "9bf5e9b4febcf085",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "TPB"
-      ],
-      "sector": "TPB",
-      "title": "TPB: Nghị quyết HĐQT thông qua ngày đăng ký cuối cùng thực hiện quyền cho cổ đông hiện hữu",
-      "summary": "[TPB - CafeF Doanh nghiệp @ 20/11/2026 00:00] TPB: Nghị quyết HĐQT thông qua ngày đăng ký cuối cùng thực hiện quyền cho cổ đông hiện hữu",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/du-lieu/TPB-3025583/tpb-nghi-quyet-hdqt-thong-qua-ngay-dang-ky-cuoi-cung-thuc-hien-quyen-cho-co-dong-hien-huu.chn?utm_source=du-lieu.chn",
-      "published_at": "20/11/2026 00:00"
-    },
-    {
-      "item_id": "14f06863b0209efb",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "TPB"
-      ],
-      "sector": "TPB",
-      "title": "TPB: Quyết định TGĐ về thay đổi địa điểm hoạt động của PGD Bình Tân",
-      "summary": "[TPB - CafeF Doanh nghiệp @ 17/11/2026 18:04] TPB: Quyết định TGĐ về thay đổi địa điểm hoạt động của PGD Bình Tân",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/du-lieu/TPB-3023652/tpb-quyet-dinh-tgd-ve-thay-doi-dia-diem-hoat-dong-cua-pgd-binh-tan.chn?utm_source=du-lieu.chn",
-      "published_at": "17/11/2026 18:04"
-    },
-    {
       "item_id": "b781dd4d99afd7a6",
       "market": "VN",
       "category": "MARKET_GENERAL",
@@ -4013,70 +3376,6 @@
       "published_at": "2026-11-26 14:24:48"
     },
     {
-      "item_id": "672dfde22383743c",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "CTG"
-      ],
-      "sector": "CTG",
-      "title": "CTG: CBTT ban hành Nghị quyết HĐQT số 487 ngày 27/11/2026",
-      "summary": "[CTG - CafeF Doanh nghiệp @ 27/11/2026 00:00] CTG: CBTT ban hành Nghị quyết HĐQT số 487 ngày 27/11/2026",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/du-lieu/CTG-3030212/ctg-cbtt-ban-hanh-nghi-quyet-hdqt-so-487-ngay-27112026.chn?utm_source=du-lieu.chn",
-      "published_at": "27/11/2026 00:00"
-    },
-    {
-      "item_id": "fa2c93231ac82610",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "CTG"
-      ],
-      "sector": "CTG",
-      "title": "CTG: CBTT ban hành Nghị quyết HĐQT số 490 ngày 27/11/2026",
-      "summary": "[CTG - CafeF Doanh nghiệp @ 27/11/2026 00:00] CTG: CBTT ban hành Nghị quyết HĐQT số 490 ngày 27/11/2026",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/du-lieu/CTG-3030213/ctg-cbtt-ban-hanh-nghi-quyet-hdqt-so-490-ngay-27112026.chn?utm_source=du-lieu.chn",
-      "published_at": "27/11/2026 00:00"
-    },
-    {
-      "item_id": "d30fce88f5286444",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "CTG"
-      ],
-      "sector": "CTG",
-      "title": "CTG: CBTT chào bán trái phiếu ra công chúng đợt 2",
-      "summary": "[CTG - CafeF Doanh nghiệp @ 26/11/2026 08:46] CTG: CBTT chào bán trái phiếu ra công chúng đợt 2",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/du-lieu/CTG-3028919/ctg-cbtt-chao-ban-trai-phieu-ra-cong-chung-dot-2.chn?utm_source=du-lieu.chn",
-      "published_at": "26/11/2026 08:46"
-    },
-    {
-      "item_id": "12b8608c097722b9",
-      "market": "VN",
-      "category": "MARKET_GENERAL",
-      "urgency": "NORMAL",
-      "sentiment_score": 0.0,
-      "tickers": [
-        "CTG"
-      ],
-      "sector": "CTG",
-      "title": "VietinBank chính thức hoàn tất bán tòa tháp VietinBank Tower 'đắp chiếu' 16 năm ở Ciputra",
-      "summary": "[CTG - CafeF Doanh nghiệp @ 18/11/2026 17:49] VietinBank chính thức hoàn tất bán tòa tháp VietinBank Tower 'đắp chiếu' 16 năm ở Ciputra",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/vietinbank-chinh-thuc-hoan-tat-ban-toa-thap-vietinbank-tower-dap-chieu-16-nam-o-ciputra-188261118174959886.chn?utm_source=du-lieu.chn",
-      "published_at": "18/11/2026 17:49"
-    },
-    {
       "item_id": "220704e1f2db97f9",
       "market": "VN",
       "category": "MARKET_GENERAL",
@@ -4093,39 +3392,97 @@
       "published_at": "2026-12-01 09:56:00"
     },
     {
-      "item_id": "f5d318987121b714",
+      "item_id": "f5a95c31d898e364",
       "market": "VN",
       "category": "MARKET_GENERAL",
       "urgency": "NORMAL",
       "sentiment_score": 0.0,
       "tickers": [
-        "HPG"
+        "TPB"
       ],
-      "sector": "HPG",
-      "title": "Một dự án của Hòa Phát nằm trong kế hoạch thu hút đầu tư năm 2027 của Đắk Lắk, từng được kỳ vọng phục vụ 'cú đấm thép' 86.000 tỷ đồng",
-      "summary": "[HPG - CafeF Doanh nghiệp @ 01/12/2026 14:29] Một dự án của Hòa Phát nằm trong kế hoạch thu hút đầu tư năm 2027 của Đắk Lắk, từng được kỳ vọng phục vụ 'cú đấm thép' 86.000 tỷ đồng",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/mot-du-an-cua-hoa-phat-nam-trong-ke-hoach-thu-hut-dau-tu-nam-2027-cua-dak-lak-tung-duoc-ky-vong-phuc-vu-cu-dam-thep-86000-ty-dong-188261201142955809.chn?utm_source=du-lieu.chn",
-      "published_at": "01/12/2026 14:29"
+      "sector": "TPB",
+      "title": "TPB: Thẻ tín dụng nội địa tăng 63%, vượt 7,4 triệu thẻ",
+      "summary": "Đến hết tháng 9/2026, cả nước có hơn 7,4 triệu thẻ tín dụng nội địa lưu hành, tăng 63% so với cùng kỳ, mở thêm kênh vay chính thức cho người lao động.",
+      "source_name": "Vietcap/FireAnt",
+      "source_url": "https://fireant.vn/bai-viet/tpb-the-tin-dung-noi-dia-tang-63-vuot-7-4-trieu-the/42847968",
+      "published_at": "2026-11-19 15:22:00"
     },
     {
-      "item_id": "79c8a4dfca915fdd",
+      "item_id": "7ceea56621db8e64",
       "market": "VN",
       "category": "MARKET_GENERAL",
       "urgency": "NORMAL",
       "sentiment_score": 0.0,
       "tickers": [
-        "HPG"
+        "HDB"
       ],
-      "sector": "HPG",
-      "title": "Đại gia Hàn Quốc 'đặt hàng' 660.000 tấn HRC bằng cả tháng bán hàng của Hòa Phát",
-      "summary": "[HPG - CafeF Doanh nghiệp @ 01/12/2026 10:06] Đại gia Hàn Quốc 'đặt hàng' 660.000 tấn HRC bằng cả tháng bán hàng của Hòa Phát",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/dai-gia-han-quoc-dat-hang-660000-tan-hrc-bang-ca-thang-ban-hang-cua-hoa-phat-188261201100711645.chn?utm_source=du-lieu.chn",
-      "published_at": "01/12/2026 10:06"
+      "sector": "HDB",
+      "title": "HDB: HDBank thông báo chào bán trái phiếu ra công chúng – đợt chào bán 1",
+      "summary": "HDBank thông báo chào bán trái phiếu ra công chúng – đợt chào bán 1 (Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng số 687/GCN-UBCK do Chủ tịch Ủy ban Chứng khoán Nhà nước cấp ngày 18/11/2026)",
+      "source_name": "Vietcap/FireAnt",
+      "source_url": "https://fireant.vn/bai-viet/hdb-hdbank-thong-bao-chao-ban-trai-phieu-ra-cong-chung-dot-chao-ban-1/42922157",
+      "published_at": "2026-11-26 11:09:00"
     },
     {
-      "item_id": "dea39f117ba1a9b6",
+      "item_id": "41d2285cd19a0ea2",
+      "market": "VN",
+      "category": "DIVIDEND_ESOP",
+      "urgency": "MEDIUM",
+      "sentiment_score": 0.0,
+      "tickers": [
+        "HDB"
+      ],
+      "sector": "HDB",
+      "title": "HDB: HDBank phát hành lô trái phiếu có kỳ hạn 8 năm",
+      "summary": "HDBank vừa huy động thành công 200 tỷ đồng thông qua chào bán lô trái phiếu mã HDBL12617, kỳ hạn 8 năm, lãi suất cố định 9,3%/năm.",
+      "source_name": "Vietcap/FireAnt",
+      "source_url": "https://fireant.vn/bai-viet/hdb-hdbank-phat-hanh-lo-trai-phieu-co-ky-han-8-nam/42914441",
+      "published_at": "2026-11-26 06:42:00"
+    },
+    {
+      "item_id": "df056ad0257876bd",
+      "market": "VN",
+      "category": "MARKET_GENERAL",
+      "urgency": "NORMAL",
+      "sentiment_score": 0.0,
+      "tickers": [
+        "BSR",
+        "FPT",
+        "HDB",
+        "KDH",
+        "VHM",
+        "VNM"
+      ],
+      "sector": "BSR",
+      "title": "Ngày 01/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+      "summary": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: BSR, DPM, FPT, HAG, HDB, KDH, STB, SHB, VNM, VHM.",
+      "source_name": "Vietstock - Cổ phiếu",
+      "source_url": "http://vietstock.vn/2026/12/ngay-01122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1519286.htm",
+      "published_at": "Tue, 01 Dec 2026 10:00:00 +0700"
+    },
+    {
+      "item_id": "61a84a44f3a582e3",
+      "market": "VN",
+      "category": "MARKET_GENERAL",
+      "urgency": "NORMAL",
+      "sentiment_score": 0.0,
+      "tickers": [
+        "BSR",
+        "FPT",
+        "HDB",
+        "KDH",
+        "VHM",
+        "VNM"
+      ],
+      "sector": "BSR",
+      "title": "Tuần 30/11-04/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+      "summary": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: BSR, DPM, FPT, HAG, HDB, KDH, STB, SHB, VNM, VHM.",
+      "source_name": "Vietstock - Cổ phiếu",
+      "source_url": "http://vietstock.vn/2026/11/tuan-3011-04122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1518862.htm",
+      "published_at": "Mon, 30 Nov 2026 10:00:00 +0700"
+    },
+    {
+      "item_id": "222a1d85f8d154e3",
       "market": "VN",
       "category": "MARKET_GENERAL",
       "urgency": "NORMAL",
@@ -4134,11 +3491,187 @@
         "HPG"
       ],
       "sector": "HPG",
-      "title": "Con trai SN 1996 của tỷ phú Trần Đình Long nhận nhiệm vụ mới tại một công ty đặc biệt của Hòa Phát",
-      "summary": "[HPG - CafeF Doanh nghiệp @ 27/11/2026 15:57] Con trai SN 1996 của tỷ phú Trần Đình Long nhận nhiệm vụ mới tại một công ty đặc biệt của Hòa Phát",
-      "source_name": "CafeF Doanh nghiệp",
-      "source_url": "https://cafef.vn/con-trai-sn-1996-cua-ty-phu-tran-dinh-long-nhan-nhiem-vu-moi-tai-mot-cong-ty-dac-biet-cua-hoa-phat-188261127153639004.chn?utm_source=du-lieu.chn",
-      "published_at": "27/11/2026 15:57"
+      "title": "Hòa Phát lập công ty 100 tỷ đồng, con trai tỷ phú Trần Đình Long được giao quản lý vốn",
+      "summary": "Hòa Phát (HOSE: HPG) vừa thành lập thêm một công ty con có vốn điều lệ 100 tỷ đồng trong lĩnh vực nguyên vật liệu. Đáng chú ý, người được giao quản lý phần vốn góp gần như toàn bộ của tập đoàn tại doanh nghiệp mới là ông Trần Vũ Minh, con trai Chủ tịch Trần Đình Long.",
+      "source_name": "Vietstock - Hoạt động KD",
+      "source_url": "http://vietstock.vn/2026/12/hoa-phat-lap-cong-ty-100-ty-dong-con-trai-ty-phu-tran-dinh-long-duoc-giao-quan-ly-von-737-1519821.htm",
+      "published_at": "Tue, 01 Dec 2026 23:07:29 +0700"
+    },
+    {
+      "item_id": "beb5a3f65606a134",
+      "market": "VN",
+      "category": "RISK_WARNING",
+      "urgency": "HIGH",
+      "sentiment_score": -0.85,
+      "tickers": [
+        "PC1"
+      ],
+      "sector": "PC1",
+      "title": "PC1: PC1 và Hưng Thịnh Phát bị phạt do chậm công bố thông tin",
+      "summary": "Ủy ban Chứng khoán Nhà nước (UBCKNN) xử phạt CTCP Tập đoàn PC1 (HOSE: PC1) và CTCP Phát triển tổng hợp Hưng Thịnh Phát do vi phạm quy định về thời hạn công bố thông tin.",
+      "source_name": "Vietcap/Vietstock",
+      "source_url": "https://vietstock.vn/2026/11/pc1-va-hung-thinh-phat-bi-phat-do-cham-cong-bo-thong-tin-830-1517353.htm",
+      "published_at": "2026-11-24 07:02:00"
+    },
+    {
+      "item_id": "f9ee21851d4c07df",
+      "market": "VN",
+      "category": "MACRO_SBV_FED",
+      "urgency": "HIGH",
+      "sentiment_score": 0.77,
+      "tickers": [
+        "PVT"
+      ],
+      "sector": "PVT",
+      "title": "PVT: Thêm lực đẩy cho PVT",
+      "summary": "Giá cước vận tải biển tăng cao trong bối cảnh Tổng Công ty Cổ phần Vận tải Dầu khí (HoSE: PVT) không ngừng mở rộng, trẻ hóa đội tàu, giúp doanh nghiệp này tăng trưởng tích cực.",
+      "source_name": "Vietcap/Tạp chí Diễn đàn Doanh nghiệp",
+      "source_url": "https://diendandoanhnghiep.vn/them-luc-day-cho-pvt-10186098.html",
+      "published_at": "2026-10-17 11:00:00"
+    },
+    {
+      "item_id": "6641e65aa2fcc0ee",
+      "market": "VN",
+      "category": "BCTC_EARNINGS",
+      "urgency": "HIGH",
+      "sentiment_score": 0.77,
+      "tickers": [
+        "VIB"
+      ],
+      "sector": "VIB",
+      "title": "VIB: VIB 6 năm liên tiếp trong Top 50 công ty kinh doanh hiệu quả nhất Việt Nam",
+      "summary": "Ngân hàng Quốc Tế (VIB) lần thứ sáu liên tiếp được vinh danh trong Top 50 công ty kinh doanh hiệu quả nhất Việt Nam. Theo số liệu của bảng xếp hạng, giai đoạn 2023–2025, ngân hàng đạt tỷ suất lợi nhuận trên vốn chủ sở hữu (ROE) bình quân 19,6% và tỷ suất lợi nhuận cổ phiếu 76,1%, ghi nhận hiệu quả sử dụng vốn và khả nă",
+      "source_name": "Vietcap/FireAnt",
+      "source_url": "https://fireant.vn/bai-viet/vib-vib-6-nam-lien-tiep-trong-top-50-cong-ty-kinh-doanh-hieu-qua-nhat-viet-nam/42960576",
+      "published_at": "2026-11-29 22:30:00"
+    },
+    {
+      "item_id": "1889b4b1720d56f4",
+      "market": "VN",
+      "category": "MACRO_SBV_FED",
+      "urgency": "HIGH",
+      "sentiment_score": 0.77,
+      "tickers": [
+        "BSR"
+      ],
+      "sector": "BSR",
+      "title": "BSR: Sẵn sàng mặt bằng sạch cho dự án nâng cấp, mở rộng NMLD Dung Quất",
+      "summary": "Sau hơn 8 tháng thi công liên tục, hạng mục san lấp mặt bằng thuộc dự án nâng cấp, mở rộng (NCMR) Nhà máy ọc dầu (NMLD) Dung Quất đã cơ bản hoàn thành, tạo quỹ mặt bằng sạch sẵn sàng cho việc triển khai các hạng mục EPC.",
+      "source_name": "Vietcap/VietnamFinance",
+      "source_url": "https://vietnamfinance.vn/san-sang-mat-bang-sach-cho-du-an-nang-cap-mo-rong-nmld-dung-quat-d154307.html",
+      "published_at": "2026-11-27 12:52:00"
+    },
+    {
+      "item_id": "864f9b1569eb32eb",
+      "market": "VN",
+      "category": "BCTC_EARNINGS",
+      "urgency": "HIGH",
+      "sentiment_score": 0.77,
+      "tickers": [
+        "PVD"
+      ],
+      "sector": "PVD",
+      "title": "PVD: Giá thuê giàn khoan chịu áp lực ngắn hạn, \"ông lớn\" dầu khí vẫn được dự báo tăng trưởng mạnh",
+      "summary": "CTCK vẫn duy trì kỳ vọng tăng trưởng lợi nhuận trong các năm tới nhờ mở rộng đội giàn và sự phục hồi của mảng dịch vụ giếng khoan.",
+      "source_name": "Vietcap/CafeF",
+      "source_url": "https://cafef.vn/gia-thue-gian-khoan-chiu-ap-luc-ngan-han-ong-lon-dau-khi-van-duoc-du-bao-tang-truong-manh-188260901220505686.chn",
+      "published_at": "2026-09-02 00:03:00"
+    },
+    {
+      "item_id": "dc13a528ca64093c",
+      "market": "VN",
+      "category": "BCTC_EARNINGS",
+      "urgency": "HIGH",
+      "sentiment_score": 0.61,
+      "tickers": [
+        "DPM"
+      ],
+      "sector": "DPM",
+      "title": "DPM: Lãi lớn sau 9 tháng, Đạm Phú Mỹ (DPM) bất ngờ nâng gấp đôi kế hoạch lợi nhuận năm 2026",
+      "summary": "Bên cạnh kết quả kinh doanh khả quan, triển vọng của Đạm Phú Mỹ (DPM) còn được kỳ vọng hưởng lợi từ đề xuất giảm thuế xuất khẩu phân bón.",
+      "source_name": "Vietcap/Người quan sát",
+      "source_url": "https://nguoiquansat.vn/lai-lon-sau-9-thang-dam-phu-my-dpm-bat-ngo-nang-gap-doi-ke-hoach-loi-nhuan-nam-2026-326323.html",
+      "published_at": "2026-11-05 15:12:00"
+    },
+    {
+      "item_id": "a44e1e4dce09a1ef",
+      "market": "VN",
+      "category": "MACRO_SBV_FED",
+      "urgency": "HIGH",
+      "sentiment_score": 0.61,
+      "tickers": [
+        "NT2"
+      ],
+      "sector": "NT2",
+      "title": "NT2: Mỏ khí Việt Nam từng khiến 2 ông lớn dầu khí thế giới rút lui sắp cung cấp 11 tỷ m3, một doanh nghiệp điện có thể hưởng lợi lớn",
+      "summary": "Mỏ mở rộng Hải Thạch - Mộc Tinh dự kiến cung cấp 11 tỷ m3 khí cho Đông Nam Bộ giai đoạn 2026-2040, trong đó một doanh nghiệp điện có khả năng tiếp nhận phần lớn sản lượng.",
+      "source_name": "Vietcap/Người quan sát",
+      "source_url": "https://nguoiquansat.vn/mo-khi-viet-nam-tung-khien-2-ong-lon-dau-khi-the-gioi-rut-lui-sap-cung-cap-11-ty-m3-mot-doanh-nghiep-dien-co-the-huong-loi-lon-309543.html",
+      "published_at": "2026-08-10 10:47:00"
+    },
+    {
+      "item_id": "8bad98c9bd24c511",
+      "market": "VN",
+      "category": "BCTC_EARNINGS",
+      "urgency": "HIGH",
+      "sentiment_score": 0.61,
+      "tickers": [
+        "PVT"
+      ],
+      "sector": "PVT",
+      "title": "PVT: Lợi nhuận ròng PVTrans tăng hơn 40% trong quý 3, vượt kế hoạch sau 9 tháng",
+      "summary": "Lợi nhuận ròng quý 3 của Tổng Công ty CP Vận tải Dầu khí (PVTrans, HOSE: PVT) tăng 42% so với cùng kỳ năm trước, chủ yếu nhờ đóng góp của các tàu mới đầu tư trong năm 2025-2026, đồng thời hiệu quả khai thác đội tàu gia tăng khi mặt bằng giá cước thuận lợi.",
+      "source_name": "Vietcap/Vietstock",
+      "source_url": "https://vietstock.vn/2026/10/loi-nhuan-rong-pvtrans-tang-hon-40-trong-quy-3-vuot-ke-hoach-sau-9-thang-737-1508335.htm",
+      "published_at": "2026-10-29 11:00:00"
+    },
+    {
+      "item_id": "06feb55692581479",
+      "market": "VN",
+      "category": "MACRO_SBV_FED",
+      "urgency": "HIGH",
+      "sentiment_score": 0.61,
+      "tickers": [
+        "PVT"
+      ],
+      "sector": "PVT",
+      "title": "PVT: Vietcap: Hoạt động IR tốt góp phần nâng định giá của PVT trước chu kỳ cước vận tải leo thang",
+      "summary": "Theo báo cáo cập nhật từ CTCK Vietcap (HOSE: VCI), Tổng CTCP Vận tải dầu khí (PV Trans, HOSE: PVT) đang được hưởng lợi từ tiến trình mở rộng công suất đội tàu trong bối cảnh các xung đột kéo dài tại eo biển Hormuz đang đẩy giá cước tàu chở dầu thế giới leo thang.",
+      "source_name": "Vietcap/Vietstock",
+      "source_url": "https://vietstock.vn/2026/10/vietcap-hoat-dong-ir-tot-gop-phan-nang-dinh-gia-cua-pvt-truoc-chu-ky-cuoc-van-tai-leo-thang-145-1504597.htm",
+      "published_at": "2026-10-20 17:33:07"
+    },
+    {
+      "item_id": "d021da6d007493c8",
+      "market": "VN",
+      "category": "BCTC_EARNINGS",
+      "urgency": "HIGH",
+      "sentiment_score": 0.61,
+      "tickers": [
+        "QTP"
+      ],
+      "sector": "QTP",
+      "title": "QTP: Sớm vượt kế hoạch lợi nhuận, Nhiệt điện Quảng Ninh sắp tạm ứng 315 tỷ đồng cổ tức",
+      "summary": "Không lâu sau khi công bố BCTC quý 3/2026 ghi nhận lợi nhuận sau thuế 9 tháng vượt 86% kế hoạch cả năm, CTCP Nhiệt điện Quảng Ninh (UPCoM: QTP) thông báo chi 315 tỷ đồng tạm ứng cổ tức năm 2026 trong tháng 11.",
+      "source_name": "Vietcap/Vietstock",
+      "source_url": "https://vietstock.vn/2026/10/som-vuot-ke-hoach-loi-nhuan-nhiet-dien-quang-ninh-sap-tam-ung-315-ty-dong-co-tuc-738-1506997.htm",
+      "published_at": "2026-10-27 09:10:00"
+    },
+    {
+      "item_id": "2d7436165942082e",
+      "market": "VN",
+      "category": "BCTC_EARNINGS",
+      "urgency": "HIGH",
+      "sentiment_score": 0.61,
+      "tickers": [
+        "QTP"
+      ],
+      "sector": "QTP",
+      "title": "QTP: Nhiệt điện Quảng Ninh (QTP) lãi quý III tăng 129%, vượt kế hoạch lợi nhuận năm 25% sau 9 tháng",
+      "summary": "CTCP Nhiệt điện Quảng Ninh (mã QTP) khép lại quý III/2026 với lợi nhuận sau thuế đạt 75,7 tỷ đồng, tăng 129,3% so với cùng kỳ năm trước. Luỹ kế 9 tháng 2026, Công ty đã vượt khoảng 25% mục tiêu lợi nhuận cả năm.",
+      "source_name": "Vietcap/Tin nhanh chứng khoán",
+      "source_url": "https://www.tinnhanhchungkhoan.vn/nhiet-dien-quang-ninh-qtp-lai-quy-iii-tang-129-vuot-ke-hoach-loi-nhuan-nam-25-sau-9-thang-post400136.html",
+      "published_at": "2026-10-24 18:06:00"
     }
   ]
 }

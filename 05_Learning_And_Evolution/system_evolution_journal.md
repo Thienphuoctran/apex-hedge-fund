@@ -363,3 +363,10 @@ File này lưu trữ liên tục toàn bộ quá trình học tập, đối soá
 - **Kiểm toán Kỷ luật BCTC**: Đã khóa giải ngân mới đối với `AAPL, BRK-B, AMD, PLTR` (chuyển sang `Locked Earnings Watchlist`).
 - **Realized Alpha vs S&P 500**: 1D `-0.85%` | 5D `-1.62%` | 20D `+1.85%`.
 - **Tỷ lệ Dự báo Chuẩn xác Tổng hợp**: **68.4%**
+
+## [Phiên Giao Dịch: 2026-12-02] — Tiến Hóa Mô Hình v5.0 & Kiểm Toán Walk-Forward
+- **Chế độ Vĩ mô**: VIX = 19.26 | Dầu WTI = $87.07 | US10Y = 5.05%.
+- **Trọng số Chấm điểm Thích nghi (Tổng 100%)**: Vĩ mô `25%` | BCTC/FCF `30%` | Định giá `25%` | Kỹ thuật `20%`.
+- **Kiểm toán Kỷ luật BCTC**: Đã khóa giải ngân mới đối với `AVGO (7d)` (chuyển sang `Locked Earnings Watchlist`).
+- **Realized Alpha vs S&P 500**: 1D `-1.10%` | 5D `-1.87%` | 20D `+1.62%`.
+- **Tỷ lệ Dự báo Chuẩn xác Tổng hợp**: **63.2%**

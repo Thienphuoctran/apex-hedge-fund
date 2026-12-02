@@ -11,7 +11,7 @@
       "preview": "🚨 *[RADAR BÁO ĐỘNG CÔNG BỐ BCTC & BIẾN CỐ DOANH NGHIỆP]*\n📅 *Thời"
     },
     "-1004465270817_4_SEM_da157fe62e6ba098882cee30": {
-      "ts": 1796142658.8719144,
+      "ts": 1796190512.9072397,
       "thread_id": 4,
       "preview": "☀️ *[BẢN TIN KHAI SÁNG & SỔ LỆNH SÁNG SỚM]*\n📅 *Phiên Giao Dịch:*"
     },
@@ -21,7 +21,7 @@
       "preview": "☀️ *[BẢN TIN KHAI SÁNG & SỔ LỆNH SÁNG SỚM]*\n📅 *Phiên Giao Dịch:*"
     },
     "-1004465270817_4_SEM_075b3d14353f848de759cdd2": {
-      "ts": 1796142659.5099149,
+      "ts": 1796190513.551419,
       "thread_id": 4,
       "preview": "🇺🇸 *3. SỔ LỆNH PHỐ WALL / MỸ (Alex — Ban 7 Global)*\n━━━━━━━━━━━━"
     },
@@ -31,12 +31,12 @@
       "preview": "🇺🇸 *3. SỔ LỆNH PHỐ WALL / MỸ (Alex — Ban 7 Global)*\n━━━━━━━━━━━━"
     },
     "-1004465270817_4_SEM_d5d545d0d04720dd0d057be8": {
-      "ts": 1796142660.13818,
+      "ts": 1796190514.16743,
       "thread_id": 4,
       "preview": "🇻🇳 *4. SỔ LỆNH TTCK VIỆT NAM (Minh Quân — Ban 7 VN)*\n━━━━━━━━━━━"
     },
     "-1004465270817_4_EX_58f2cb93d154b4b71879007a": {
-      "ts": 1796142660.13818,
+      "ts": 1796190514.16743,
       "thread_id": 4,
       "preview": "🇻🇳 *4. SỔ LỆNH TTCK VIỆT NAM (Minh Quân — Ban 7 VN)*\n━━━━━━━━━━━"
     },
@@ -49,17 +49,36 @@
       "ts": 1796142661.7635489,
       "thread_id": 4,
       "preview": "🩺 [PHÒNG TỔNG HỆ THỐNG] ĐỢT TỔNG RÀ SOÁT CHẤT LƯỢNG 9 PHÒNG BAN\n"
+    },
+    "-1004465270817_4_SEM_32ae18317de8121c00e150f6": {
+      "ts": 1796190457.1272748,
+      "thread_id": 4,
+      "preview": "🚨 *[RADAR BÁO ĐỘNG CÔNG BỐ BCTC & BIẾN CỐ DOANH NGHIỆP]*\n📅 *Thời"
+    },
+    "-1004465270817_4_EX_3e1ee2624c3804eadce370d6": {
+      "ts": 1796190457.1272748,
+      "thread_id": 4,
+      "preview": "🚨 *[RADAR BÁO ĐỘNG CÔNG BỐ BCTC & BIẾN CỐ DOANH NGHIỆP]*\n📅 *Thời"
+    },
+    "-1004465270817_4_EX_b82c545bdb47588303c2ca8d": {
+      "ts": 1796190512.9072397,
+      "thread_id": 4,
+      "preview": "☀️ *[BẢN TIN KHAI SÁNG & SỔ LỆNH SÁNG SỚM]*\n📅 *Phiên Giao Dịch:*"
+    },
+    "-1004465270817_4_EX_9e4bc39d17f15fcae5b1e7af": {
+      "ts": 1796190513.551419,
+      "thread_id": 4,
+      "preview": "🇺🇸 *3. SỔ LỆNH PHỐ WALL / MỸ (Alex — Ban 7 Global)*\n━━━━━━━━━━━━"
     }
   },
   "quotas": {
     "-1004465270817_4": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "timestamps": [
-        1796142607.7570775,
-        1796142658.8719144,
-        1796142659.5099149,
-        1796142660.13818,
-        1796142661.7635489
+        1796190457.1272748,
+        1796190512.9072397,
+        1796190513.551419,
+        1796190514.16743
       ]
     }
   }

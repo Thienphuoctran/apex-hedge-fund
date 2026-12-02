@@ -1,0 +1,63 @@
+[
+  {
+    "id": "dir_2026-12-02_001",
+    "timestamp": "08:30:15",
+    "sender": "Minh Quân (Ban 7 VN)",
+    "role": "specialist",
+    "type": "morning_brief",
+    "content": "Kính trình Chủ tịch Trần Quốc Thiên Phước! Minh Quân đã kích hoạt Living War-Room V4.0 cho ngày 2026-12-02. Chế độ thị trường hiện tại: 🛡️ S4 BEAR SHIELD (PHÒNG THỦ CẨN TRỌNG). Kỷ luật bất biến: KHÔNG ĐUA LỆNH ATO, kiên nhẫn chờ Khung Giờ Vàng 14h00 - 14h25!"
+  },
+  {
+    "id": "dir_2026-12-02_002",
+    "timestamp": "08:32:40",
+    "sender": "Victor (Ban 9 Live Sentinel)",
+    "role": "sentinel",
+    "type": "sentinel_brief",
+    "content": "Báo cáo Chủ tịch! Victor túc trực 24/7 bảo vệ danh mục SSOT ngày 2026-12-02. Tổng NAV live: 979 đ | Tiền mặt thật: 979 đ (100.0% Cash) | Đang nắm giữ: 0 CP (0 CP ≈ 0 đ) | Lãi đã chốt lũy kế: +51,117 đ. Bảng giá & Orderbook 3 bước giá đang được quét liên tục!"
+  },
+  {
+    "id": "cbtt_2026-12-02_CRITICAL_HCM_87989",
+    "key": "cbtt_2026-12-02_CRITICAL_HCM_87989",
+    "timestamp": "12:47:28",
+    "sender": "Hiền (Ban 10 CBTT Radar)",
+    "role": "specialist",
+    "type": "cbtt_critical",
+    "content": "[📊 BCTC MỚI — HCM] Điện Máy Xanh giải thể 4 chi nhánh tại TP.HCM, có cửa hàng đã kinh doanh hơn 15 năm (BCTC_KET_QUA_KINH_DOANH)"
+  },
+  {
+    "id": "cbtt_2026-12-02_CRITICAL_VIB_24046",
+    "key": "cbtt_2026-12-02_CRITICAL_VIB_24046",
+    "timestamp": "12:47:37",
+    "sender": "Hiền (Ban 10 CBTT Radar)",
+    "role": "specialist",
+    "type": "cbtt_critical",
+    "content": "[📊 BCTC MỚI — VIB] VIB 6 năm liên tiếp trong Top 50 công ty kinh doanh hiệu quả nhất Việt Nam (BCTC_KET_QUA_KINH_DOANH)"
+  },
+  {
+    "id": "sec_2026-12-02_AVGO_10-Q_2026-09-10",
+    "key": "sec_2026-12-02_AVGO_10-Q_2026-09-10",
+    "timestamp": "12:47:37",
+    "sender": "Hiền (Ban 10 SEC EDGAR)",
+    "role": "specialist",
+    "type": "sec_filing",
+    "content": "[📊 SEC 10-Q — AVGO] 10-Q (2026-09-10)"
+  },
+  {
+    "id": "sec_2026-12-02_INTC_10-Q_2026-10-30",
+    "key": "sec_2026-12-02_INTC_10-Q_2026-10-30",
+    "timestamp": "12:47:37",
+    "sender": "Hiền (Ban 10 SEC EDGAR)",
+    "role": "specialist",
+    "type": "sec_filing",
+    "content": "[📊 SEC 10-Q — INTC] 10-Q (2026-10-30)"
+  },
+  {
+    "id": "sec_2026-12-02_COIN_10-Q_2026-10-29",
+    "key": "sec_2026-12-02_COIN_10-Q_2026-10-29",
+    "timestamp": "12:47:37",
+    "sender": "Hiền (Ban 10 SEC EDGAR)",
+    "role": "specialist",
+    "type": "sec_filing",
+    "content": "[📊 SEC 10-Q — COIN] 10-Q (2026-10-29)"
+  }
+]

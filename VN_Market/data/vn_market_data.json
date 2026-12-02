@@ -1,26 +1,26 @@
 {
-  "timestamp": "2026-12-01 23:30:57",
+  "timestamp": "2026-12-02 12:48:31",
   "total_tickers": 54,
   "macro_vietnam": {
     "DXY": {
-      "value": 104.63,
-      "change_pct": 0.23
+      "value": 104.7,
+      "change_pct": -0.02
     },
     "US10Y": {
       "value": 5.05,
-      "change_pct": 2.62
+      "change_pct": 2.66
     },
     "WTI_OIL": {
-      "value": 86.28,
-      "change_pct": 4.71
+      "value": 87.04,
+      "change_pct": 0.73
     },
     "GOLD": {
-      "value": 3625.2,
-      "change_pct": -1.11
+      "value": 3631.6,
+      "change_pct": 0.11
     },
     "S_AND_P500": {
-      "value": 7399.08,
-      "change_pct": 0.74
+      "value": 7404.2,
+      "change_pct": 0.81
     },
     "SBV_Refinancing_Rate": {
       "value": 4.5,
@@ -67,10 +67,10 @@
       "exchange": "HOSE",
       "tier": "VN30_MegaCap",
       "weight_target": 0.04,
-      "pe": 9.99,
-      "pb": 1.66,
+      "pe": 9.93,
+      "pb": 1.65,
       "roe_pct": 17.5,
-      "market_cap_ty_vnd": 420290.5,
+      "market_cap_ty_vnd": 418619.3,
       "beta": 0.48,
       "yf_fundamentals": {
         "revenue_ty_vnd": 82217.6,
@@ -84,7 +84,7 @@
         "gross_margin_pct": 0.0,
         "operating_margin_pct": 63.79,
         "profit_margin_pct": 50.67,
-        "eps_vnd": 5036.0,
+        "eps_vnd": 5046.0,
         "bvps_vnd": 30359.0
       },
       "technical": {
@@ -118,7 +118,7 @@
         "fetch_ok": true,
         "rs_rating": 38
       },
-      "last_updated": "2026-12-01 23:30:38",
+      "last_updated": "2026-12-02 12:48:11",
       "sector_key": "Ngan_Hang",
       "sector_name": "Ngân Hàng & Dịch Vụ Tài Chính"
     },
@@ -129,10 +129,10 @@
       "exchange": "HOSE",
       "tier": "VN30_MegaCap",
       "weight_target": 0.03,
-      "pe": 7.25,
+      "pe": 7.45,
       "pb": 1.19,
       "roe_pct": 18.94,
-      "market_cap_ty_vnd": 234902.5,
+      "market_cap_ty_vnd": 234513.6,
       "beta": 0.93,
       "yf_fundamentals": {
         "revenue_ty_vnd": 75518.2,
@@ -146,7 +146,7 @@
         "gross_margin_pct": 0.0,
         "operating_margin_pct": 59.81,
         "profit_margin_pct": 45.86,
-        "eps_vnd": 4164.0,
+        "eps_vnd": 4047.0,
         "bvps_vnd": 25348.0
       },
       "technical": {
@@ -180,7 +180,7 @@
         "fetch_ok": true,
         "rs_rating": 32
       },
-      "last_updated": "2026-12-01 23:30:38",
+      "last_updated": "2026-12-02 12:48:12",
       "sector_key": "Ngan_Hang",
       "sector_name": "Ngân Hàng & Dịch Vụ Tài Chính"
     },
@@ -242,7 +242,7 @@
         "fetch_ok": true,
         "rs_rating": 69
       },
-      "last_updated": "2026-12-01 23:30:39",
+      "last_updated": "2026-12-02 12:48:12",
       "sector_key": "Ngan_Hang",
       "sector_name": "Ngân Hàng & Dịch Vụ Tài Chính"
     },
@@ -253,10 +253,10 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.04,
-      "pe": 7.94,
-      "pb": 1.23,
+      "pe": 7.39,
+      "pb": 1.21,
       "roe_pct": 15.92,
-      "market_cap_ty_vnd": 229594.2,
+      "market_cap_ty_vnd": 226936.8,
       "beta": 0.88,
       "yf_fundamentals": {
         "revenue_ty_vnd": 56676.9,
@@ -270,7 +270,7 @@
         "gross_margin_pct": 0.0,
         "operating_margin_pct": 68.48,
         "profit_margin_pct": 50.53,
-        "eps_vnd": 2721.0,
+        "eps_vnd": 2889.0,
         "bvps_vnd": 17601.0
       },
       "technical": {
@@ -304,7 +304,7 @@
         "fetch_ok": true,
         "rs_rating": 81
       },
-      "last_updated": "2026-12-01 23:30:39",
+      "last_updated": "2026-12-02 12:48:12",
       "sector_key": "Ngan_Hang",
       "sector_name": "Ngân Hàng & Dịch Vụ Tài Chính"
     },
@@ -315,10 +315,10 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.035,
-      "pe": 5.3,
-      "pb": 1.2,
+      "pe": 5.12,
+      "pb": 1.18,
       "roe_pct": 22.41,
-      "market_cap_ty_vnd": 188285.6,
+      "market_cap_ty_vnd": 184761.6,
       "beta": 0.55,
       "yf_fundamentals": {
         "revenue_ty_vnd": 64203.9,
@@ -332,7 +332,7 @@
         "gross_margin_pct": 0.0,
         "operating_margin_pct": 67.37,
         "profit_margin_pct": 50.69,
-        "eps_vnd": 3528.0,
+        "eps_vnd": 3585.0,
         "bvps_vnd": 15594.0
       },
       "technical": {
@@ -366,7 +366,7 @@
         "fetch_ok": true,
         "rs_rating": 54
       },
-      "last_updated": "2026-12-01 23:30:39",
+      "last_updated": "2026-12-02 12:48:13",
       "sector_key": "Ngan_Hang",
       "sector_name": "Ngân Hàng & Dịch Vụ Tài Chính"
     },
@@ -377,10 +377,10 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.035,
-      "pe": 7.36,
-      "pb": 1.1,
+      "pe": 7.18,
+      "pb": 1.09,
       "roe_pct": 16.47,
-      "market_cap_ty_vnd": 114927.6,
+      "market_cap_ty_vnd": 113476.5,
       "beta": 0.35,
       "yf_fundamentals": {
         "revenue_ty_vnd": 31575.5,
@@ -394,7 +394,7 @@
         "gross_margin_pct": 0.0,
         "operating_margin_pct": 65.71,
         "profit_margin_pct": 50.98,
-        "eps_vnd": 2690.0,
+        "eps_vnd": 2724.0,
         "bvps_vnd": 17920.0
       },
       "technical": {
@@ -428,7 +428,7 @@
         "fetch_ok": true,
         "rs_rating": 63
       },
-      "last_updated": "2026-12-01 23:30:40",
+      "last_updated": "2026-12-02 12:48:13",
       "sector_key": "Ngan_Hang",
       "sector_name": "Ngân Hàng & Dịch Vụ Tài Chính"
     },
@@ -439,10 +439,10 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.03,
-      "pe": 6.64,
-      "pb": 1.16,
+      "pe": 6.61,
+      "pb": 1.15,
       "roe_pct": null,
-      "market_cap_ty_vnd": 207000.0,
+      "market_cap_ty_vnd": 205500.0,
       "beta": 0.5,
       "yf_fundamentals": {
         "revenue_ty_vnd": 59803.3,
@@ -456,7 +456,7 @@
         "gross_margin_pct": 0.0,
         "operating_margin_pct": 67.95,
         "profit_margin_pct": 53.04,
-        "eps_vnd": 3118.0,
+        "eps_vnd": 3111.0,
         "bvps_vnd": 17832.0
       },
       "technical": {
@@ -490,7 +490,7 @@
         "fetch_ok": true,
         "rs_rating": 84
       },
-      "last_updated": "2026-12-01 23:30:40",
+      "last_updated": "2026-12-02 12:48:13",
       "sector_key": "Ngan_Hang",
       "sector_name": "Ngân Hàng & Dịch Vụ Tài Chính"
     },
@@ -501,10 +501,10 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.025,
-      "pe": 7.52,
-      "pb": 1.55,
+      "pe": 7.43,
+      "pb": 1.53,
       "roe_pct": 24.59,
-      "market_cap_ty_vnd": 138921.4,
+      "market_cap_ty_vnd": 137294.7,
       "beta": 0.46,
       "yf_fundamentals": {
         "revenue_ty_vnd": 37203.3,
@@ -552,7 +552,7 @@
         "fetch_ok": true,
         "rs_rating": 96
       },
-      "last_updated": "2026-12-01 23:30:40",
+      "last_updated": "2026-12-02 12:48:14",
       "sector_key": "Ngan_Hang",
       "sector_name": "Ngân Hàng & Dịch Vụ Tài Chính"
     },
@@ -563,10 +563,10 @@
       "exchange": "HOSE",
       "tier": "VN30_MidCap",
       "weight_target": 0.03,
-      "pe": 10.74,
-      "pb": 2.1,
+      "pe": 10.68,
+      "pb": 2.09,
       "roe_pct": 2.4,
-      "market_cap_ty_vnd": 134604.4,
+      "market_cap_ty_vnd": 133850.3,
       "beta": 0.93,
       "yf_fundamentals": {
         "revenue_ty_vnd": 13408.3,
@@ -580,7 +580,7 @@
         "gross_margin_pct": 0.0,
         "operating_margin_pct": 23.2,
         "profit_margin_pct": 11.38,
-        "eps_vnd": -668.0,
+        "eps_vnd": -651.0,
         "bvps_vnd": 34021.0
       },
       "technical": {
@@ -614,7 +614,7 @@
         "fetch_ok": true,
         "rs_rating": 93
       },
-      "last_updated": "2026-12-01 23:30:41",
+      "last_updated": "2026-12-02 12:48:14",
       "sector_key": "Ngan_Hang",
       "sector_name": "Ngân Hàng & Dịch Vụ Tài Chính"
     },
@@ -625,10 +625,10 @@
       "exchange": "HOSE",
       "tier": "VN30_MegaCap",
       "weight_target": 0.035,
-      "pe": 5.14,
-      "pb": 1.69,
+      "pe": 5.1,
+      "pb": 1.7,
       "roe_pct": 37.99,
-      "market_cap_ty_vnd": 242337.3,
+      "market_cap_ty_vnd": 487139.0,
       "beta": 1.33,
       "yf_fundamentals": {
         "revenue_ty_vnd": 305443.7,
@@ -642,7 +642,7 @@
         "gross_margin_pct": 48.24,
         "operating_margin_pct": 45.07,
         "profit_margin_pct": 32.38,
-        "eps_vnd": 11471.0,
+        "eps_vnd": 11629.0,
         "bvps_vnd": 34906.0
       },
       "technical": {
@@ -676,7 +676,7 @@
         "fetch_ok": true,
         "rs_rating": 80
       },
-      "last_updated": "2026-12-01 23:30:41",
+      "last_updated": "2026-12-02 12:48:15",
       "sector_key": "Bat_Dong_San_Dan_Cu",
       "sector_name": "Bất Động Sản Dân Cư"
     },
@@ -687,7 +687,7 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.025,
-      "pe": 7.17,
+      "pe": 7.3,
       "pb": 1.07,
       "roe_pct": 15.32,
       "market_cap_ty_vnd": 54535.6,
@@ -704,7 +704,7 @@
         "gross_margin_pct": 54.35,
         "operating_margin_pct": 46.18,
         "profit_margin_pct": 79.07,
-        "eps_vnd": 3346.0,
+        "eps_vnd": 3289.0,
         "bvps_vnd": 22370.0
       },
       "technical": {
@@ -738,7 +738,7 @@
         "fetch_ok": true,
         "rs_rating": 41
       },
-      "last_updated": "2026-12-01 23:30:41",
+      "last_updated": "2026-12-02 12:48:15",
       "sector_key": "Bat_Dong_San_Dan_Cu",
       "sector_name": "Bất Động Sản Dân Cư"
     },
@@ -749,10 +749,10 @@
       "exchange": "HOSE",
       "tier": "VN30_MidCap",
       "weight_target": 0.025,
-      "pe": 11.62,
-      "pb": 0.91,
+      "pe": 11.71,
+      "pb": 0.9,
       "roe_pct": 10.13,
-      "market_cap_ty_vnd": 17158.7,
+      "market_cap_ty_vnd": 16911.8,
       "beta": 0.72,
       "yf_fundamentals": {
         "revenue_ty_vnd": 2277.1,
@@ -766,7 +766,7 @@
         "gross_margin_pct": 67.52,
         "operating_margin_pct": 43.73,
         "profit_margin_pct": 74.54,
-        "eps_vnd": 1196.0,
+        "eps_vnd": 1170.0,
         "bvps_vnd": 15216.0
       },
       "technical": {
@@ -800,7 +800,7 @@
         "fetch_ok": true,
         "rs_rating": 27
       },
-      "last_updated": "2026-12-01 23:30:42",
+      "last_updated": "2026-12-02 12:48:15",
       "sector_key": "Bat_Dong_San_Dan_Cu",
       "sector_name": "Bất Động Sản Dân Cư"
     },
@@ -811,10 +811,10 @@
       "exchange": "HOSE",
       "tier": "VN30_MidCap",
       "weight_target": 0.025,
-      "pe": 23.4,
-      "pb": 0.82,
+      "pe": 23.39,
+      "pb": 0.81,
       "roe_pct": 4.59,
-      "market_cap_ty_vnd": 10453.8,
+      "market_cap_ty_vnd": 10235.6,
       "beta": 0.87,
       "yf_fundamentals": {
         "revenue_ty_vnd": 3726.4,
@@ -828,7 +828,7 @@
         "gross_margin_pct": 41.53,
         "operating_margin_pct": 16.09,
         "profit_margin_pct": 12.77,
-        "eps_vnd": 921.0,
+        "eps_vnd": 902.0,
         "bvps_vnd": 26182.0
       },
       "technical": {
@@ -862,7 +862,7 @@
         "fetch_ok": true,
         "rs_rating": 56
       },
-      "last_updated": "2026-12-01 23:30:42",
+      "last_updated": "2026-12-02 12:48:16",
       "sector_key": "Bat_Dong_San_Dan_Cu",
       "sector_name": "Bất Động Sản Dân Cư"
     },
@@ -873,10 +873,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 20.79,
-      "pb": 0.86,
+      "pe": 20.6,
+      "pb": 0.85,
       "roe_pct": 4.44,
-      "market_cap_ty_vnd": 10876.1,
+      "market_cap_ty_vnd": 10726.5,
       "beta": 0.02,
       "yf_fundamentals": {
         "revenue_ty_vnd": 542.4,
@@ -890,7 +890,7 @@
         "gross_margin_pct": 73.19,
         "operating_margin_pct": -59.33,
         "profit_margin_pct": 98.99,
-        "eps_vnd": 524.0,
+        "eps_vnd": 522.0,
         "bvps_vnd": 12628.0
       },
       "technical": {
@@ -924,7 +924,7 @@
         "fetch_ok": true,
         "rs_rating": 26
       },
-      "last_updated": "2026-12-01 23:30:42",
+      "last_updated": "2026-12-02 12:48:16",
       "sector_key": "Bat_Dong_San_Dan_Cu",
       "sector_name": "Bất Động Sản Dân Cư"
     },
@@ -935,10 +935,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 112.62,
+      "pe": 114.83,
       "pb": 0.91,
       "roe_pct": 1.68,
-      "market_cap_ty_vnd": 13061.5,
+      "market_cap_ty_vnd": 12998.2,
       "beta": 0.86,
       "yf_fundamentals": {
         "revenue_ty_vnd": 4287.4,
@@ -952,7 +952,7 @@
         "gross_margin_pct": 47.53,
         "operating_margin_pct": 10.58,
         "profit_margin_pct": 2.67,
-        "eps_vnd": 91.0,
+        "eps_vnd": 89.0,
         "bvps_vnd": 11293.0
       },
       "technical": {
@@ -986,7 +986,7 @@
         "fetch_ok": true,
         "rs_rating": 42
       },
-      "last_updated": "2026-12-01 23:30:43",
+      "last_updated": "2026-12-02 12:48:16",
       "sector_key": "Bat_Dong_San_Dan_Cu",
       "sector_name": "Bất Động Sản Dân Cư"
     },
@@ -997,10 +997,10 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.025,
-      "pe": 18.01,
-      "pb": 1.57,
+      "pe": 18.44,
+      "pb": 1.58,
       "roe_pct": 9.5,
-      "market_cap_ty_vnd": 35241.8,
+      "market_cap_ty_vnd": 35397.0,
       "beta": 0.51,
       "yf_fundamentals": {
         "revenue_ty_vnd": 3969.4,
@@ -1014,7 +1014,7 @@
         "gross_margin_pct": 64.8,
         "operating_margin_pct": 21.06,
         "profit_margin_pct": 53.07,
-        "eps_vnd": 1891.0,
+        "eps_vnd": 1855.0,
         "bvps_vnd": 21640.0
       },
       "technical": {
@@ -1048,7 +1048,7 @@
         "fetch_ok": true,
         "rs_rating": 24
       },
-      "last_updated": "2026-12-01 23:30:43",
+      "last_updated": "2026-12-02 12:48:17",
       "sector_key": "Bat_Dong_San_KCN",
       "sector_name": "Bất Động Sản Khu Công Nghiệp"
     },
@@ -1110,7 +1110,7 @@
         "fetch_ok": true,
         "rs_rating": 89
       },
-      "last_updated": "2026-12-01 23:30:43",
+      "last_updated": "2026-12-02 12:48:17",
       "sector_key": "Bat_Dong_San_KCN",
       "sector_name": "Bất Động Sản Khu Công Nghiệp"
     },
@@ -1121,10 +1121,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.025,
-      "pe": 13.81,
+      "pe": 13.65,
       "pb": 0.95,
       "roe_pct": 6.83,
-      "market_cap_ty_vnd": 24721.1,
+      "market_cap_ty_vnd": 24579.8,
       "beta": 0.9,
       "yf_fundamentals": {
         "revenue_ty_vnd": 7029.7,
@@ -1138,7 +1138,7 @@
         "gross_margin_pct": 47.63,
         "operating_margin_pct": 36.64,
         "profit_margin_pct": 24.91,
-        "eps_vnd": 1901.0,
+        "eps_vnd": 1912.0,
         "bvps_vnd": 27551.0
       },
       "technical": {
@@ -1172,7 +1172,7 @@
         "fetch_ok": true,
         "rs_rating": 53
       },
-      "last_updated": "2026-12-01 23:30:44",
+      "last_updated": "2026-12-02 12:48:18",
       "sector_key": "Bat_Dong_San_KCN",
       "sector_name": "Bất Động Sản Khu Công Nghiệp"
     },
@@ -1183,10 +1183,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 21.24,
+      "pe": 21.18,
       "pb": 1.07,
       "roe_pct": 5.18,
-      "market_cap_ty_vnd": 3266.7,
+      "market_cap_ty_vnd": 3257.7,
       "beta": 1.0,
       "yf_fundamentals": {
         "revenue_ty_vnd": 725.7,
@@ -1234,7 +1234,7 @@
         "fetch_ok": true,
         "rs_rating": 44
       },
-      "last_updated": "2026-12-01 23:30:44",
+      "last_updated": "2026-12-02 12:48:18",
       "sector_key": "Bat_Dong_San_KCN",
       "sector_name": "Bất Động Sản Khu Công Nghiệp"
     },
@@ -1245,10 +1245,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 9.52,
-      "pb": 1.91,
+      "pe": 9.72,
+      "pb": 1.97,
       "roe_pct": 20.95,
-      "market_cap_ty_vnd": 16925.2,
+      "market_cap_ty_vnd": 17440.8,
       "beta": 0.53,
       "yf_fundamentals": {
         "revenue_ty_vnd": 15508.6,
@@ -1262,7 +1262,7 @@
         "gross_margin_pct": 30.7,
         "operating_margin_pct": 19.54,
         "profit_margin_pct": 11.57,
-        "eps_vnd": 3966.0,
+        "eps_vnd": 4003.0,
         "bvps_vnd": 19777.0
       },
       "technical": {
@@ -1296,7 +1296,7 @@
         "fetch_ok": true,
         "rs_rating": 72
       },
-      "last_updated": "2026-12-01 23:30:44",
+      "last_updated": "2026-12-02 12:48:18",
       "sector_key": "Bat_Dong_San_KCN",
       "sector_name": "Bất Động Sản Khu Công Nghiệp"
     },
@@ -1307,10 +1307,10 @@
       "exchange": "HOSE",
       "tier": "VN30_MegaCap",
       "weight_target": 0.045,
-      "pe": 6.25,
-      "pb": 1.15,
+      "pe": 6.27,
+      "pb": 1.14,
       "roe_pct": 19.95,
-      "market_cap_ty_vnd": 171392.2,
+      "market_cap_ty_vnd": 170125.7,
       "beta": 0.83,
       "yf_fundamentals": {
         "revenue_ty_vnd": 216450.4,
@@ -1324,7 +1324,7 @@
         "gross_margin_pct": 17.17,
         "operating_margin_pct": 14.13,
         "profit_margin_pct": 12.68,
-        "eps_vnd": 3250.0,
+        "eps_vnd": 3214.0,
         "bvps_vnd": 17624.0
       },
       "technical": {
@@ -1358,7 +1358,7 @@
         "fetch_ok": true,
         "rs_rating": 51
       },
-      "last_updated": "2026-12-01 23:30:45",
+      "last_updated": "2026-12-02 12:48:19",
       "sector_key": "Thep_Vat_Lieu",
       "sector_name": "Thép & Vật Liệu Xây Dựng"
     },
@@ -1369,10 +1369,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 13.02,
-      "pb": 0.69,
+      "pe": 12.77,
+      "pb": 0.68,
       "roe_pct": 5.34,
-      "market_cap_ty_vnd": 8153.4,
+      "market_cap_ty_vnd": 8040.3,
       "beta": 0.95,
       "yf_fundamentals": {
         "revenue_ty_vnd": 37735.8,
@@ -1386,7 +1386,7 @@
         "gross_margin_pct": 12.63,
         "operating_margin_pct": 2.96,
         "profit_margin_pct": 1.65,
-        "eps_vnd": 776.0,
+        "eps_vnd": 780.0,
         "bvps_vnd": 14736.0
       },
       "technical": {
@@ -1420,7 +1420,7 @@
         "fetch_ok": true,
         "rs_rating": 45
       },
-      "last_updated": "2026-12-01 23:30:45",
+      "last_updated": "2026-12-02 12:48:19",
       "sector_key": "Thep_Vat_Lieu",
       "sector_name": "Thép & Vật Liệu Xây Dựng"
     },
@@ -1431,10 +1431,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 23.46,
-      "pb": 0.71,
+      "pe": 22.85,
+      "pb": 0.7,
       "roe_pct": 4.37,
-      "market_cap_ty_vnd": 5538.6,
+      "market_cap_ty_vnd": 5464.8,
       "beta": 0.65,
       "yf_fundamentals": {
         "revenue_ty_vnd": 16020.1,
@@ -1448,7 +1448,7 @@
         "gross_margin_pct": 6.79,
         "operating_margin_pct": 2.67,
         "profit_margin_pct": 2.11,
-        "eps_vnd": 479.0,
+        "eps_vnd": 486.0,
         "bvps_vnd": 15772.0
       },
       "technical": {
@@ -1482,7 +1482,7 @@
         "fetch_ok": true,
         "rs_rating": 90
       },
-      "last_updated": "2026-12-01 23:30:45",
+      "last_updated": "2026-12-02 12:48:20",
       "sector_key": "Thep_Vat_Lieu",
       "sector_name": "Thép & Vật Liệu Xây Dựng"
     },
@@ -1493,10 +1493,10 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.04,
-      "pe": 8.82,
-      "pb": 2.17,
+      "pe": 8.95,
+      "pb": 2.16,
       "roe_pct": 27.83,
-      "market_cap_ty_vnd": 102265.6,
+      "market_cap_ty_vnd": 101822.9,
       "beta": 0.49,
       "yf_fundamentals": {
         "revenue_ty_vnd": 190147.5,
@@ -1510,7 +1510,7 @@
         "gross_margin_pct": 21.4,
         "operating_margin_pct": 6.31,
         "profit_margin_pct": 5.88,
-        "eps_vnd": 7860.0,
+        "eps_vnd": 7714.0,
         "bvps_vnd": 31995.0
       },
       "technical": {
@@ -1544,7 +1544,7 @@
         "fetch_ok": true,
         "rs_rating": 75
       },
-      "last_updated": "2026-12-01 23:30:46",
+      "last_updated": "2026-12-02 12:48:20",
       "sector_key": "Ban_Le_Tieu_Dung",
       "sector_name": "Bán Lẻ & Tiêu Dùng Thiết Yếu"
     },
@@ -1555,10 +1555,10 @@
       "exchange": "HOSE",
       "tier": "LargeCap",
       "weight_target": 0.035,
-      "pe": 19.59,
-      "pb": 5.15,
+      "pe": 19.02,
+      "pb": 5.1,
       "roe_pct": 34.08,
-      "market_cap_ty_vnd": 26983.2,
+      "market_cap_ty_vnd": 26715.0,
       "beta": 0.18,
       "yf_fundamentals": {
         "revenue_ty_vnd": 63185.8,
@@ -1572,7 +1572,7 @@
         "gross_margin_pct": 19.83,
         "operating_margin_pct": 3.48,
         "profit_margin_pct": 2.15,
-        "eps_vnd": 7702.0,
+        "eps_vnd": 7853.0,
         "bvps_vnd": 29309.0
       },
       "technical": {
@@ -1606,7 +1606,7 @@
         "fetch_ok": true,
         "rs_rating": 98
       },
-      "last_updated": "2026-12-01 23:30:46",
+      "last_updated": "2026-12-02 12:48:20",
       "sector_key": "Ban_Le_Tieu_Dung",
       "sector_name": "Bán Lẻ & Tiêu Dùng Thiết Yếu"
     },
@@ -1617,10 +1617,10 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.03,
-      "pe": 11.33,
-      "pb": 2.32,
+      "pe": 10.91,
+      "pb": 2.29,
       "roe_pct": 26.13,
-      "market_cap_ty_vnd": 101496.0,
+      "market_cap_ty_vnd": 100327.7,
       "beta": 0.85,
       "yf_fundamentals": {
         "revenue_ty_vnd": 112364.3,
@@ -1634,7 +1634,7 @@
         "gross_margin_pct": 30.7,
         "operating_margin_pct": 12.28,
         "profit_margin_pct": 8.47,
-        "eps_vnd": 6135.0,
+        "eps_vnd": 6298.0,
         "bvps_vnd": 29942.0
       },
       "technical": {
@@ -1668,7 +1668,7 @@
         "fetch_ok": true,
         "rs_rating": 78
       },
-      "last_updated": "2026-12-01 23:30:46",
+      "last_updated": "2026-12-02 12:48:21",
       "sector_key": "Ban_Le_Tieu_Dung",
       "sector_name": "Bán Lẻ & Tiêu Dùng Thiết Yếu"
     },
@@ -1679,10 +1679,10 @@
       "exchange": "HOSE",
       "tier": "VN30_MegaCap",
       "weight_target": 0.03,
-      "pe": 10.94,
-      "pb": 3.27,
+      "pe": 11.17,
+      "pb": 3.32,
       "roe_pct": 30.0,
-      "market_cap_ty_vnd": 112857.6,
+      "market_cap_ty_vnd": 114529.6,
       "beta": 0.36,
       "yf_fundamentals": {
         "revenue_ty_vnd": 70418.3,
@@ -1696,7 +1696,7 @@
         "gross_margin_pct": 42.14,
         "operating_margin_pct": 18.05,
         "profit_margin_pct": 16.19,
-        "eps_vnd": 4937.0,
+        "eps_vnd": 4908.0,
         "bvps_vnd": 16494.0
       },
       "technical": {
@@ -1730,7 +1730,7 @@
         "fetch_ok": true,
         "rs_rating": 65
       },
-      "last_updated": "2026-12-01 23:30:47",
+      "last_updated": "2026-12-02 12:48:21",
       "sector_key": "Ban_Le_Tieu_Dung",
       "sector_name": "Bán Lẻ & Tiêu Dùng Thiết Yếu"
     },
@@ -1741,10 +1741,10 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.03,
-      "pe": 3.9,
+      "pe": 3.93,
       "pb": 0.48,
       "roe_pct": 13.41,
-      "market_cap_ty_vnd": 6319.8,
+      "market_cap_ty_vnd": 6371.0,
       "beta": 0.94,
       "yf_fundamentals": {
         "revenue_ty_vnd": 42326.9,
@@ -1792,7 +1792,7 @@
         "fetch_ok": true,
         "rs_rating": 18
       },
-      "last_updated": "2026-12-01 23:30:47",
+      "last_updated": "2026-12-02 12:48:21",
       "sector_key": "Ban_Le_Tieu_Dung",
       "sector_name": "Bán Lẻ & Tiêu Dùng Thiết Yếu"
     },
@@ -1803,10 +1803,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 8.9,
-      "pb": 2.54,
+      "pe": 8.57,
+      "pb": 2.51,
       "roe_pct": 28.47,
-      "market_cap_ty_vnd": 8498.9,
+      "market_cap_ty_vnd": 8420.7,
       "beta": 0.55,
       "yf_fundamentals": {
         "revenue_ty_vnd": 34785.9,
@@ -1820,7 +1820,7 @@
         "gross_margin_pct": 9.66,
         "operating_margin_pct": 3.62,
         "profit_margin_pct": 2.72,
-        "eps_vnd": 4273.0,
+        "eps_vnd": 4397.0,
         "bvps_vnd": 14994.0
       },
       "technical": {
@@ -1854,7 +1854,7 @@
         "fetch_ok": true,
         "rs_rating": 77
       },
-      "last_updated": "2026-12-01 23:30:48",
+      "last_updated": "2026-12-02 12:48:22",
       "sector_key": "Ban_Le_Tieu_Dung",
       "sector_name": "Bán Lẻ & Tiêu Dùng Thiết Yếu"
     },
@@ -1865,10 +1865,10 @@
       "exchange": "HOSE",
       "tier": "VN30_MegaCap",
       "weight_target": 0.05,
-      "pe": 8.44,
+      "pe": 8.6,
       "pb": 2.01,
       "roe_pct": 24.8,
-      "market_cap_ty_vnd": 85989.2,
+      "market_cap_ty_vnd": 86272.0,
       "beta": 0.5,
       "yf_fundamentals": {
         "revenue_ty_vnd": 60248.1,
@@ -1882,7 +1882,7 @@
         "gross_margin_pct": 32.92,
         "operating_margin_pct": 14.97,
         "profit_margin_pct": 17.08,
-        "eps_vnd": 5402.0,
+        "eps_vnd": 5321.0,
         "bvps_vnd": 22736.0
       },
       "technical": {
@@ -1916,7 +1916,7 @@
         "fetch_ok": true,
         "rs_rating": 21
       },
-      "last_updated": "2026-12-01 23:30:48",
+      "last_updated": "2026-12-02 12:48:22",
       "sector_key": "Cong_Nghe_Vien_Thong",
       "sector_name": "Công Nghệ Thông Tin & Viễn Thông"
     },
@@ -1927,10 +1927,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 9.92,
-      "pb": 1.2,
+      "pe": 9.87,
+      "pb": 1.21,
       "roe_pct": 12.13,
-      "market_cap_ty_vnd": 4052.3,
+      "market_cap_ty_vnd": 4075.6,
       "beta": 0.49,
       "yf_fundamentals": {
         "revenue_ty_vnd": 9833.1,
@@ -1944,7 +1944,7 @@
         "gross_margin_pct": 18.28,
         "operating_margin_pct": 5.67,
         "profit_margin_pct": 3.89,
-        "eps_vnd": 1753.0,
+        "eps_vnd": 1774.0,
         "bvps_vnd": 14522.0
       },
       "technical": {
@@ -1978,7 +1978,7 @@
         "fetch_ok": true,
         "rs_rating": 20
       },
-      "last_updated": "2026-12-01 23:30:48",
+      "last_updated": "2026-12-02 12:48:23",
       "sector_key": "Cong_Nghe_Vien_Thong",
       "sector_name": "Công Nghệ Thông Tin & Viễn Thông"
     },
@@ -1989,10 +1989,10 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.035,
-      "pe": 12.57,
-      "pb": 1.48,
+      "pe": 12.22,
+      "pb": 1.46,
       "roe_pct": 12.62,
-      "market_cap_ty_vnd": 57775.1,
+      "market_cap_ty_vnd": 57174.8,
       "beta": 1.21,
       "yf_fundamentals": {
         "revenue_ty_vnd": 10016.3,
@@ -2006,7 +2006,7 @@
         "gross_margin_pct": 84.36,
         "operating_margin_pct": 74.95,
         "profit_margin_pct": 44.44,
-        "eps_vnd": 1531.0,
+        "eps_vnd": 1559.0,
         "bvps_vnd": 13035.0
       },
       "technical": {
@@ -2040,7 +2040,7 @@
         "fetch_ok": true,
         "rs_rating": 59
       },
-      "last_updated": "2026-12-01 23:30:49",
+      "last_updated": "2026-12-02 12:48:23",
       "sector_key": "Chung_Khoan",
       "sector_name": "Dịch Vụ Chứng Khoán & Môi Giới"
     },
@@ -2051,10 +2051,10 @@
       "exchange": "HOSE",
       "tier": "LargeCap",
       "weight_target": 0.025,
-      "pe": 10.0,
+      "pe": 9.96,
       "pb": 0.95,
       "roe_pct": 9.92,
-      "market_cap_ty_vnd": 20703.3,
+      "market_cap_ty_vnd": 20627.2,
       "beta": 1.15,
       "yf_fundamentals": {
         "revenue_ty_vnd": 5854.0,
@@ -2102,7 +2102,7 @@
         "fetch_ok": true,
         "rs_rating": 39
       },
-      "last_updated": "2026-12-01 23:30:49",
+      "last_updated": "2026-12-02 12:48:23",
       "sector_key": "Chung_Khoan",
       "sector_name": "Dịch Vụ Chứng Khoán & Môi Giới"
     },
@@ -2113,10 +2113,10 @@
       "exchange": "HOSE",
       "tier": "LargeCap",
       "weight_target": 0.03,
-      "pe": 14.86,
-      "pb": 1.28,
+      "pe": 14.9,
+      "pb": 1.26,
       "roe_pct": 9.46,
-      "market_cap_ty_vnd": 21662.0,
+      "market_cap_ty_vnd": 21431.5,
       "beta": 0.88,
       "yf_fundamentals": {
         "revenue_ty_vnd": 4060.2,
@@ -2130,7 +2130,7 @@
         "gross_margin_pct": 79.8,
         "operating_margin_pct": 75.98,
         "profit_margin_pct": 34.52,
-        "eps_vnd": 1265.0,
+        "eps_vnd": 1249.0,
         "bvps_vnd": 14709.0
       },
       "technical": {
@@ -2164,7 +2164,7 @@
         "fetch_ok": true,
         "rs_rating": 29
       },
-      "last_updated": "2026-12-01 23:30:49",
+      "last_updated": "2026-12-02 12:48:24",
       "sector_key": "Chung_Khoan",
       "sector_name": "Dịch Vụ Chứng Khoán & Môi Giới"
     },
@@ -2175,10 +2175,10 @@
       "exchange": "HOSE",
       "tier": "LargeCap",
       "weight_target": 0.025,
-      "pe": 17.34,
-      "pb": 1.69,
+      "pe": 16.84,
+      "pb": 1.68,
       "roe_pct": 9.39,
-      "market_cap_ty_vnd": 24569.0,
+      "market_cap_ty_vnd": 24407.0,
       "beta": 0.97,
       "yf_fundamentals": {
         "revenue_ty_vnd": 3200.0,
@@ -2192,7 +2192,7 @@
         "gross_margin_pct": 71.6,
         "operating_margin_pct": 59.93,
         "profit_margin_pct": 36.88,
-        "eps_vnd": 1312.0,
+        "eps_vnd": 1342.0,
         "bvps_vnd": 13431.0
       },
       "technical": {
@@ -2226,7 +2226,7 @@
         "fetch_ok": true,
         "rs_rating": 86
       },
-      "last_updated": "2026-12-01 23:30:50",
+      "last_updated": "2026-12-02 12:48:24",
       "sector_key": "Chung_Khoan",
       "sector_name": "Dịch Vụ Chứng Khoán & Môi Giới"
     },
@@ -2288,7 +2288,7 @@
         "fetch_ok": true,
         "rs_rating": 33
       },
-      "last_updated": "2026-12-01 23:30:50",
+      "last_updated": "2026-12-02 12:48:24",
       "sector_key": "Chung_Khoan",
       "sector_name": "Dịch Vụ Chứng Khoán & Môi Giới"
     },
@@ -2299,10 +2299,10 @@
       "exchange": "HOSE",
       "tier": "VN30_MegaCap",
       "weight_target": 0.03,
-      "pe": 12.07,
-      "pb": 2.37,
+      "pe": 12.12,
+      "pb": 2.4,
       "roe_pct": 21.25,
-      "market_cap_ty_vnd": 173732.4,
+      "market_cap_ty_vnd": 175421.4,
       "beta": 0.8,
       "yf_fundamentals": {
         "revenue_ty_vnd": 164660.2,
@@ -2316,7 +2316,7 @@
         "gross_margin_pct": 13.62,
         "operating_margin_pct": 10.57,
         "profit_margin_pct": 8.95,
-        "eps_vnd": 5967.0,
+        "eps_vnd": 6000.0,
         "bvps_vnd": 30340.0
       },
       "technical": {
@@ -2350,7 +2350,7 @@
         "fetch_ok": true,
         "rs_rating": 68
       },
-      "last_updated": "2026-12-01 23:30:51",
+      "last_updated": "2026-12-02 12:48:25",
       "sector_key": "Dau_Khi_Nang_Luong",
       "sector_name": "Dầu Khí & Tiện Ích Năng Lượng"
     },
@@ -2412,7 +2412,7 @@
         "fetch_ok": true,
         "rs_rating": 48
       },
-      "last_updated": "2026-12-01 23:30:51",
+      "last_updated": "2026-12-02 12:48:25",
       "sector_key": "Dau_Khi_Nang_Luong",
       "sector_name": "Dầu Khí & Tiện Ích Năng Lượng"
     },
@@ -2423,10 +2423,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.025,
-      "pe": 22.76,
+      "pe": 23.49,
       "pb": 0.91,
       "roe_pct": 5.42,
-      "market_cap_ty_vnd": 15725.2,
+      "market_cap_ty_vnd": 15678.8,
       "beta": 0.56,
       "yf_fundamentals": {
         "revenue_ty_vnd": 13992.8,
@@ -2440,7 +2440,7 @@
         "gross_margin_pct": 16.19,
         "operating_margin_pct": 9.04,
         "profit_margin_pct": 6.47,
-        "eps_vnd": 745.0,
+        "eps_vnd": 720.0,
         "bvps_vnd": 18526.0
       },
       "technical": {
@@ -2474,7 +2474,7 @@
         "fetch_ok": true,
         "rs_rating": 66
       },
-      "last_updated": "2026-12-01 23:30:51",
+      "last_updated": "2026-12-02 12:48:26",
       "sector_key": "Dau_Khi_Nang_Luong",
       "sector_name": "Dầu Khí & Tiện Ích Năng Lượng"
     },
@@ -2485,7 +2485,7 @@
       "exchange": "UPCOM",
       "tier": "LargeCap_UPCOM",
       "weight_target": 0.025,
-      "pe": 4.23,
+      "pe": 4.25,
       "pb": 1.41,
       "roe_pct": 39.67,
       "market_cap_ty_vnd": 117671.5,
@@ -2502,7 +2502,7 @@
         "gross_margin_pct": 15.69,
         "operating_margin_pct": 14.68,
         "profit_margin_pct": 13.85,
-        "eps_vnd": 5552.0,
+        "eps_vnd": 5530.0,
         "bvps_vnd": 16674.0
       },
       "technical": {
@@ -2536,7 +2536,7 @@
         "fetch_ok": true,
         "rs_rating": 87
       },
-      "last_updated": "2026-12-01 23:30:52",
+      "last_updated": "2026-12-02 12:48:26",
       "sector_key": "Dau_Khi_Nang_Luong",
       "sector_name": "Dầu Khí & Tiện Ích Năng Lượng"
     },
@@ -2547,10 +2547,10 @@
       "exchange": "HOSE",
       "tier": "VN30_LargeCap",
       "weight_target": 0.02,
-      "pe": 5.81,
+      "pe": 5.85,
       "pb": 0.94,
       "roe_pct": 18.64,
-      "market_cap_ty_vnd": 406489.6,
+      "market_cap_ty_vnd": 404955.6,
       "beta": 0.72,
       "yf_fundamentals": {
         "revenue_ty_vnd": 58307.4,
@@ -2564,7 +2564,7 @@
         "gross_margin_pct": 16.99,
         "operating_margin_pct": 15.11,
         "profit_margin_pct": 12.01,
-        "eps_vnd": 2282.0,
+        "eps_vnd": 2256.0,
         "bvps_vnd": 14060.0
       },
       "technical": {
@@ -2598,7 +2598,7 @@
         "fetch_ok": true,
         "rs_rating": 92
       },
-      "last_updated": "2026-12-01 23:30:52",
+      "last_updated": "2026-12-02 12:48:26",
       "sector_key": "Dau_Khi_Nang_Luong",
       "sector_name": "Dầu Khí & Tiện Ích Năng Lượng"
     },
@@ -2609,10 +2609,10 @@
       "exchange": "HOSE",
       "tier": "LargeCap",
       "weight_target": 0.025,
-      "pe": 10.02,
-      "pb": 1.22,
+      "pe": 9.84,
+      "pb": 1.2,
       "roe_pct": 13.52,
-      "market_cap_ty_vnd": 27376.8,
+      "market_cap_ty_vnd": 27065.3,
       "beta": 0.08,
       "yf_fundamentals": {
         "revenue_ty_vnd": 11044.3,
@@ -2626,7 +2626,7 @@
         "gross_margin_pct": 36.94,
         "operating_margin_pct": 28.96,
         "profit_margin_pct": 24.94,
-        "eps_vnd": 4387.0,
+        "eps_vnd": 4416.0,
         "bvps_vnd": 36148.0
       },
       "technical": {
@@ -2660,7 +2660,7 @@
         "fetch_ok": true,
         "rs_rating": 71
       },
-      "last_updated": "2026-12-01 23:30:52",
+      "last_updated": "2026-12-02 12:48:27",
       "sector_key": "Dau_Khi_Nang_Luong",
       "sector_name": "Dầu Khí & Tiện Ích Năng Lượng"
     },
@@ -2671,10 +2671,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 8.08,
-      "pb": 1.13,
+      "pe": 7.83,
+      "pb": 1.09,
       "roe_pct": 17.28,
-      "market_cap_ty_vnd": 7804.1,
+      "market_cap_ty_vnd": 7567.7,
       "beta": 0.44,
       "yf_fundamentals": {
         "revenue_ty_vnd": 11836.7,
@@ -2722,7 +2722,7 @@
         "fetch_ok": true,
         "rs_rating": 62
       },
-      "last_updated": "2026-12-01 23:30:53",
+      "last_updated": "2026-12-02 12:48:27",
       "sector_key": "Dau_Khi_Nang_Luong",
       "sector_name": "Dầu Khí & Tiện Ích Năng Lượng"
     },
@@ -2733,10 +2733,10 @@
       "exchange": "HOSE",
       "tier": "LargeCap",
       "weight_target": 0.035,
-      "pe": 6.51,
-      "pb": 0.9,
+      "pe": 6.86,
+      "pb": 0.96,
       "roe_pct": 13.51,
-      "market_cap_ty_vnd": 11773.1,
+      "market_cap_ty_vnd": 12589.7,
       "beta": 0.46,
       "yf_fundamentals": {
         "revenue_ty_vnd": 9750.4,
@@ -2750,7 +2750,7 @@
         "gross_margin_pct": 21.92,
         "operating_margin_pct": 16.44,
         "profit_margin_pct": 19.02,
-        "eps_vnd": 4761.0,
+        "eps_vnd": 4831.0,
         "bvps_vnd": 34425.0
       },
       "technical": {
@@ -2784,7 +2784,7 @@
         "fetch_ok": true,
         "rs_rating": 23
       },
-      "last_updated": "2026-12-01 23:30:53",
+      "last_updated": "2026-12-02 12:48:27",
       "sector_key": "Hoa_Chat_Phan_Bon",
       "sector_name": "Hóa Chất & Phân Bón"
     },
@@ -2795,10 +2795,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.025,
-      "pe": 6.94,
-      "pb": 1.36,
+      "pe": 6.93,
+      "pb": 1.38,
       "roe_pct": 24.24,
-      "market_cap_ty_vnd": 16173.2,
+      "market_cap_ty_vnd": 16305.5,
       "beta": 0.24,
       "yf_fundamentals": {
         "revenue_ty_vnd": 21932.6,
@@ -2812,7 +2812,7 @@
         "gross_margin_pct": 26.5,
         "operating_margin_pct": 13.61,
         "profit_margin_pct": 12.39,
-        "eps_vnd": 4401.0,
+        "eps_vnd": 4444.0,
         "bvps_vnd": 22383.0
       },
       "technical": {
@@ -2846,7 +2846,7 @@
         "fetch_ok": true,
         "rs_rating": 60
       },
-      "last_updated": "2026-12-01 23:30:54",
+      "last_updated": "2026-12-02 12:48:28",
       "sector_key": "Hoa_Chat_Phan_Bon",
       "sector_name": "Hóa Chất & Phân Bón"
     },
@@ -2857,10 +2857,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 10.71,
-      "pb": 1.07,
+      "pe": 11.01,
+      "pb": 1.08,
       "roe_pct": 14.03,
-      "market_cap_ty_vnd": 12068.7,
+      "market_cap_ty_vnd": 12204.7,
       "beta": 0.36,
       "yf_fundamentals": {
         "revenue_ty_vnd": 20151.3,
@@ -2874,7 +2874,7 @@
         "gross_margin_pct": 19.13,
         "operating_margin_pct": 7.64,
         "profit_margin_pct": 7.83,
-        "eps_vnd": 1657.0,
+        "eps_vnd": 1630.0,
         "bvps_vnd": 16654.0
       },
       "technical": {
@@ -2908,7 +2908,7 @@
         "fetch_ok": true,
         "rs_rating": 30
       },
-      "last_updated": "2026-12-01 23:30:54",
+      "last_updated": "2026-12-02 12:48:28",
       "sector_key": "Hoa_Chat_Phan_Bon",
       "sector_name": "Hóa Chất & Phân Bón"
     },
@@ -2919,10 +2919,10 @@
       "exchange": "HOSE",
       "tier": "LargeCap",
       "weight_target": 0.03,
-      "pe": 12.53,
-      "pb": 2.22,
+      "pe": 12.31,
+      "pb": 2.18,
       "roe_pct": 21.4,
-      "market_cap_ty_vnd": 31091.5,
+      "market_cap_ty_vnd": 30483.7,
       "beta": 0.51,
       "yf_fundamentals": {
         "revenue_ty_vnd": 7048.6,
@@ -2936,7 +2936,7 @@
         "gross_margin_pct": 43.3,
         "operating_margin_pct": 24.14,
         "profit_margin_pct": 38.23,
-        "eps_vnd": 3879.0,
+        "eps_vnd": 3872.0,
         "bvps_vnd": 21858.0
       },
       "technical": {
@@ -2970,7 +2970,7 @@
         "fetch_ok": true,
         "rs_rating": 95
       },
-      "last_updated": "2026-12-01 23:30:54",
+      "last_updated": "2026-12-02 12:48:29",
       "sector_key": "Cang_Bien_Van_Tai",
       "sector_name": "Cảng Biển & Logistics Vận Tải"
     },
@@ -2981,10 +2981,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.025,
-      "pe": 6.63,
-      "pb": 1.56,
+      "pe": 6.67,
+      "pb": 1.57,
       "roe_pct": 26.77,
-      "market_cap_ty_vnd": 8390.6,
+      "market_cap_ty_vnd": 8437.6,
       "beta": 0.63,
       "yf_fundamentals": {
         "revenue_ty_vnd": 5517.4,
@@ -3032,7 +3032,7 @@
         "fetch_ok": true,
         "rs_rating": 50
       },
-      "last_updated": "2026-12-01 23:30:55",
+      "last_updated": "2026-12-02 12:48:29",
       "sector_key": "Cang_Bien_Van_Tai",
       "sector_name": "Cảng Biển & Logistics Vận Tải"
     },
@@ -3043,10 +3043,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 6.69,
+      "pe": 6.55,
       "pb": 0.98,
       "roe_pct": 16.06,
-      "market_cap_ty_vnd": 9614.7,
+      "market_cap_ty_vnd": 9666.4,
       "beta": 0.79,
       "yf_fundamentals": {
         "revenue_ty_vnd": 19969.3,
@@ -3060,7 +3060,7 @@
         "gross_margin_pct": 15.4,
         "operating_margin_pct": 12.53,
         "profit_margin_pct": 7.7,
-        "eps_vnd": 2779.0,
+        "eps_vnd": 2854.0,
         "bvps_vnd": 19066.0
       },
       "technical": {
@@ -3094,7 +3094,7 @@
         "fetch_ok": true,
         "rs_rating": 83
       },
-      "last_updated": "2026-12-01 23:30:55",
+      "last_updated": "2026-12-02 12:48:29",
       "sector_key": "Cang_Bien_Van_Tai",
       "sector_name": "Cảng Biển & Logistics Vận Tải"
     },
@@ -3105,10 +3105,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 8.67,
-      "pb": 0.81,
+      "pe": 8.53,
+      "pb": 0.82,
       "roe_pct": 8.74,
-      "market_cap_ty_vnd": 10292.7,
+      "market_cap_ty_vnd": 10330.4,
       "beta": 0.52,
       "yf_fundamentals": {
         "revenue_ty_vnd": 15194.9,
@@ -3122,7 +3122,7 @@
         "gross_margin_pct": 13.05,
         "operating_margin_pct": 8.54,
         "profit_margin_pct": 5.62,
-        "eps_vnd": 1574.0,
+        "eps_vnd": 1606.0,
         "bvps_vnd": 16758.0
       },
       "technical": {
@@ -3156,7 +3156,7 @@
         "fetch_ok": true,
         "rs_rating": 35
       },
-      "last_updated": "2026-12-01 23:30:55",
+      "last_updated": "2026-12-02 12:48:30",
       "sector_key": "Xay_Dung_Ha_Tang_Dau_Tu_Cong",
       "sector_name": "Hạ Tầng Xây Dựng & Đầu Tư Công"
     },
@@ -3167,10 +3167,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 7.28,
-      "pb": 0.45,
+      "pe": 7.18,
+      "pb": 0.44,
       "roe_pct": 6.31,
-      "market_cap_ty_vnd": 5170.6,
+      "market_cap_ty_vnd": 5141.9,
       "beta": 0.68,
       "yf_fundamentals": {
         "revenue_ty_vnd": 4197.4,
@@ -3184,7 +3184,7 @@
         "gross_margin_pct": 44.76,
         "operating_margin_pct": 42.89,
         "profit_margin_pct": 16.35,
-        "eps_vnd": 1236.0,
+        "eps_vnd": 1246.0,
         "bvps_vnd": 20198.0
       },
       "technical": {
@@ -3218,7 +3218,7 @@
         "fetch_ok": true,
         "rs_rating": 36
       },
-      "last_updated": "2026-12-01 23:30:56",
+      "last_updated": "2026-12-02 12:48:30",
       "sector_key": "Xay_Dung_Ha_Tang_Dau_Tu_Cong",
       "sector_name": "Hạ Tầng Xây Dựng & Đầu Tư Công"
     },
@@ -3229,10 +3229,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.02,
-      "pe": 7.23,
-      "pb": 0.82,
+      "pe": 7.26,
+      "pb": 0.81,
       "roe_pct": 12.16,
-      "market_cap_ty_vnd": 7112.3,
+      "market_cap_ty_vnd": 7026.1,
       "beta": 1.05,
       "yf_fundamentals": {
         "revenue_ty_vnd": 17244.1,
@@ -3246,7 +3246,7 @@
         "gross_margin_pct": 13.83,
         "operating_margin_pct": 7.7,
         "profit_margin_pct": 5.87,
-        "eps_vnd": 2284.0,
+        "eps_vnd": 2245.0,
         "bvps_vnd": 20231.0
       },
       "technical": {
@@ -3280,7 +3280,7 @@
         "fetch_ok": true,
         "rs_rating": 47
       },
-      "last_updated": "2026-12-01 23:30:56",
+      "last_updated": "2026-12-02 12:48:30",
       "sector_key": "Nong_Nghiep_Duoc_Pham",
       "sector_name": "Thủy Sản, Nông Nghiệp & Dược Phẩm"
     },
@@ -3291,10 +3291,10 @@
       "exchange": "HOSE",
       "tier": "MidCap",
       "weight_target": 0.025,
-      "pe": 8.94,
-      "pb": 1.05,
+      "pe": 9.0,
+      "pb": 1.06,
       "roe_pct": 13.0,
-      "market_cap_ty_vnd": 10818.6,
+      "market_cap_ty_vnd": 10158.5,
       "beta": 0.36,
       "yf_fundamentals": {
         "revenue_ty_vnd": 12375.0,
@@ -3342,7 +3342,7 @@
         "fetch_ok": true,
         "rs_rating": 57
       },
-      "last_updated": "2026-12-01 23:30:56",
+      "last_updated": "2026-12-02 12:48:31",
       "sector_key": "Nong_Nghiep_Duoc_Pham",
       "sector_name": "Thủy Sản, Nông Nghiệp & Dược Phẩm"
     },
@@ -3353,10 +3353,10 @@
       "exchange": "HOSE",
       "tier": "LargeCap",
       "weight_target": 0.02,
-      "pe": 12.7,
-      "pb": 3.12,
+      "pe": 12.85,
+      "pb": 3.15,
       "roe_pct": 22.69,
-      "market_cap_ty_vnd": 10956.5,
+      "market_cap_ty_vnd": 11087.3,
       "beta": 0.25,
       "yf_fundamentals": {
         "revenue_ty_vnd": 5327.0,
@@ -3404,7 +3404,7 @@
         "fetch_ok": true,
         "rs_rating": 74
       },
-      "last_updated": "2026-12-01 23:30:57",
+      "last_updated": "2026-12-02 12:48:31",
       "sector_key": "Nong_Nghiep_Duoc_Pham",
       "sector_name": "Thủy Sản, Nông Nghiệp & Dược Phẩm"
     }

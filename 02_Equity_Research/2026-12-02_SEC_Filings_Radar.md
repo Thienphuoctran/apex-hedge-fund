@@ -1,6 +1,6 @@
 # RADAR CÔNG BỐ THÔNG TIN & SEC EDGAR FILINGS (35 US LEADERS)
-> **Thời gian quét:** 2026-12-02 02:05:20  
-> **Số lượng hồ sơ ghi nhận:** 377 hồ sơ SEC chính thức  
+> **Thời gian quét:** 2026-12-02 12:47:28  
+> **Số lượng hồ sơ ghi nhận:** 380 hồ sơ SEC chính thức  
 
 | Ticker | Loại Form | Mức Độ | Ngày Nộp | Mô Tả Hồ Sơ | Đường Dẫn SEC |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -25,6 +25,8 @@
 | **AAPL** | `4` | ℹ️ INFO | 2026-11-12 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **AAPL** | `8-K` | ⚠️ WARNING | 2026-11-09 | SEC Form 8-K | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **AAPL** | `424B2` | ℹ️ INFO | 2026-11-06 | 424B2 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
+| **MSFT** | `4` | ℹ️ INFO | 2026-12-01 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
+| **MSFT** | `4` | ℹ️ INFO | 2026-12-01 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `PX14A6G` | ℹ️ INFO | 2026-11-25 | SEC Form PX14A6G | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `4` | ℹ️ INFO | 2026-11-16 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `4` | ℹ️ INFO | 2026-11-12 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
@@ -35,12 +37,10 @@
 | **MSFT** | `8-K` | ⚠️ WARNING | 2026-11-05 | 8-K | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `8-K` | ⚠️ WARNING | 2026-11-04 | 8-K | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `424B2` | ℹ️ INFO | 2026-11-02 | 424B2 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
-| **MSFT** | `424B2` | ℹ️ INFO | 2026-10-29 | 424B2 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
+| **GOOGL** | `144` | ℹ️ INFO | 2026-12-01 | SEC Form 144 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-11-30 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-11-30 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-11-30 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-11-30 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-11-30 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-11-30 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
-| **GOOGL** | `8-K` | ⚠️ WARNING | 2026-11-24 | 8-K | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
-| **GOOGL** | `4` | ℹ️ INFO | 2026-11-23 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |

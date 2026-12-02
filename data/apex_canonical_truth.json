@@ -1,28 +1,28 @@
 {
   "schema_version": "APEX_CANONICAL_TRUTH_V5",
-  "generated_at_ict": "2026-12-01 23:31:03 ICT",
-  "date": "2026-12-01",
+  "generated_at_ict": "2026-12-02 12:48:35 ICT",
+  "date": "2026-12-02",
   "market_session": {
-    "date_ict": "2026-12-01",
-    "time_ict": "23:31:03",
-    "weekday_vi": "Thứ Ba",
+    "date_ict": "2026-12-02",
+    "time_ict": "12:48:35",
+    "weekday_vi": "Thứ Tư",
     "is_trading_day": true,
     "is_holiday": false,
     "is_weekend": false,
     "holiday_name": "",
     "holiday_authority": "",
     "is_live_session": false,
-    "stale_feed_detected": false,
-    "stale_feed_reason": "",
+    "stale_feed_detected": true,
+    "stale_feed_reason": "Bảng điện VPS lúc 12:48 ICT vẫn trả exchange_time=15:05:00 (ảnh chụp đóng cửa phiên trước 01/12), không có khớp lệnh trực tiếp.",
     "exchange_time_hms": "15:05:00",
-    "status_code": "AFTER_HOURS",
-    "status_label_vi": "🌙 ĐÃ ĐÓNG CỬA PHIÊN 01/12 — CHUYỂN GIAO PHỐ WALL CA TỐI",
-    "short_badge_vi": "🌙 ĐÃ ĐÓNG CỬA (01/12)",
-    "prev_trading_day": "2026-11-30",
-    "prev_trading_day_vi": "Thứ Hai 30/11/2026",
-    "next_trading_day": "2026-12-02",
-    "next_trading_day_vi": "Thứ Tư 02/12/2026",
-    "settlement_note_vi": "Phiên giao dịch bình thường ngày 01/12/2026; T+2 về chiều 03/12/2026."
+    "status_code": "EXCHANGE_STALE_FEED",
+    "status_label_vi": "⚠️ SÀN HOSE/HNX KHÔNG PHÁT GIAO DỊCH LIVE (exchange_time=15:05:00 từ phiên 01/12)",
+    "short_badge_vi": "⚠️ DỮ LIỆU ĐÓNG BĂNG (15:05:00)",
+    "prev_trading_day": "2026-12-01",
+    "prev_trading_day_vi": "Thứ Ba 01/12/2026",
+    "next_trading_day": "2026-12-03",
+    "next_trading_day_vi": "Thứ Năm 03/12/2026",
+    "settlement_note_vi": "Bảng điện VPS lúc 12:48 ICT vẫn trả exchange_time=15:05:00 (ảnh chụp đóng cửa phiên trước 01/12), không có khớp lệnh trực tiếp."
   },
   "ssot": {
     "account_id": "105C307855",
@@ -54,18 +54,18 @@
     "volume_pace_ratio": 1.09,
     "foreign_net_ty": -36.9,
     "basis_pts": 0.0,
-    "snapshot_note": "Dữ liệu trong phiên giao dịch"
+    "snapshot_note": "Giá đóng cửa tham chiếu phiên 2026-12-01"
   },
   "canonical_regime": {
-    "regime_id": "S3_SPRING_STRIKE_READY",
-    "label": "🟡 HỒI PHỤC KỸ THUẬT / SPRING S3 (DƯỚI MA20 — THĂM DÒ CÓ CHỌN LỌC)",
-    "short_label": "S3_SPRING_STRIKE_READY",
-    "badge_color": "#fbbf24",
-    "max_new_allocation_pct": 25,
-    "target_exposure_label": "20% – 45% NAV (Thăm dò có chọn lọc)",
-    "guidance": "VNI 1,697.14 (+0.49%) rút chân hồi phục với Buy-Up=59.3%, NHƯNG vẫn dưới MA20 (1,727.6) và Br20=20.8% (< 28%). Thăm dò chọn lọc tối đa <= 25% sức mua còn lại trong khung 14h05–14h25; cấm FOMO mua đuổi Gap sáng.",
-    "base_max_allocation_pct": 25,
+    "regime_id": "EXCHANGE_STALE_FEED",
+    "label": "⚠️ SÀN HOSE/HNX KHÔNG PHÁT GIAO DỊCH LIVE (exchange_time=15:05:00 từ phiên 01/12)",
+    "short_label": "⚠️ DỮ LIỆU ĐÓNG BĂNG (15:05:00)",
+    "badge_color": "#f59e0b",
+    "base_max_allocation_pct": 0,
     "spillover_multiplier": 1.0,
+    "max_new_allocation_pct": 0,
+    "target_exposure_label": "0% mở mới hôm nay • Mở lại Thứ Năm 03/12/2026",
+    "guidance": "⚠️ SÀN HOSE/HNX KHÔNG PHÁT GIAO DỊCH LIVE (exchange_time=15:05:00 từ phiên 01/12). Mọi giá bảng điện hiện tại là giá đóng cửa tham chiếu phiên trước (2026-12-01); trạng thái EOD phiên trước là S3_SPRING_STRIKE_READY (VNI 1,697.14 +0.49%, Br20 20.8%). Bảng điện VPS lúc 12:48 ICT vẫn trả exchange_time=15:05:00 (ảnh chụp đóng cửa phiên trước 01/12), không có khớp lệnh trực tiếp. Kế hoạch Nhịp 2 giữ nguyên hiệu lực cho phiên mở cửa kế tiếp (Thứ Năm 03/12/2026).",
     "reference_eod_regime": {
       "regime_id": "S3_SPRING_STRIKE_READY",
       "label": "🟡 HỒI PHỤC KỸ THUẬT / SPRING S3 (DƯỚI MA20 — THĂM DÒ CÓ CHỌN LỌC)",
@@ -75,7 +75,7 @@
       "target_exposure_label": "20% – 45% NAV (Thăm dò có chọn lọc)",
       "guidance": "VNI 1,697.14 (+0.49%) rút chân hồi phục với Buy-Up=59.3%, NHƯNG vẫn dưới MA20 (1,727.6) và Br20=20.8% (< 28%). Thăm dò chọn lọc tối đa <= 25% sức mua còn lại trong khung 14h05–14h25; cấm FOMO mua đuổi Gap sáng."
     },
-    "is_closed_override": false
+    "is_closed_override": true
   },
   "approved_plan": {
     "plan_id": "APEX-WEEKLY-PLAN-2026-W47-W48-CAPACITY",
@@ -195,16 +195,16 @@
     ]
   },
   "latest_council_resolution": {
-    "file_name": "2026-12-01_Full_10Dept_Council_And_145Stocks_Scan.md",
-    "rel_path": "08_Master_Investment_CIO/council_resolutions/2026-12-01_Full_10Dept_Council_And_145Stocks_Scan.md",
+    "file_name": "2026-12-02_Full_10Dept_Council_And_145Stocks_Scan.md",
+    "rel_path": "08_Master_Investment_CIO/council_resolutions/2026-12-02_Full_10Dept_Council_And_145Stocks_Scan.md",
     "title": "BIÊN BẢN HỌP THƯỢNG ĐỈNH 11 ĐƠN VỊ ĐỘC LẬP & QUÉT TOÀN THỊ TRƯỜNG (145 MÃ / 18 NGÀNH)"
   },
   "latest_chat_sync": {
-    "sync_id": "SYNC-AG2P-20261201-233103",
-    "last_updated": "2026-12-01 23:31:03",
+    "sync_id": "SYNC-AG2P-20261202-124835",
+    "last_updated": "2026-12-02 12:48:35",
     "latest_user_request": "Đồng bộ trạng thái SSOT, Lịch phiên & Chân lý Hợp nhất V5.0 giữa James, Palmer, Web Portal & Văn phòng 2.5D"
   },
-  "executive_directive_vi": "🟡 HỒI PHỤC KỸ THUẬT / SPRING S3 (DƯỚI MA20 — THĂM DÒ CÓ CHỌN LỌC) | Danh mục SSOT: 0 CP (0.0% NAV) + Tiền mặt 979 ₫ (100.0% NAV). Trần mở mới tối đa: 25% sức mua (chỉ kê LO lúc 14h05–14h25).",
+  "executive_directive_vi": "⚠️ SÀN HOSE/HNX KHÔNG PHÁT GIAO DỊCH LIVE (exchange_time=15:05:00 từ phiên 01/12). Danh mục SSOT TCBS 105C307855 giữ nguyên: 0 CP (0 ₫ = 0.0% NAV) + Tiền mặt 979 ₫ (100.0% NAV). Hàng T+2: 100% tiền mặt sẵn sàng. Mọi giải ngân mới Nhịp 2 (ưu tiên 100 CTG @ 30,000–30,300 & 200 NAB @ 13,000–13,200, dự phòng 100 CTS) chỉ xét trong Khung Giờ Vàng 14h05–14h25 phiên mở lại (Thứ Năm 03/12/2026).",
   "consistency_audit": {
     "single_canonical_brain": true,
     "holiday_calendar_enforced": true,

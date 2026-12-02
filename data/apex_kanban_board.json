@@ -1,11 +1,9 @@
 {
-  "date": "2026-12-01",
-  "last_updated": "2026-12-01 23:31:03",
+  "date": "2026-12-02",
+  "last_updated": "2026-12-02 12:48:35",
   "total_tasks": 17,
   "columns": {
     "BACKLOG": [
-      "TASK-0900-OPENING",
-      "TASK-0900-STREAMING",
       "TASK-1145-FLASH",
       "TASK-1300-T2RADAR",
       "TASK-1400-GOLDENHOUR",
@@ -15,7 +13,10 @@
       "TASK-2115-KHANHVIDEO",
       "TASK-2300-COUNCIL"
     ],
-    "IN_PROGRESS": [],
+    "IN_PROGRESS": [
+      "TASK-0900-OPENING",
+      "TASK-0900-STREAMING"
+    ],
     "AUDIT_REVIEW": [],
     "DONE": [
       "TASK-0600-AUTOCLEAN",
@@ -37,8 +38,8 @@
       "status": "DONE",
       "priority": "HIGH",
       "output": "data/telegram_sent_messages_tracker.json",
-      "created_at": "2026-12-01 06:00",
-      "completed_at": "2026-12-01 06:00"
+      "created_at": "2026-12-02 06:00",
+      "completed_at": "2026-12-02 06:00"
     },
     "TASK-0700-MACRO": {
       "id": "TASK-0700-MACRO",
@@ -48,9 +49,9 @@
       "scheduled_time": "07:00",
       "status": "DONE",
       "priority": "HIGH",
-      "output": "VN_Market/01_Macro_Monetary_Vietnam/2026-12-01_VN_Macro_Report.md",
-      "created_at": "2026-12-01 07:00",
-      "completed_at": "2026-12-01 07:00"
+      "output": "VN_Market/01_Macro_Monetary_Vietnam/2026-12-02_VN_Macro_Report.md",
+      "created_at": "2026-12-02 07:00",
+      "completed_at": "2026-12-02 07:00"
     },
     "TASK-0730-COACH": {
       "id": "TASK-0730-COACH",
@@ -60,9 +61,9 @@
       "scheduled_time": "07:30",
       "status": "DONE",
       "priority": "HIGH",
-      "output": "VN_Market/06_Investor_Academy/daily_mentorship/2026-12-01_VN_Mentor_Briefing.md",
-      "created_at": "2026-12-01 07:30",
-      "completed_at": "2026-12-01 07:30"
+      "output": "VN_Market/06_Investor_Academy/daily_mentorship/2026-12-02_VN_Mentor_Briefing.md",
+      "created_at": "2026-12-02 07:30",
+      "completed_at": "2026-12-02 07:30"
     },
     "TASK-0800-ALPHA": {
       "id": "TASK-0800-ALPHA",
@@ -72,9 +73,9 @@
       "scheduled_time": "08:00",
       "status": "DONE",
       "priority": "CRITICAL",
-      "output": "VN_Market/03_Synthesis_Memos/2026-12-01_VN_Investment_Memo.md",
-      "created_at": "2026-12-01 08:00",
-      "completed_at": "2026-12-01 08:00"
+      "output": "VN_Market/03_Synthesis_Memos/2026-12-02_VN_Investment_Memo.md",
+      "created_at": "2026-12-02 08:00",
+      "completed_at": "2026-12-02 08:00"
     },
     "TASK-0830-MAGAZINE": {
       "id": "TASK-0830-MAGAZINE",
@@ -85,8 +86,8 @@
       "status": "DONE",
       "priority": "CRITICAL",
       "output": "08_Master_Investment_CIO/master_execution_blotter.json",
-      "created_at": "2026-12-01 08:30",
-      "completed_at": "2026-12-01 08:30"
+      "created_at": "2026-12-02 08:30",
+      "completed_at": "2026-12-02 08:30"
     },
     "TASK-0900-OPENING": {
       "id": "TASK-0900-OPENING",
@@ -94,10 +95,10 @@
       "dept": "Ban 3 & Victor",
       "assignee": "Victor Sentinel",
       "scheduled_time": "09:00",
-      "status": "BACKLOG",
+      "status": "IN_PROGRESS",
       "priority": "HIGH",
       "output": "Telegram Topic 3 (alerts)",
-      "created_at": "2026-12-01 09:00"
+      "created_at": "2026-12-02 09:00"
     },
     "TASK-0900-STREAMING": {
       "id": "TASK-0900-STREAMING",
@@ -105,10 +106,10 @@
       "dept": "Ban 9",
       "assignee": "Victor Sentinel",
       "scheduled_time": "09:00-15:00",
-      "status": "BACKLOG",
+      "status": "IN_PROGRESS",
       "priority": "CRITICAL",
       "output": "09_Realtime_Portfolio_Sentinel/portfolio_tracker.md",
-      "created_at": "2026-12-01 09:00-15:00"
+      "created_at": "2026-12-02 09:00-15:00"
     },
     "TASK-1145-FLASH": {
       "id": "TASK-1145-FLASH",
@@ -118,8 +119,8 @@
       "scheduled_time": "11:45",
       "status": "BACKLOG",
       "priority": "MEDIUM",
-      "output": "VN_Market/03_Synthesis_Memos/2026-12-01_Morning_Flash_Report.md",
-      "created_at": "2026-12-01 11:45"
+      "output": "VN_Market/03_Synthesis_Memos/2026-12-02_Morning_Flash_Report.md",
+      "created_at": "2026-12-02 11:45"
     },
     "TASK-1300-T2RADAR": {
       "id": "TASK-1300-T2RADAR",
@@ -129,8 +130,8 @@
       "scheduled_time": "13:00",
       "status": "BACKLOG",
       "priority": "HIGH",
-      "output": "09_Realtime_Portfolio_Sentinel/2026-12-01_T2_Pressure_Radar.md",
-      "created_at": "2026-12-01 13:00"
+      "output": "09_Realtime_Portfolio_Sentinel/2026-12-02_T2_Pressure_Radar.md",
+      "created_at": "2026-12-02 13:00"
     },
     "TASK-1400-GOLDENHOUR": {
       "id": "TASK-1400-GOLDENHOUR",
@@ -140,8 +141,8 @@
       "scheduled_time": "14:00",
       "status": "BACKLOG",
       "priority": "CRITICAL",
-      "output": "08_Master_Investment_CIO/2026-12-01_Golden_Hour_Tactical_Memo.md",
-      "created_at": "2026-12-01 14:00"
+      "output": "08_Master_Investment_CIO/2026-12-02_Golden_Hour_Tactical_Memo.md",
+      "created_at": "2026-12-02 14:00"
     },
     "TASK-1425-GUARD03": {
       "id": "TASK-1425-GUARD03",
@@ -152,7 +153,7 @@
       "status": "BACKLOG",
       "priority": "CRITICAL",
       "output": "Telegram Topic 3 (alerts)",
-      "created_at": "2026-12-01 14:25"
+      "created_at": "2026-12-02 14:25"
     },
     "TASK-1515-WALKFORWARD": {
       "id": "TASK-1515-WALKFORWARD",
@@ -162,9 +163,9 @@
       "scheduled_time": "15:15",
       "status": "DONE",
       "priority": "HIGH",
-      "output": "VN_Market/05_Learning_And_Evolution/2026-12-01_VN_Learning_Report.md",
-      "created_at": "2026-12-01 15:15",
-      "completed_at": "2026-12-01 15:15"
+      "output": "VN_Market/05_Learning_And_Evolution/2026-12-02_VN_Learning_Report.md",
+      "created_at": "2026-12-02 15:15",
+      "completed_at": "2026-12-02 15:15"
     },
     "TASK-1800-BCTCLIBRARY": {
       "id": "TASK-1800-BCTCLIBRARY",
@@ -174,8 +175,8 @@
       "scheduled_time": "18:00",
       "status": "BACKLOG",
       "priority": "MEDIUM",
-      "output": "VN_Market/02_BCTC_Equity_Research/2026-12-01_BCTC_Master_Library.md",
-      "created_at": "2026-12-01 18:00"
+      "output": "VN_Market/02_BCTC_Equity_Research/2026-12-02_BCTC_Master_Library.md",
+      "created_at": "2026-12-02 18:00"
     },
     "TASK-2100-HIENBCTC": {
       "id": "TASK-2100-HIENBCTC",
@@ -185,8 +186,8 @@
       "scheduled_time": "21:00",
       "status": "BACKLOG",
       "priority": "CRITICAL",
-      "output": "VN_Market/02_BCTC_Equity_Research/2026-12-01_Hien_Daily_Review.md",
-      "created_at": "2026-12-01 21:00"
+      "output": "VN_Market/02_BCTC_Equity_Research/2026-12-02_Hien_Daily_Review.md",
+      "created_at": "2026-12-02 21:00"
     },
     "TASK-2115-KHANHVIDEO": {
       "id": "TASK-2115-KHANHVIDEO",
@@ -196,8 +197,8 @@
       "scheduled_time": "21:15",
       "status": "BACKLOG",
       "priority": "HIGH",
-      "output": "11_Viral_Content_Creation/2026-12-01_Viral_Script_Khanh_HPG.md",
-      "created_at": "2026-12-01 21:15"
+      "output": "11_Viral_Content_Creation/2026-12-02_Viral_Script_Khanh_HPG.md",
+      "created_at": "2026-12-02 21:15"
     },
     "TASK-2200-EVOLUTION": {
       "id": "TASK-2200-EVOLUTION",
@@ -208,8 +209,8 @@
       "status": "DONE",
       "priority": "HIGH",
       "output": "05_Learning_And_Evolution/system_evolution_journal.md",
-      "created_at": "2026-12-01 22:00",
-      "completed_at": "2026-12-01 22:00"
+      "created_at": "2026-12-02 22:00",
+      "completed_at": "2026-12-02 22:00"
     },
     "TASK-2300-COUNCIL": {
       "id": "TASK-2300-COUNCIL",
@@ -219,8 +220,8 @@
       "scheduled_time": "23:00",
       "status": "BACKLOG",
       "priority": "SUPREME",
-      "output": "08_Master_Investment_CIO/2026-12-01_23h00_EOD_Executive_Council_Meeting.md",
-      "created_at": "2026-12-01 23:00"
+      "output": "08_Master_Investment_CIO/2026-12-02_23h00_EOD_Executive_Council_Meeting.md",
+      "created_at": "2026-12-02 23:00"
     }
   }
 }

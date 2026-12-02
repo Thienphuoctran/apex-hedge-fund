@@ -1,70 +1,70 @@
 {
-  "snapshot_date": "2026-12-01",
-  "updated_at": "2026-12-01 23:29:51",
-  "fetched_epoch": 1796142591.83,
+  "snapshot_date": "2026-12-02",
+  "updated_at": "2026-12-02 12:47:33",
+  "fetched_epoch": 1796190453.53,
   "risk_multiplier": 0.88,
   "max_allocation_pct": 44,
   "overnight_bias": "NEUTRAL_SELECTIVE",
   "bias_label": "⚖️ TRUNG TÍNH PHÂN HÓA (CHỌN LỌC CỔ PHIẾU)",
   "badge_color": "#38bdf8",
   "drivers": [
-    "Phiên Mỹ & VNM ETF tích cực (S&P +2.27%, VNM -1.71%) -> Hỗ trợ tâm lý đầu phiên VN",
-    "DXY tăng nóng (104.62, +0.92%) -> Cảnh giác áp lực tỷ giá USD/VND & hút ròng OMO",
-    "Lợi suất US10Y neo cao (5.05%, +3.02%)"
+    "Phiên Mỹ & VNM ETF tích cực (S&P +2.31%, VNM -1.92%) -> Hỗ trợ tâm lý đầu phiên VN",
+    "DXY tăng nóng (104.70, +0.99%) -> Cảnh giác áp lực tỷ giá USD/VND & hút ròng OMO",
+    "Lợi suất US10Y neo cao (5.05%, +3.06%)"
   ],
   "sector_tilts": [
     "Hưởng lợi xuất khẩu USD (MSH, Thủy sản) / Thận trọng BĐS đòn bẩy cao",
-    "Dầu WTI bật mạnh (86.19$, +3.00%) -> Hỗ trợ nhóm Dầu khí (BSR, PVD, GAS)"
+    "Dầu WTI bật mạnh (87.06$, +4.04%) -> Hỗ trợ nhóm Dầu khí (BSR, PVD, GAS)"
   ],
   "metrics": {
     "SP500": {
-      "last_price": 7401.68,
+      "last_price": 7404.2,
       "prev_close": 7237.17,
-      "change_1d_pct": 2.27,
+      "change_1d_pct": 2.31,
       "source": "YAHOO_HTTP_LIGHT"
     },
     "NASDAQ": {
-      "last_price": 24737.57,
+      "last_price": 24800.05,
       "prev_close": 24089.56,
-      "change_1d_pct": 2.69,
+      "change_1d_pct": 2.95,
       "source": "YAHOO_HTTP_LIGHT"
     },
     "VIX": {
-      "last_price": 19.68,
+      "last_price": 19.26,
       "prev_close": 28.29,
-      "change_1d_pct": -30.43,
+      "change_1d_pct": -31.92,
       "source": "YAHOO_HTTP_LIGHT"
     },
     "US10Y": {
       "last_price": 5.05,
       "prev_close": 4.9,
-      "change_1d_pct": 3.02,
+      "change_1d_pct": 3.06,
       "source": "YAHOO_HTTP_LIGHT"
     },
     "DXY": {
-      "last_price": 104.62,
+      "last_price": 104.7,
       "prev_close": 103.67,
-      "change_1d_pct": 0.92,
+      "change_1d_pct": 0.99,
       "source": "YAHOO_HTTP_LIGHT"
     },
     "WTI_OIL": {
-      "last_price": 86.19,
+      "last_price": 87.06,
       "prev_close": 83.68,
-      "change_1d_pct": 3.0,
+      "change_1d_pct": 4.04,
       "source": "YAHOO_HTTP_LIGHT"
     },
     "VNM_ETF": {
-      "last_price": 16.43,
+      "last_price": 16.39,
       "prev_close": 16.71,
-      "change_1d_pct": -1.71,
+      "change_1d_pct": -1.92,
       "source": "YAHOO_HTTP_LIGHT"
     },
     "EEM_ETF": {
-      "last_price": 60.38,
+      "last_price": 60.42,
       "prev_close": 57.83,
-      "change_1d_pct": 4.42,
+      "change_1d_pct": 4.48,
       "source": "YAHOO_HTTP_LIGHT"
     }
   },
-  "handoff_directive": "Alex (Ban 7 US) bàn giao trước 08h30 cho Minh Quân (Ban 7 VN): Hệ số rủi ro liên thị trường 0.88x | Trần giải ngân tối đa 44% NAV. Phiên Mỹ & VNM ETF tích cực (S&P +2.27%, VNM -1.71%) -> Hỗ trợ tâm lý đầu phiên VN"
+  "handoff_directive": "Alex (Ban 7 US) bàn giao trước 08h30 cho Minh Quân (Ban 7 VN): Hệ số rủi ro liên thị trường 0.88x | Trần giải ngân tối đa 44% NAV. Phiên Mỹ & VNM ETF tích cực (S&P +2.31%, VNM -1.92%) -> Hỗ trợ tâm lý đầu phiên VN"
 }

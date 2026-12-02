@@ -1,4 +1,4 @@
-# BẢN KIỂM TOÁN SỐ LIỆU TÀI CHÍNH & THỊ TRƯỜNG CHỨNG KHOÁN VIỆT NAM (54/54 MÃ) — 2026-12-01
+# BẢN KIỂM TOÁN SỐ LIỆU TÀI CHÍNH & THỊ TRƯỜNG CHỨNG KHOÁN VIỆT NAM (54/54 MÃ) — 2026-12-02
 **Trạng thái kiểm toán**: ĐÃ ĐỐI SOÁT TOÀN DIỆN (LIVE Q3/2026 VIETCAP IQ + VPS 2Y OHLCV + SPRING_WATCH_RECOVERY)
 **Cơ chế bảo đảm**: 100% số liệu thị giá từ VPS HistDataFeed/HOSE/HNX, số liệu BCTC thực tế đa kỳ Vietcap IQ 2026Q3 + Bộ lọc Chế độ Thị trường sống.
 
@@ -11,7 +11,7 @@
 - **Tỷ giá thị trường USD/VND (Yahoo Live)**: **`25,985.0 VND/USD`**
 - **Tăng trưởng GDP Việt Nam (Quý 3/2026 WiChart Live)**: **`9.95%`**
 - **Tăng trưởng tín dụng**: `Reference mục tiêu 15.0%` | **Đầu tư công**: `Reference kế hoạch 95% kế hoạch`
-- **Chỉ số DXY thế giới**: `104.63` | **Lợi suất US10Y**: `5.05%` | **Dầu WTI**: `USD 86.28/thùng`
+- **Chỉ số DXY thế giới**: `104.7` | **Lợi suất US10Y**: `5.05%` | **Dầu WTI**: `USD 87.04/thùng`
 
 ---
 
@@ -19,60 +19,60 @@
 
 | Mã | Sàn | Ngành | Thị Giá (VND) | 1D % | P/E | P/B | Điểm 10 Danh Thủ | F-Score | RS Rating | Tín Hiệu VSA | OCF/LNST | Xếp Hạng BCTC |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :---: |
-| **VCB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 50,300 | +0.20% | 9.99 | 1.66 | **91.0/100** | 9/9 | 38 | `NEUTRAL_TEST` | 2.19x | **AAA** |
-| **BID** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 30,100 | +0.17% | 7.25 | 1.19 | **92.0/100** | 9/9 | 32 | `NEUTRAL_TEST` | 1.11x | **AAA** |
+| **VCB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 50,300 | +0.20% | 9.93 | 1.65 | **91.0/100** | 9/9 | 38 | `NEUTRAL_TEST` | 2.19x | **AAA** |
+| **BID** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 30,100 | +0.17% | 7.45 | 1.19 | **92.0/100** | 9/9 | 32 | `NEUTRAL_TEST` | 1.11x | **AAA** |
 | **CTG** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 30,350 | +0.83% | 5.59 | 1.14 | **94.1/100** | 8/9 | 69 | `NEUTRAL_TEST` | 1.63x | **AAA** |
-| **TCB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 20,750 | -2.12% | 7.94 | 1.23 | **92.9/100** | 7/9 | 81 | `NEUTRAL_TEST` | 1.05x | **AAA** |
-| **MBB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 18,100 | -0.82% | 5.3 | 1.2 | **95.9/100** | 5/9 | 54 | `NEUTRAL_TEST` | 1.85x | **AAA** |
-| **ACB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 19,750 | +0.77% | 7.36 | 1.1 | **81.6/100** | 7/9 | 63 | `NEUTRAL_TEST` | 0.23x | **AA** |
-| **VPB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 20,450 | -0.24% | 6.64 | 1.16 | **91.9/100** | 7/9 | 84 | `NEUTRAL_TEST` | 2.03x | **AA** |
-| **HDB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 21,800 | +0.00% | 7.52 | 1.55 | **96.8/100** | 6/9 | 96 | `VCP_BASE` | 2.46x | **AAA** |
-| **STB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 69,700 | -1.55% | 10.74 | 2.1 | **73.3/100** | 7/9 | 93 | `NEUTRAL_TEST` | 49.16x | **A** |
-| **VHM** | HOSE | Bất Động Sản Dân Cư | 61,500 | +1.82% | 5.14 | 1.69 | **91.6/100** | 7/9 | 80 | `NEUTRAL_TEST` | 1.81x | **AAA** |
-| **VRE** | HOSE | Bất Động Sản Dân Cư | 23,450 | -0.21% | 7.17 | 1.07 | **85.2/100** | 7/9 | 41 | `NEUTRAL_TEST` | -0.18x | **AA** |
-| **KDH** | HOSE | Bất Động Sản Dân Cư | 15,350 | -0.32% | 11.62 | 0.91 | **87.7/100** | 6/9 | 27 | `NEUTRAL_TEST` | 1.03x | **AA** |
-| **NLG** | HOSE | Bất Động Sản Dân Cư | 23,650 | +1.94% | 23.4 | 0.82 | **70.4/100** | 3/9 | 56 | `NEUTRAL_TEST` | -2.27x | **BB (WATCH)** |
-| **PDR** | HOSE | Bất Động Sản Dân Cư | 11,200 | +0.45% | 20.79 | 0.86 | **67.8/100** | 4/9 | 26 | `NEUTRAL_TEST` | -2.45x | **BB (WATCH)** |
-| **DXG** | HOSE | Bất Động Sản Dân Cư | 10,850 | -0.91% | 112.62 | 0.91 | **58.6/100** | 2/9 | 42 | `NEUTRAL_TEST` | -5.82x | **BB (WATCH)** |
-| **BCM** | HOSE | Bất Động Sản Khu Công Nghiệp | 36,150 | +0.42% | 18.01 | 1.57 | **57.0/100** | 4/9 | 24 | `NEUTRAL_TEST` | -1.14x | **BB (WATCH)** |
+| **TCB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 20,750 | -2.12% | 7.39 | 1.21 | **92.9/100** | 7/9 | 81 | `NEUTRAL_TEST` | 1.05x | **AAA** |
+| **MBB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 18,100 | -0.82% | 5.12 | 1.18 | **95.9/100** | 5/9 | 54 | `NEUTRAL_TEST` | 1.85x | **AAA** |
+| **ACB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 19,750 | +0.77% | 7.18 | 1.09 | **81.6/100** | 7/9 | 63 | `NEUTRAL_TEST` | 0.23x | **AA** |
+| **VPB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 20,450 | -0.24% | 6.61 | 1.15 | **91.9/100** | 7/9 | 84 | `NEUTRAL_TEST` | 2.03x | **AA** |
+| **HDB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 21,800 | +0.00% | 7.43 | 1.53 | **96.8/100** | 6/9 | 96 | `VCP_BASE` | 2.46x | **AAA** |
+| **STB** | HOSE | Ngân Hàng & Dịch Vụ Tài Chính | 69,700 | -1.55% | 10.68 | 2.09 | **75.5/100** | 7/9 | 93 | `NEUTRAL_TEST` | 49.16x | **AA** |
+| **VHM** | HOSE | Bất Động Sản Dân Cư | 61,500 | +1.82% | 5.1 | 1.7 | **91.6/100** | 7/9 | 80 | `NEUTRAL_TEST` | 1.81x | **AAA** |
+| **VRE** | HOSE | Bất Động Sản Dân Cư | 23,450 | -0.21% | 7.3 | 1.07 | **85.2/100** | 7/9 | 41 | `NEUTRAL_TEST` | -0.18x | **AA** |
+| **KDH** | HOSE | Bất Động Sản Dân Cư | 15,350 | -0.32% | 11.71 | 0.9 | **87.7/100** | 6/9 | 27 | `NEUTRAL_TEST` | 1.03x | **AA** |
+| **NLG** | HOSE | Bất Động Sản Dân Cư | 23,650 | +1.94% | 23.39 | 0.81 | **70.4/100** | 3/9 | 56 | `NEUTRAL_TEST` | -2.27x | **BB (WATCH)** |
+| **PDR** | HOSE | Bất Động Sản Dân Cư | 11,200 | +0.45% | 20.6 | 0.85 | **67.8/100** | 4/9 | 26 | `NEUTRAL_TEST` | -2.45x | **BB (WATCH)** |
+| **DXG** | HOSE | Bất Động Sản Dân Cư | 10,850 | -0.91% | 114.83 | 0.91 | **58.6/100** | 2/9 | 42 | `NEUTRAL_TEST` | -5.82x | **BB (WATCH)** |
+| **BCM** | HOSE | Bất Động Sản Khu Công Nghiệp | 36,150 | +0.42% | 18.44 | 1.58 | **57.0/100** | 4/9 | 24 | `NEUTRAL_TEST` | -1.14x | **BB (WATCH)** |
 | **IDC** | HNX | Bất Động Sản Khu Công Nghiệp | 34,800 | +1.75% | N/A | N/A | **78.2/100** | 4/9 | 89 | `NEUTRAL_TEST` | 0.65x | **AA** |
-| **KBC** | HOSE | Bất Động Sản Khu Công Nghiệp | 26,500 | +0.38% | 13.81 | 0.95 | **70.1/100** | 4/9 | 53 | `NEUTRAL_TEST` | -5.36x | **BB (WATCH)** |
-| **SZC** | HOSE | Bất Động Sản Khu Công Nghiệp | 19,000 | -0.26% | 21.24 | 1.07 | **72.6/100** | 6/9 | 44 | `NEUTRAL_TEST` | 4.47x | **A** |
-| **VGC** | HOSE | Bất Động Sản Khu Công Nghiệp | 38,400 | +0.66% | 9.52 | 1.91 | **94.7/100** | 9/9 | 72 | `NEUTRAL_TEST` | 1.09x | **AAA** |
-| **HPG** | HOSE | Thép & Vật Liệu Xây Dựng | 20,400 | -0.24% | 6.25 | 1.15 | **91.1/100** | 8/9 | 51 | `NEUTRAL_TEST` | 1.07x | **AAA** |
-| **HSG** | HOSE | Thép & Vật Liệu Xây Dựng | 10,150 | +0.00% | 13.02 | 0.69 | **71.5/100** | 3/9 | 45 | `NEUTRAL_TEST` | 0.36x | **A** |
-| **NKG** | HOSE | Thép & Vật Liệu Xây Dựng | 12,150 | +0.00% | 23.46 | 0.71 | **77.3/100** | 6/9 | 90 | `VCP_BASE` | 6.34x | **AA** |
-| **MWG** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 70,900 | -1.12% | 8.82 | 2.17 | **91.7/100** | 8/9 | 75 | `NEUTRAL_TEST` | 0.22x | **AAA** |
-| **FRT** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 148,000 | +0.00% | 19.59 | 5.15 | **80.4/100** | 6/9 | 98 | `VCP_BASE` | -0.85x | **BB (WATCH)** |
-| **MSN** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 69,100 | -1.14% | 11.33 | 2.32 | **85.2/100** | 6/9 | 78 | `NEUTRAL_TEST` | 0.13x | **AAA** |
-| **VNM** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 52,300 | +1.75% | 10.94 | 3.27 | **90.7/100** | 7/9 | 65 | `NEUTRAL_TEST` | 0.83x | **AAA** |
-| **PNJ** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 12,600 | -6.67% | 3.9 | 0.48 | **67.2/100** | 2/9 | 18 | `HIGH_SUPPLY` | -1.53x | **BB (WATCH)** |
-| **DGW** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 38,750 | -0.51% | 8.9 | 2.54 | **83.9/100** | 7/9 | 77 | `NEUTRAL_TEST` | 0.15x | **AAA** |
-| **FPT** | HOSE | Công Nghệ Thông Tin & Viễn Thông | 46,850 | +4.11% | 8.44 | 2.01 | **89.6/100** | 6/9 | 21 | `NEUTRAL_TEST` | 0.49x | **AAA** |
-| **CMG** | HOSE | Công Nghệ Thông Tin & Viễn Thông | 16,650 | +2.78% | 9.92 | 1.2 | **81.7/100** | 5/9 | 20 | `NEUTRAL_TEST` | 1.7x | **AA** |
-| **SSI** | HOSE | Dịch Vụ Chứng Khoán & Môi Giới | 19,750 | -1.25% | 12.57 | 1.48 | **89.4/100** | 8/9 | 59 | `NEUTRAL_TEST` | 3.09x | **AAA** |
-| **VND** | HOSE | Dịch Vụ Chứng Khoán & Môi Giới | 14,450 | -1.70% | 10.0 | 0.95 | **82.9/100** | 9/9 | 39 | `NEUTRAL_TEST` | 5.44x | **AAA** |
-| **VCI** | HOSE | Dịch Vụ Chứng Khoán & Môi Giới | 18,800 | +0.53% | 14.86 | 1.28 | **74.0/100** | 3/9 | 29 | `NEUTRAL_TEST` | -6.95x | **AA** |
-| **HCM** | HOSE | Dịch Vụ Chứng Khoán & Môi Giới | 23,000 | +0.00% | 17.34 | 1.69 | **79.2/100** | 7/9 | 86 | `NO_SUPPLY` | 1.84x | **AA** |
+| **KBC** | HOSE | Bất Động Sản Khu Công Nghiệp | 26,500 | +0.38% | 13.65 | 0.95 | **70.1/100** | 4/9 | 53 | `NEUTRAL_TEST` | -5.36x | **BB (WATCH)** |
+| **SZC** | HOSE | Bất Động Sản Khu Công Nghiệp | 19,000 | -0.26% | 21.18 | 1.07 | **72.6/100** | 6/9 | 44 | `NEUTRAL_TEST` | 4.47x | **A** |
+| **VGC** | HOSE | Bất Động Sản Khu Công Nghiệp | 38,400 | +0.66% | 9.72 | 1.97 | **94.7/100** | 9/9 | 72 | `NEUTRAL_TEST` | 1.09x | **AAA** |
+| **HPG** | HOSE | Thép & Vật Liệu Xây Dựng | 20,400 | -0.24% | 6.27 | 1.14 | **91.1/100** | 8/9 | 51 | `NEUTRAL_TEST` | 1.07x | **AAA** |
+| **HSG** | HOSE | Thép & Vật Liệu Xây Dựng | 10,150 | +0.00% | 12.77 | 0.68 | **71.5/100** | 3/9 | 45 | `NEUTRAL_TEST` | 0.36x | **A** |
+| **NKG** | HOSE | Thép & Vật Liệu Xây Dựng | 12,150 | +0.00% | 22.85 | 0.7 | **77.3/100** | 6/9 | 90 | `VCP_BASE` | 6.34x | **AA** |
+| **MWG** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 70,900 | -1.12% | 8.95 | 2.16 | **91.7/100** | 8/9 | 75 | `NEUTRAL_TEST` | 0.22x | **AAA** |
+| **FRT** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 148,000 | +0.00% | 19.02 | 5.1 | **80.4/100** | 6/9 | 98 | `VCP_BASE` | -0.85x | **BB (WATCH)** |
+| **MSN** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 69,100 | -1.14% | 10.91 | 2.29 | **85.2/100** | 6/9 | 78 | `NEUTRAL_TEST` | 0.13x | **AAA** |
+| **VNM** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 52,300 | +1.75% | 11.17 | 3.32 | **90.7/100** | 7/9 | 65 | `NEUTRAL_TEST` | 0.83x | **AAA** |
+| **PNJ** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 12,600 | -6.67% | 3.93 | 0.48 | **67.2/100** | 2/9 | 18 | `HIGH_SUPPLY` | -1.53x | **BB (WATCH)** |
+| **DGW** | HOSE | Bán Lẻ & Tiêu Dùng Thiết Yếu | 38,750 | -0.51% | 8.57 | 2.51 | **83.9/100** | 7/9 | 77 | `NEUTRAL_TEST` | 0.15x | **AAA** |
+| **FPT** | HOSE | Công Nghệ Thông Tin & Viễn Thông | 46,850 | +4.11% | 8.6 | 2.01 | **87.8/100** | 6/9 | 21 | `NEUTRAL_TEST` | 0.49x | **AAA** |
+| **CMG** | HOSE | Công Nghệ Thông Tin & Viễn Thông | 16,650 | +2.78% | 9.87 | 1.21 | **81.7/100** | 5/9 | 20 | `NEUTRAL_TEST` | 1.7x | **AA** |
+| **SSI** | HOSE | Dịch Vụ Chứng Khoán & Môi Giới | 19,750 | -1.25% | 12.22 | 1.46 | **89.4/100** | 8/9 | 59 | `NEUTRAL_TEST` | 3.09x | **AAA** |
+| **VND** | HOSE | Dịch Vụ Chứng Khoán & Môi Giới | 14,450 | -1.70% | 9.96 | 0.95 | **82.9/100** | 9/9 | 39 | `NEUTRAL_TEST` | 5.44x | **AAA** |
+| **VCI** | HOSE | Dịch Vụ Chứng Khoán & Môi Giới | 18,800 | +0.53% | 14.9 | 1.26 | **74.0/100** | 3/9 | 29 | `NEUTRAL_TEST` | -6.95x | **AA** |
+| **HCM** | HOSE | Dịch Vụ Chứng Khoán & Môi Giới | 23,000 | +0.00% | 16.84 | 1.68 | **79.2/100** | 7/9 | 86 | `NO_SUPPLY` | 1.84x | **AA** |
 | **MBS** | HNX | Dịch Vụ Chứng Khoán & Môi Giới | 15,500 | +0.00% | N/A | N/A | **93.3/100** | 6/9 | 33 | `NEUTRAL_TEST` | 1.25x | **AAA** |
-| **GAS** | HOSE | Dầu Khí & Tiện Ích Năng Lượng | 69,300 | -1.70% | 12.07 | 2.37 | **86.8/100** | 7/9 | 68 | `NEUTRAL_TEST` | 0.85x | **AAA** |
+| **GAS** | HOSE | Dầu Khí & Tiện Ích Năng Lượng | 69,300 | -1.70% | 12.12 | 2.4 | **86.8/100** | 7/9 | 68 | `NEUTRAL_TEST` | 0.85x | **AAA** |
 | **PVS** | HNX | Dầu Khí & Tiện Ích Năng Lượng | 26,900 | +0.75% | N/A | N/A | **84.5/100** | 7/9 | 48 | `NEUTRAL_TEST` | 0.81x | **AAA** |
-| **PVD** | HOSE | Dầu Khí & Tiện Ích Năng Lượng | 16,300 | +0.62% | 22.76 | 0.91 | **81.0/100** | 4/9 | 66 | `NEUTRAL_TEST` | 1.35x | **AA** |
-| **BSR** | UPCOM | Dầu Khí & Tiện Ích Năng Lượng | 23,500 | -0.42% | 4.23 | 1.41 | **91.2/100** | 7/9 | 87 | `NEUTRAL_TEST` | 0.7x | **AAA** |
-| **POW** | HOSE | Dầu Khí & Tiện Ích Năng Lượng | 13,700 | +3.01% | 5.81 | 0.94 | **90.3/100** | 6/9 | 92 | `POCKET_PIVOT` | 0.2x | **AAA** |
-| **REE** | HOSE | Dầu Khí & Tiện Ích Năng Lượng | 46,500 | -0.11% | 10.02 | 1.22 | **86.3/100** | 5/9 | 71 | `NEUTRAL_TEST` | 1.57x | **AAA** |
-| **PC1** | HOSE | Dầu Khí & Tiện Ích Năng Lượng | 16,350 | +0.93% | 8.08 | 1.13 | **90.7/100** | 8/9 | 62 | `NEUTRAL_TEST` | 2.47x | **AAA** |
-| **DGC** | HOSE | Hóa Chất & Phân Bón | 30,550 | -1.45% | 6.51 | 0.9 | **78.3/100** | 4/9 | 23 | `NEUTRAL_TEST` | 0.73x | **AA** |
-| **DCM** | HOSE | Hóa Chất & Phân Bón | 30,550 | +0.49% | 6.94 | 1.36 | **90.9/100** | 6/9 | 60 | `NEUTRAL_TEST` | 0.94x | **AAA** |
-| **DPM** | HOSE | Hóa Chất & Phân Bón | 18,300 | -0.54% | 10.71 | 1.07 | **87.2/100** | 9/9 | 30 | `NEUTRAL_TEST` | 1.24x | **AAA** |
-| **GMD** | HOSE | Cảng Biển & Logistics Vận Tải | 51,900 | +3.80% | 12.53 | 2.22 | **92.1/100** | 7/9 | 95 | `NEUTRAL_TEST` | 0.76x | **AAA** |
-| **HAH** | HOSE | Cảng Biển & Logistics Vận Tải | 46,200 | +1.09% | 6.63 | 1.56 | **93.6/100** | 5/9 | 50 | `NEUTRAL_TEST` | 1.61x | **AAA** |
-| **PVT** | HOSE | Cảng Biển & Logistics Vận Tải | 18,850 | +1.07% | 6.69 | 0.98 | **90.7/100** | 9/9 | 83 | `NEUTRAL_TEST` | 2.38x | **AAA** |
-| **VCG** | HOSE | Hạ Tầng Xây Dựng & Đầu Tư Công | 14,500 | +0.00% | 8.67 | 0.81 | **67.0/100** | 3/9 | 35 | `NEUTRAL_TEST` | -0.75x | **A** |
-| **HHV** | HOSE | Hạ Tầng Xây Dựng & Đầu Tư Công | 9,210 | +0.22% | 7.28 | 0.45 | **84.7/100** | 8/9 | 36 | `NEUTRAL_TEST` | 3.34x | **AAA** |
-| **DBC** | HOSE | Thủy Sản, Nông Nghiệp & Dược Phẩm | 16,400 | +0.61% | 7.23 | 0.82 | **81.3/100** | 4/9 | 47 | `SOS_ABSORPTION` | 1.75x | **AA** |
-| **VHC** | HOSE | Thủy Sản, Nông Nghiệp & Dược Phẩm | 50,200 | -0.59% | 8.94 | 1.05 | **74.4/100** | 4/9 | 57 | `NEUTRAL_TEST` | 0.38x | **AA** |
-| **DHG** | HOSE | Thủy Sản, Nông Nghiệp & Dược Phẩm | 83,700 | +0.84% | 12.7 | 3.12 | **77.4/100** | 8/9 | 74 | `NEUTRAL_TEST` | 0.83x | **AA** |
+| **PVD** | HOSE | Dầu Khí & Tiện Ích Năng Lượng | 16,300 | +0.62% | 23.49 | 0.91 | **81.0/100** | 4/9 | 66 | `NEUTRAL_TEST` | 1.35x | **AA** |
+| **BSR** | UPCOM | Dầu Khí & Tiện Ích Năng Lượng | 23,500 | -0.42% | 4.25 | 1.41 | **91.2/100** | 7/9 | 87 | `NEUTRAL_TEST` | 0.7x | **AAA** |
+| **POW** | HOSE | Dầu Khí & Tiện Ích Năng Lượng | 13,700 | +3.01% | 5.85 | 0.94 | **90.3/100** | 6/9 | 92 | `POCKET_PIVOT` | 0.2x | **AAA** |
+| **REE** | HOSE | Dầu Khí & Tiện Ích Năng Lượng | 46,500 | -0.11% | 9.84 | 1.2 | **86.3/100** | 5/9 | 71 | `NEUTRAL_TEST` | 1.57x | **AAA** |
+| **PC1** | HOSE | Dầu Khí & Tiện Ích Năng Lượng | 16,350 | +0.93% | 7.83 | 1.09 | **90.7/100** | 8/9 | 62 | `NEUTRAL_TEST` | 2.47x | **AAA** |
+| **DGC** | HOSE | Hóa Chất & Phân Bón | 30,550 | -1.45% | 6.86 | 0.96 | **78.3/100** | 4/9 | 23 | `NEUTRAL_TEST` | 0.73x | **AA** |
+| **DCM** | HOSE | Hóa Chất & Phân Bón | 30,550 | +0.49% | 6.93 | 1.38 | **90.9/100** | 6/9 | 60 | `NEUTRAL_TEST` | 0.94x | **AAA** |
+| **DPM** | HOSE | Hóa Chất & Phân Bón | 18,300 | -0.54% | 11.01 | 1.08 | **87.2/100** | 9/9 | 30 | `NEUTRAL_TEST` | 1.24x | **AAA** |
+| **GMD** | HOSE | Cảng Biển & Logistics Vận Tải | 51,900 | +3.80% | 12.31 | 2.18 | **94.1/100** | 7/9 | 95 | `NEUTRAL_TEST` | 0.76x | **AAA** |
+| **HAH** | HOSE | Cảng Biển & Logistics Vận Tải | 46,200 | +1.09% | 6.67 | 1.57 | **93.6/100** | 5/9 | 50 | `NEUTRAL_TEST` | 1.61x | **AAA** |
+| **PVT** | HOSE | Cảng Biển & Logistics Vận Tải | 18,850 | +1.07% | 6.55 | 0.98 | **90.7/100** | 9/9 | 83 | `NEUTRAL_TEST` | 2.38x | **AAA** |
+| **VCG** | HOSE | Hạ Tầng Xây Dựng & Đầu Tư Công | 14,500 | +0.00% | 8.53 | 0.82 | **67.0/100** | 3/9 | 35 | `NEUTRAL_TEST` | -0.75x | **A** |
+| **HHV** | HOSE | Hạ Tầng Xây Dựng & Đầu Tư Công | 9,210 | +0.22% | 7.18 | 0.44 | **84.7/100** | 8/9 | 36 | `NEUTRAL_TEST` | 3.34x | **AAA** |
+| **DBC** | HOSE | Thủy Sản, Nông Nghiệp & Dược Phẩm | 16,400 | +0.61% | 7.26 | 0.81 | **81.3/100** | 4/9 | 47 | `SOS_ABSORPTION` | 1.75x | **AA** |
+| **VHC** | HOSE | Thủy Sản, Nông Nghiệp & Dược Phẩm | 50,200 | -0.59% | 9.0 | 1.06 | **74.4/100** | 4/9 | 57 | `NEUTRAL_TEST` | 0.38x | **AA** |
+| **DHG** | HOSE | Thủy Sản, Nông Nghiệp & Dược Phẩm | 83,700 | +0.84% | 12.85 | 3.15 | **77.4/100** | 8/9 | 74 | `NEUTRAL_TEST` | 0.83x | **AA** |
 
 ---
 

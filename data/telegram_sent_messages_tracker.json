@@ -3326,5 +3326,37 @@
     "topic_key": "daily_warroom",
     "date": "2026-12-01",
     "timestamp": "2026-12-01 23:31:02"
+  },
+  {
+    "message_id": 3960,
+    "chat_id": "-1004465270817",
+    "thread_id": 4,
+    "topic_key": "daily_warroom",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02 12:47:38"
+  },
+  {
+    "message_id": 3961,
+    "chat_id": "-1004465270817",
+    "thread_id": 4,
+    "topic_key": "daily_warroom",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02 12:48:33"
+  },
+  {
+    "message_id": 3962,
+    "chat_id": "-1004465270817",
+    "thread_id": 4,
+    "topic_key": "daily_warroom",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02 12:48:34"
+  },
+  {
+    "message_id": 3963,
+    "chat_id": "-1004465270817",
+    "thread_id": 4,
+    "topic_key": "daily_warroom",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02 12:48:34"
   }
 ]
