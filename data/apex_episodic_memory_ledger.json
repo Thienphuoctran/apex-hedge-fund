@@ -1,14 +1,14 @@
 {
   "system_name": "APEX HEDGE FUND — UNIFIED EPISODIC MEMORY & TEMPORAL AWARENESS LEDGER",
-  "last_synchronized": "01:20:40 Thứ Sáu, ngày 04/12/2026",
+  "last_synchronized": "05:30:12 Thứ Sáu, ngày 04/12/2026",
   "temporal_awareness": {
-    "timestamp_iso": "2026-12-04T01:20:40.986879",
+    "timestamp_iso": "2026-12-04T05:30:12.511586",
     "date_str": "2026-12-04",
     "date_vn": "04/12/2026",
-    "time_vn": "01:20:40",
+    "time_vn": "05:30:12",
     "weekday_index": 4,
     "weekday_vn": "Thứ Sáu",
-    "full_time_label_vn": "01:20:40 Thứ Sáu, ngày 04/12/2026",
+    "full_time_label_vn": "05:30:12 Thứ Sáu, ngày 04/12/2026",
     "market_phase": "PRE_MARKET_PREPARATION",
     "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Sáu) — Chuẩn bị kế hoạch tác chiến",
     "is_trading_hours": false,

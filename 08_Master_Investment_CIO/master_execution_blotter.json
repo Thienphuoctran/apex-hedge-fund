@@ -1,6 +1,6 @@
 {
   "report_title": "Apex Master CIO Final Investment Decision & Execution Blotter",
-  "generated_at_utc": "2026-12-03T18:20:40.988049+00:00",
+  "generated_at_utc": "2026-12-03T22:30:12.512659+00:00",
   "trading_date": "2026-12-04",
   "cio_desk_verdict": "100% TIỀN MẶT (979 ₫) — ĐÃ TẤT TOÁN VÒNG 1 (LÃI RÒNG +51,117 ₫) & ĐỢI TẦM NGẮM VÒNG 2",
   "active_market_regime": {
@@ -723,16 +723,16 @@
     "sandbox_math_verified": true,
     "portfolio_allocation_verified": "100% TIỀN MẶT (979 VNĐ) | 0 CP NẮM GIỮ | LÃI ĐÃ CHỐT +51,117 VNĐ",
     "max_risk_locked_pct": 0.0,
-    "timestamp": "01:20:40 Thứ Sáu, ngày 04/12/2026"
+    "timestamp": "05:30:12 Thứ Sáu, ngày 04/12/2026"
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-04T01:20:40.986879",
+    "timestamp_iso": "2026-12-04T05:30:12.511586",
     "date_str": "2026-12-04",
     "date_vn": "04/12/2026",
-    "time_vn": "01:20:40",
+    "time_vn": "05:30:12",
     "weekday_index": 4,
     "weekday_vn": "Thứ Sáu",
-    "full_time_label_vn": "01:20:40 Thứ Sáu, ngày 04/12/2026",
+    "full_time_label_vn": "05:30:12 Thứ Sáu, ngày 04/12/2026",
     "market_phase": "PRE_MARKET_PREPARATION",
     "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Sáu) — Chuẩn bị kế hoạch tác chiến",
     "is_trading_hours": false,
