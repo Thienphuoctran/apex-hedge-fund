@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-02T11:45:19.800850+00:00",
-  "scan_date": "2026-12-02",
-  "total_us_filings_count": 374,
-  "total_vn_announcements_count": 53,
+  "timestamp_utc": "2026-12-03T00:18:15.455885+00:00",
+  "scan_date": "2026-12-03",
+  "total_us_filings_count": 380,
+  "total_vn_announcements_count": 55,
   "ticker_filing_summary": {
     "NVDA": {
       "latest_form": "4",
@@ -45,8 +45,8 @@
       "total_recent_filings": 12
     },
     "META": {
-      "latest_form": "144",
-      "latest_filing_date": "2026-11-30",
+      "latest_form": "4",
+      "latest_filing_date": "2026-12-02",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001326801",
@@ -54,11 +54,11 @@
     },
     "TSLA": {
       "latest_form": "DEFA14A",
-      "latest_filing_date": "2026-12-01",
+      "latest_filing_date": "2026-12-02",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001318605",
-      "total_recent_filings": 11
+      "total_recent_filings": 12
     },
     "PLTR": {
       "latest_form": "144",
@@ -82,7 +82,7 @@
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617",
-      "total_recent_filings": 4
+      "total_recent_filings": 8
     },
     "TSM": {
       "latest_form": "6-K",
@@ -154,11 +154,11 @@
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982",
-      "total_recent_filings": 11
+      "total_recent_filings": 12
     },
     "V": {
-      "latest_form": "144",
-      "latest_filing_date": "2026-12-01",
+      "latest_form": "4",
+      "latest_filing_date": "2026-12-02",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161",
@@ -174,7 +174,7 @@
     },
     "LLY": {
       "latest_form": "4",
-      "latest_filing_date": "2026-11-17",
+      "latest_filing_date": "2026-12-02",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000059478",
@@ -284,29 +284,37 @@
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000063908",
       "total_recent_filings": 11
     },
+    "HCM": {
+      "latest_event_type": "NGHI_QUYET_HDQT_DU_AN",
+      "latest_title": "Tỷ phú Warren Buffett có một nhà máy chất xám ở TP.HCM: Hơn 3.500 kỹ sư, chiếm hơn một nửa nhân sự toàn cầu, mỗi năm làm hàng chục nghìn dự án cho khách Anh, Bắc Mỹ, Úc",
+      "severity": "INFO",
+      "published_at": "Thu, 03 Dec 26 00:03:00 +0700",
+      "source_url": "https://cafef.vn/ty-phu-warren-buffett-co-mot-nha-may-chat-xam-o-tphcm-hon-3500-ky-su-chiem-hon-mot-nua-nhan-su-toan-cau-moi-nam-lam-hang-chuc-nghin-du-an-cho-khach-anh-bac-my-uc-188261202142108551.chn",
+      "total_announcements": 9
+    },
+    "CEO": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "VinCons cán mốc 160.000 nhân sự, CEO Nguyễn Hồng Phong phát động chiến dịch chưa từng có",
+      "severity": "INFO",
+      "published_at": "Thu, 03 Dec 26 00:02:00 +0700",
+      "source_url": "https://cafef.vn/vincons-can-moc-160000-nhan-su-ceo-nguyen-hong-phong-phat-dong-chien-dich-chua-tung-co-188261202212157527.chn",
+      "total_announcements": 9
+    },
     "PNJ": {
       "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
       "latest_title": "Tổng giám đốc PNJ lại lên tiếng: Thừa nhận thiếu tiền mua lại kim cương, tính dùng 8.300 tỷ đồng hàng tồn kho xử lý khủng hoảng, lỗ 150 tỷ đồng/tháng",
       "severity": "CRITICAL",
       "published_at": "Wed, 02 Dec 26 15:54:00 +0700",
       "source_url": "https://cafef.vn/tong-giam-doc-pnj-lai-len-tieng-thua-nhan-thieu-tien-mua-lai-kim-cuong-tinh-dung-8300-ty-dong-hang-ton-kho-xu-ly-khung-hoang-lo-150-ty-dong-thang-188261202155109944.chn",
-      "total_announcements": 12
+      "total_announcements": 13
     },
-    "CEO": {
+    "MBS": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Sắp xét xử nữ CEO Công ty Nhật Nam trong vụ án có hơn 43.000 bị hại",
+      "latest_title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
       "severity": "INFO",
-      "published_at": "Wed, 02 Dec 26 12:11:00 +0700",
-      "source_url": "https://cafef.vn/sap-xet-xu-nu-ceo-cong-ty-nhat-nam-trong-vu-an-co-hon-43000-bi-hai-188261202121051856.chn",
-      "total_announcements": 5
-    },
-    "HCM": {
-      "latest_event_type": "ESOP_PHAT_HANH",
-      "latest_title": "Phát Đạt muốn chi 3.000 tỷ đồng thâu tóm resort ven biển 40 ha tại TP.HCM từng thuộc đại gia Hoàng Cao Trí",
-      "severity": "WARNING",
-      "published_at": "Wed, 02 Dec 26 00:01:00 +0700",
-      "source_url": "https://cafef.vn/phat-dat-muon-chi-3000-ty-dong-thau-tom-resort-ven-bien-40-ha-tai-tphcm-tung-thuoc-dai-gia-hoang-cao-tri-188261201204556883.chn",
-      "total_announcements": 11
+      "published_at": "Thu, 03 Dec 26 00:02:00 +0700",
+      "source_url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
+      "total_announcements": 2
     },
     "SHB": {
       "latest_event_type": "ESOP_PHAT_HANH",
@@ -314,7 +322,15 @@
       "severity": "WARNING",
       "published_at": "Wed, 02 Dec 26 17:20:00 +0700",
       "source_url": "https://cafef.vn/lan-dau-tien-mot-to-chuc-phat-hanh-viet-nam-huy-dong-trai-phieu-bang-dong-do-la-singapore-188261202170428776.chn",
-      "total_announcements": 3
+      "total_announcements": 4
+    },
+    "VNM": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Khối ngoại bán ròng hơn 1.500 tỷ đồng trong phiên 2/12",
+      "severity": "INFO",
+      "published_at": "Wed, 02 Dec 26 15:45:00 +0700",
+      "source_url": "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-bi-khoi-ngoai-xa-hon-850-ty-dong-phien-2-12-188261202152317494.chn",
+      "total_announcements": 1
     },
     "PAN": {
       "latest_event_type": "CO_TUC",
@@ -354,7 +370,7 @@
       "severity": "INFO",
       "published_at": "Wed, 02 Dec 26 15:20:00 +0700",
       "source_url": "https://cafef.vn/toan-canh-du-phong-bao-no-xau-cua-28-ngan-hang-nha-bang-top-3-gay-bat-ngo-khong-phai-techcombank-mb-hay-acb-188261202152108347.chn",
-      "total_announcements": 5
+      "total_announcements": 4
     },
     "OCB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -370,31 +386,7 @@
       "severity": "INFO",
       "published_at": "Tue, 01 Dec 26 11:20:00 +0700",
       "source_url": "https://cafef.vn/sang-1-12-co-phieu-techcombank-bat-ngo-tang-tran-khoi-luong-giao-dich-cao-dot-bien-188261201112129823.chn",
-      "total_announcements": 4
-    },
-    "HDB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Cuộc đua tìm kiếm cổ phiếu ngân hàng được yêu thích nhất năm 2026: VPB bứt tốc, STB và HDB cạnh tranh sít sao",
-      "severity": "INFO",
-      "published_at": "Tue, 01 Dec 26 07:00:00 +0700",
-      "source_url": "https://cafef.vn/cuoc-dua-tim-kiem-co-phieu-ngan-hang-duoc-yeu-thich-nhat-nam-2026-vpb-but-toc-stb-va-hdb-canh-tranh-sit-sao-18826113023230171.chn",
-      "total_announcements": 2
-    },
-    "STB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Cuộc đua tìm kiếm cổ phiếu ngân hàng được yêu thích nhất năm 2026: VPB bứt tốc, STB và HDB cạnh tranh sít sao",
-      "severity": "INFO",
-      "published_at": "Tue, 01 Dec 26 07:00:00 +0700",
-      "source_url": "https://cafef.vn/cuoc-dua-tim-kiem-co-phieu-ngan-hang-duoc-yeu-thich-nhat-nam-2026-vpb-but-toc-stb-va-hdb-canh-tranh-sit-sao-18826113023230171.chn",
-      "total_announcements": 1
-    },
-    "VPB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Cuộc đua tìm kiếm cổ phiếu ngân hàng được yêu thích nhất năm 2026: VPB bứt tốc, STB và HDB cạnh tranh sít sao",
-      "severity": "INFO",
-      "published_at": "Tue, 01 Dec 26 07:00:00 +0700",
-      "source_url": "https://cafef.vn/cuoc-dua-tim-kiem-co-phieu-ngan-hang-duoc-yeu-thich-nhat-nam-2026-vpb-but-toc-stb-va-hdb-canh-tranh-sit-sao-18826113023230171.chn",
-      "total_announcements": 2
+      "total_announcements": 3
     },
     "HHV": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -436,6 +428,14 @@
       "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-quay-lai-mua-rong-mot-co-phieu-ngan-hang-duoc-gom-nhieu-nhat.htm",
       "total_announcements": 2
     },
+    "HDB": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Khối ngoại bất ngờ quay lại mua ròng, một cổ phiếu ngân hàng được gom nhiều nhất",
+      "severity": "INFO",
+      "published_at": "Tue, 01 Dec 2026 14:34:42 GMT",
+      "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-quay-lai-mua-rong-mot-co-phieu-ngan-hang-duoc-gom-nhieu-nhat.htm",
+      "total_announcements": 1
+    },
     "HPG": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
       "latest_title": "Khối ngoại bất ngờ quay lại mua ròng, một cổ phiếu ngân hàng được gom nhiều nhất",
@@ -460,12 +460,12 @@
       "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-quay-lai-mua-rong-mot-co-phieu-ngan-hang-duoc-gom-nhieu-nhat.htm",
       "total_announcements": 1
     },
-    "MBS": {
+    "VPB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Lãi suất giảm, đàm phán thương mại hỗ trợ thị trường tháng 12, một cổ phiếu được dự báo tăng mạnh 72%",
+      "latest_title": "Khối ngoại bất ngờ quay lại mua ròng, một cổ phiếu ngân hàng được gom nhiều nhất",
       "severity": "INFO",
-      "published_at": "Tue, 01 Dec 2026 08:43:12 GMT",
-      "source_url": "https://vneconomy.vn/lai-suat-giam-dam-phan-thuong-mai-ho-tro-thi-truong-thang-12-mot-co-phieu-duoc-du-bao-tang-manh-72.htm",
+      "published_at": "Tue, 01 Dec 2026 14:34:42 GMT",
+      "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-quay-lai-mua-rong-mot-co-phieu-ngan-hang-duoc-gom-nhieu-nhat.htm",
       "total_announcements": 1
     },
     "SHS": {
@@ -1158,6 +1158,18 @@
       "market": "US_GLOBAL",
       "symbol": "META",
       "company_name": "Meta Platforms, Inc.",
+      "form": "4",
+      "filing_date": "2026-12-02",
+      "description": "FORM 4",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0000950103-26-018755",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001326801"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "META",
+      "company_name": "Meta Platforms, Inc.",
       "form": "144",
       "filing_date": "2026-11-30",
       "description": "SEC Form 144",
@@ -1288,15 +1300,15 @@
     },
     {
       "market": "US_GLOBAL",
-      "symbol": "META",
-      "company_name": "Meta Platforms, Inc.",
-      "form": "4",
-      "filing_date": "2026-11-17",
-      "description": "FORM 4",
+      "symbol": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "form": "DEFA14A",
+      "filing_date": "2026-12-02",
+      "description": "DEFA14A",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0000950103-26-017703",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001326801"
+      "accession_number": "0001104659-26-133875",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001318605"
     },
     {
       "market": "US_GLOBAL",
@@ -1715,7 +1727,7 @@
       "description": "FORM 424B3",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037945",
+      "accession_number": "0001213900-26-126096",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -1727,7 +1739,67 @@
       "description": "PRELIMINARY PRICING SUPPLEMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001213900-26-125693",
+      "accession_number": "0001213900-26-126087",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "JPM",
+      "company_name": "JPMORGAN CHASE & CO",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "PRELIMINARY PRICING SUPPLEMENT",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001213900-26-126066",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "JPM",
+      "company_name": "JPMORGAN CHASE & CO",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "PRELIMINARY PRICING SUPPLEMENT",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001213900-26-126062",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "JPM",
+      "company_name": "JPMORGAN CHASE & CO",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "PRICING SUPPLEMENT",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001213900-26-126054",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "JPM",
+      "company_name": "JPMORGAN CHASE & CO",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "PRELIMINARY PRICING SUPPLEMENT",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001213900-26-126053",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "JPM",
+      "company_name": "JPMORGAN CHASE & CO",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "PRELIMINARY PRICING SUPPLEMENT",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001213900-26-126052",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -1739,19 +1811,7 @@
       "description": "FORM 424B3",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037938",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "JPM",
-      "company_name": "JPMORGAN CHASE & CO",
-      "form": "424B2",
-      "filing_date": "2026-12-02",
-      "description": "PRELIMINARY PRICING SUPPLEMENT",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001213900-26-125692",
+      "accession_number": "0001213900-26-126049",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -2663,7 +2723,7 @@
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037899",
+      "accession_number": "0001918704-26-038251",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2675,7 +2735,7 @@
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037882",
+      "accession_number": "0001918704-26-038250",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2687,7 +2747,7 @@
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037881",
+      "accession_number": "0001918704-26-038249",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2699,7 +2759,7 @@
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037880",
+      "accession_number": "0001918704-26-038248",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2711,7 +2771,7 @@
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037872",
+      "accession_number": "0001918704-26-038247",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2723,7 +2783,7 @@
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037863",
+      "accession_number": "0001918704-26-038246",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2735,7 +2795,7 @@
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037859",
+      "accession_number": "0001918704-26-038245",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2743,11 +2803,11 @@
       "symbol": "BAC",
       "company_name": "BANK OF AMERICA CORP /DE/",
       "form": "424B2",
-      "filing_date": "2026-12-01",
+      "filing_date": "2026-12-02",
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037855",
+      "accession_number": "0001918704-26-038244",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2755,11 +2815,11 @@
       "symbol": "BAC",
       "company_name": "BANK OF AMERICA CORP /DE/",
       "form": "424B2",
-      "filing_date": "2026-12-01",
+      "filing_date": "2026-12-02",
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037854",
+      "accession_number": "0001918704-26-038243",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2767,11 +2827,11 @@
       "symbol": "BAC",
       "company_name": "BANK OF AMERICA CORP /DE/",
       "form": "424B2",
-      "filing_date": "2026-12-01",
+      "filing_date": "2026-12-02",
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037853",
+      "accession_number": "0001918704-26-038242",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2779,11 +2839,11 @@
       "symbol": "BAC",
       "company_name": "BANK OF AMERICA CORP /DE/",
       "form": "424B2",
-      "filing_date": "2026-12-01",
+      "filing_date": "2026-12-02",
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037852",
+      "accession_number": "0001918704-26-038241",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2791,11 +2851,11 @@
       "symbol": "BAC",
       "company_name": "BANK OF AMERICA CORP /DE/",
       "form": "424B2",
-      "filing_date": "2026-12-01",
+      "filing_date": "2026-12-02",
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-037851",
+      "accession_number": "0001918704-26-038240",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
     {
@@ -2807,7 +2867,7 @@
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001193125-26-483942",
+      "accession_number": "0001193125-26-485486",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
     },
     {
@@ -2815,11 +2875,11 @@
       "symbol": "GS",
       "company_name": "GOLDMAN SACHS GROUP INC",
       "form": "424B2",
-      "filing_date": "2026-12-01",
+      "filing_date": "2026-12-02",
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001193125-26-483907",
+      "accession_number": "0001193125-26-485480",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
     },
     {
@@ -2827,11 +2887,11 @@
       "symbol": "GS",
       "company_name": "GOLDMAN SACHS GROUP INC",
       "form": "424B2",
-      "filing_date": "2026-12-01",
+      "filing_date": "2026-12-02",
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001193125-26-483790",
+      "accession_number": "0001193125-26-485468",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
     },
     {
@@ -2839,96 +2899,180 @@
       "symbol": "GS",
       "company_name": "GOLDMAN SACHS GROUP INC",
       "form": "424B2",
-      "filing_date": "2026-12-01",
+      "filing_date": "2026-12-02",
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001193125-26-483767",
+      "accession_number": "0001193125-26-485458",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
     },
     {
       "market": "US_GLOBAL",
       "symbol": "GS",
       "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-485455",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-485451",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-485403",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-485398",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-485388",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-485384",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-485375",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-02",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-485372",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "V",
+      "company_name": "VISA INC.",
       "form": "4",
-      "filing_date": "2026-12-01",
-      "description": "FORM 4",
+      "filing_date": "2026-12-02",
+      "description": "PRIMARY DOCUMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001910388-26-000018",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+      "accession_number": "0001403161-26-000168",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
     },
     {
       "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
-      "filing_date": "2026-12-01",
-      "description": "424B2",
+      "symbol": "V",
+      "company_name": "VISA INC.",
+      "form": "4",
+      "filing_date": "2026-12-02",
+      "description": "PRIMARY DOCUMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001193125-26-483648",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+      "accession_number": "0001403161-26-000167",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
     },
     {
       "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
-      "filing_date": "2026-12-01",
-      "description": "424B2",
+      "symbol": "V",
+      "company_name": "VISA INC.",
+      "form": "4",
+      "filing_date": "2026-12-02",
+      "description": "PRIMARY DOCUMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001193125-26-483647",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+      "accession_number": "0001403161-26-000166",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
     },
     {
       "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
-      "filing_date": "2026-12-01",
-      "description": "424B2",
+      "symbol": "V",
+      "company_name": "VISA INC.",
+      "form": "4",
+      "filing_date": "2026-12-02",
+      "description": "PRIMARY DOCUMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001193125-26-483608",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+      "accession_number": "0001403161-26-000165",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
     },
     {
       "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
-      "filing_date": "2026-12-01",
-      "description": "424B2",
+      "symbol": "V",
+      "company_name": "VISA INC.",
+      "form": "4",
+      "filing_date": "2026-12-02",
+      "description": "PRIMARY DOCUMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001193125-26-483583",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+      "accession_number": "0001403161-26-000164",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
     },
     {
       "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
-      "filing_date": "2026-12-01",
-      "description": "424B2",
+      "symbol": "V",
+      "company_name": "VISA INC.",
+      "form": "4",
+      "filing_date": "2026-12-02",
+      "description": "PRIMARY DOCUMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001193125-26-483573",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
-      "filing_date": "2026-12-01",
-      "description": "424B2",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001193125-26-483562",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+      "accession_number": "0001403161-26-000163",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
     },
     {
       "market": "US_GLOBAL",
@@ -3004,78 +3148,6 @@
     },
     {
       "market": "US_GLOBAL",
-      "symbol": "V",
-      "company_name": "VISA INC.",
-      "form": "4",
-      "filing_date": "2026-11-23",
-      "description": "PRIMARY DOCUMENT",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001403161-26-000157",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "V",
-      "company_name": "VISA INC.",
-      "form": "4",
-      "filing_date": "2026-11-23",
-      "description": "PRIMARY DOCUMENT",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001403161-26-000156",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "V",
-      "company_name": "VISA INC.",
-      "form": "4",
-      "filing_date": "2026-11-23",
-      "description": "PRIMARY DOCUMENT",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001403161-26-000155",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "V",
-      "company_name": "VISA INC.",
-      "form": "4",
-      "filing_date": "2026-11-23",
-      "description": "PRIMARY DOCUMENT",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001403161-26-000153",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "V",
-      "company_name": "VISA INC.",
-      "form": "4",
-      "filing_date": "2026-11-23",
-      "description": "PRIMARY DOCUMENT",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001403161-26-000152",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "V",
-      "company_name": "VISA INC.",
-      "form": "4",
-      "filing_date": "2026-11-23",
-      "description": "PRIMARY DOCUMENT",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001403161-26-000151",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
-    },
-    {
-      "market": "US_GLOBAL",
       "symbol": "BRK-B",
       "company_name": "BERKSHIRE HATHAWAY INC",
       "form": "4",
@@ -3145,6 +3217,18 @@
       "severity": "INFO",
       "accession_number": "0001193125-26-463989",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001067983"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "LLY",
+      "company_name": "ELI LILLY & Co",
+      "form": "4",
+      "filing_date": "2026-12-02",
+      "description": "FORM 4",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001724605-26-000009",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000059478"
     },
     {
       "market": "US_GLOBAL",
@@ -3276,18 +3360,6 @@
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "accession_number": "0001310215-26-000021",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000059478"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "LLY",
-      "company_name": "ELI LILLY & Co",
-      "form": "4",
-      "filing_date": "2026-11-10",
-      "description": "FORM 4",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001786054-26-000008",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000059478"
     },
     {
@@ -3835,6 +3907,30 @@
       "symbol": "CVX",
       "company_name": "CHEVRON CORP",
       "form": "4",
+      "filing_date": "2026-12-02",
+      "description": "PRIMARY DOCUMENT",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0000093410-26-000210",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000093410"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "CVX",
+      "company_name": "CHEVRON CORP",
+      "form": "4",
+      "filing_date": "2026-12-02",
+      "description": "PRIMARY DOCUMENT",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0000093410-26-000208",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000093410"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "CVX",
+      "company_name": "CHEVRON CORP",
+      "form": "4",
       "filing_date": "2026-11-25",
       "description": "PRIMARY DOCUMENT",
       "event_type": "INSIDER_TRADING",
@@ -3924,30 +4020,6 @@
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "accession_number": "0001950047-26-010532",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000093410"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "CVX",
-      "company_name": "CHEVRON CORP",
-      "form": "8-K",
-      "filing_date": "2026-10-30",
-      "description": "8-K",
-      "event_type": "MATERIAL_EVENT_8K",
-      "severity": "WARNING",
-      "accession_number": "0000093410-26-000196",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000093410"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "CVX",
-      "company_name": "CHEVRON CORP",
-      "form": "4",
-      "filing_date": "2026-10-21",
-      "description": "PRIMARY DOCUMENT",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0000093410-26-000194",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000093410"
     },
     {
@@ -4987,6 +5059,42 @@
     {
       "market": "VIETNAM",
       "symbols": [
+        "HCM"
+      ],
+      "title": "Tỷ phú Warren Buffett có một nhà máy chất xám ở TP.HCM: Hơn 3.500 kỹ sư, chiếm hơn một nửa nhân sự toàn cầu, mỗi năm làm hàng chục nghìn dự án cho khách Anh, Bắc Mỹ, Úc",
+      "summary": "Hơn 3.500 kỹ sư và chuyên viên tại khu chế xuất Tân Thuận (TP.HCM) đang làm dự toán, bản vẽ và thiết kế kết cấu cho các công trình ở Úc, Mỹ, Anh. Họ làm việc cho MiTek, công ty thuộc Berkshire Hathaway của Warren Buffett...",
+      "event_type": "NGHI_QUYET_HDQT_DU_AN",
+      "severity": "INFO",
+      "published_at": "Thu, 03 Dec 26 00:03:00 +0700",
+      "source_url": "https://cafef.vn/ty-phu-warren-buffett-co-mot-nha-may-chat-xam-o-tphcm-hon-3500-ky-su-chiem-hon-mot-nua-nhan-su-toan-cau-moi-nam-lam-hang-chuc-nghin-du-an-cho-khach-anh-bac-my-uc-188261202142108551.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "CEO"
+      ],
+      "title": "VinCons cán mốc 160.000 nhân sự, CEO Nguyễn Hồng Phong phát động chiến dịch chưa từng có",
+      "summary": "Tổng Giám đốc VinCons Nguyễn Hồng Phong cho rằng quy mô nhân sự lớn không còn là lợi thế đủ để doanh nghiệp duy trì vị thế dẫn đầu. Công ty sẽ tập trung cải tổ công nghệ, bộ máy vận hành và chất lượng nhân lực....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Thu, 03 Dec 26 00:02:00 +0700",
+      "source_url": "https://cafef.vn/vincons-can-moc-160000-nhan-su-ceo-nguyen-hong-phong-phat-dong-chien-dich-chua-tung-co-188261202212157527.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "CEO"
+      ],
+      "title": "Huyền thoại Warren Buffett và thương vụ đặc biệt: Từ chiếc chuyên cơ cũ giá 6,7 triệu USD đến đế chế 1.100 máy bay hiện diện tại hơn 150 quốc gia",
+      "summary": "Từng không đồng tình với việc các CEO chi nhiều tiền mua chuyên cơ, Warren Buffett sau đó lại trở thành khách hàng trung thành và thực hiện thương vụ thâu tóm trị giá 725 triệu USD trong lĩnh vực này....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Wed, 02 Dec 26 22:22:00 +0700",
+      "source_url": "https://cafef.vn/huyen-thoai-warren-buffett-va-thuong-vu-dac-biet-tu-chiec-chuyen-co-cu-gia-67-trieu-usd-den-de-che-1100-may-bay-hien-dien-tai-hon-150-quoc-gia-188261202222302655.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
         "PNJ"
       ],
       "title": "Tổng giám đốc PNJ lại lên tiếng: Thừa nhận thiếu tiền mua lại kim cương, tính dùng 8.300 tỷ đồng hàng tồn kho xử lý khủng hoảng, lỗ 150 tỷ đồng/tháng",
@@ -5035,14 +5143,27 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "HCM"
+        "MBS"
       ],
-      "title": "Điện Máy Xanh giải thể 4 chi nhánh tại TP.HCM, có cửa hàng đã kinh doanh hơn 15 năm",
-      "summary": "Trong bối cảnh doanh thu tăng trưởng 28% sau 10 tháng đầu năm, Điện Máy Xanh tiếp tục điều chỉnh mạng lưới kinh doanh tại thị trường trong nước....",
-      "event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "severity": "CRITICAL",
-      "published_at": "Tue, 01 Dec 26 10:01:00 +0700",
-      "source_url": "https://cafef.vn/dien-may-xanh-giai-the-4-chi-nhanh-tai-tphcm-co-cua-hang-da-kinh-doanh-hon-15-nam-188261201095701214.chn"
+      "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
+      "summary": "Theo MBS, yếu tố mùa vụ tích cực cùng những điểm tựa từ chính sách vĩ mô trong nước có thể hỗ trợ thị trường xuất hiện nhịp hồi phục trong tháng cuối năm....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Thu, 03 Dec 26 00:02:00 +0700",
+      "source_url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "CEO",
+        "PNJ"
+      ],
+      "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
+      "summary": "CEO PNJ nói doanh nghiệp đã xử lý từng làn sóng khách hàng bằng nguồn lực trước mắt, người sau chấp nhận cách giải quyết kém thuận lợi hơn, đó là sai lầm chính sách....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Wed, 02 Dec 26 22:24:00 +0700",
+      "source_url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn"
     },
     {
       "market": "VIETNAM",
@@ -5080,6 +5201,18 @@
       "severity": "INFO",
       "published_at": "Wed, 02 Dec 26 16:53:00 +0700",
       "source_url": "https://cafef.vn/tong-giam-doc-pnj-thua-nhan-chung-toi-da-sai-trong-cach-xu-ly-thu-doi-sau-khung-hoang-188261202152720438.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "VNM"
+      ],
+      "title": "Khối ngoại bán ròng hơn 1.500 tỷ đồng trong phiên 2/12",
+      "summary": "Ở chiều mua, VNM được khối ngoại mua ròng mạnh nhất với giá trị 57,6 tỷ đồng....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Wed, 02 Dec 26 15:45:00 +0700",
+      "source_url": "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-bi-khoi-ngoai-xa-hon-850-ty-dong-phien-2-12-188261202152317494.chn"
     },
     {
       "market": "VIETNAM",
@@ -5158,12 +5291,12 @@
       "symbols": [
         "PNJ"
       ],
-      "title": "PNJ đổi chính sách trả tiền khi mua lại vàng, kim cương",
-      "summary": "Từ 1/12, nhóm trang sức vàng gồm trang sức Ý, dây chuyền, trang sức không gắn đá, CZ/ECZ, vàng miếng và quà tặng sưu tầm được thu đổi theo công thức trọng lượng vàng nhân với giá vàng tại thời điểm giao dịch. Với nhóm tr...",
+      "title": "Giá vàng miếng, vàng nhẫn trơn ngày 3/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+      "summary": "Trước đó, kết phiên 2/12, giá bán vàng miếng phổ biến ở mức 134,9 triệu đồng/lượng, giá bán vàng nhẫn trơn phổ biến ở mức 133,2–134,7 triệu đồng/lượng....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Tue, 01 Dec 26 13:48:00 +0700",
-      "source_url": "https://cafef.vn/pnj-doi-chinh-sach-tra-tien-khi-mua-lai-vang-kim-cuong-188261201134826357.chn"
+      "published_at": "Thu, 03 Dec 26 03:14:00 +0700",
+      "source_url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-3-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261202234403265.chn"
     },
     {
       "market": "VIETNAM",
@@ -5313,44 +5446,6 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "HDB",
-        "STB",
-        "VPB"
-      ],
-      "title": "Cuộc đua tìm kiếm cổ phiếu ngân hàng được yêu thích nhất năm 2026: VPB bứt tốc, STB và HDB cạnh tranh sít sao",
-      "summary": "Sau gần 5 ngày mở cổng bình chọn FChoice Awards 2026, hạng mục Cổ phiếu ngân hàng của năm đã thu hút hơn 4.400 lượt bình chọn....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Tue, 01 Dec 26 07:00:00 +0700",
-      "source_url": "https://cafef.vn/cuoc-dua-tim-kiem-co-phieu-ngan-hang-duoc-yeu-thich-nhat-nam-2026-vpb-but-toc-stb-va-hdb-canh-tranh-sit-sao-18826113023230171.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "TCB"
-      ],
-      "title": "ĐHĐCĐ Techcombank thông qua kế hoạch thành lập ngân hàng tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC)",
-      "summary": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam (Techcombank, HOSE: TCB) công bố Đại hội đồng cổ đông (ĐHĐCĐ) đã thông qua kế hoạch thành lập ngân hàng thương mại trách nhiệm hữu hạn một thành viên do Techcombank sở hữu ...",
-      "event_type": "NGHI_QUYET_HDQT_DU_AN",
-      "severity": "INFO",
-      "published_at": "Mon, 30 Nov 26 22:17:00 +0700",
-      "source_url": "https://cafef.vn/dhdcd-techcombank-thong-qua-ke-hoach-thanh-lap-ngan-hang-tai-trung-tam-tai-chinh-quoc-te-viet-nam-vifc-188261130221832279.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "ACB"
-      ],
-      "title": "Nóng: Moody's nâng xếp hạng tín nhiệm của Vietcombank, BIDV, Agribank, VietinBank, ACB, SeABank, VPBank và Techcombank",
-      "summary": "Moody's vừa nâng xếp hạng tiền gửi và nhà phát hành dài hạn của Vietcombank, BIDV, Agribank, VietinBank, ACB, SeABank, VPBank và Techcombank sau khi nâng xếp hạng tín nhiệm quốc gia của Việt Nam....",
-      "event_type": "ESOP_PHAT_HANH",
-      "severity": "WARNING",
-      "published_at": "Mon, 30 Nov 26 22:12:00 +0700",
-      "source_url": "https://cafef.vn/nong-moodys-nang-xep-hang-tin-nhiem-cua-vietcombank-bidv-agribank-vietinbank-acb-seabank-vpbank-va-techcombank-188261130221317368.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
         "HHV"
       ],
       "title": "Hạ tầng giao thông Đèo Cả dự chi 370 tỷ đồng để tăng sở hữu tại ICV Việt Nam",
@@ -5400,38 +5495,14 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "HCM"
+        "CEO"
       ],
-      "title": "TP.HCM tháo gỡ khó khăn, vướng mắc 429 công trình, dự án tồn đọng",
-      "summary": "TP.HCM yêu cầu 7 cơ quan, đơn vị tập trung xử lý 429 công trình, dự án còn tồn đọng trên địa bàn TP; hoàn thành trước ngày 15/12/2026....",
-      "event_type": "NGHI_QUYET_HDQT_DU_AN",
-      "severity": "INFO",
-      "published_at": "Wed, 02 Dec 26 10:39:00 +0700",
-      "source_url": "https://cafef.vn/tphcm-thao-go-kho-khan-vuong-mac-429-cong-trinh-du-an-ton-dong-188261202095724397.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "HCM"
-      ],
-      "title": "Siêu cầu vượt biển đầu tiên trong lịch sử, rút ngắn thời gian di chuyển từ 2 tiếng còn 10 phút, do doanh nghiệp của tỷ phú Phạm Nhật Vượng đầu tư vừa có bước tiến quan trọng",
-      "summary": "TP.HCM vừa chọn phương án kiến trúc cho tuyến đường vượt biển kết nối Cần Giờ - Vũng Tàu, với điểm nhấn là những cửa hầm mang hình dáng đóa sen giữa biển....",
+      "title": "Những điều khiến tỷ phú Warren Buffett trở nên khác biệt",
+      "summary": "Ngày thứ Ba (1/12), tỷ phú Warren Buffett, cựu CEO tập đoàn Berkshire Hathaway, qua đời ở tuổi 96, để lại di sản không chỉ là khối tài sản 158 tỷ USD mà còn là những phẩm chất như kiên nhẫn, cần mẫn và khiêm tốn......",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Wed, 02 Dec 26 10:24:00 +0700",
-      "source_url": "https://cafef.vn/sieu-cau-vuot-bien-co-thap-hoa-sen-dau-tien-trong-lich-su-rut-ngan-thoi-gian-di-chuyen-tu-2-tieng-con-10-phut-do-doanh-nghiep-cua-ty-phu-pham-nhat-vuong-dau-tu-vua-co-buoc-tien-quan-trong-18826120210212567.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "HCM"
-      ],
-      "title": "Nghệ thuật tinh chọn kiến tạo chuẩn sống chuyên gia tại Norton Park",
-      "summary": "Từ tâm huyết, kinh nghiệm của những nhà phát triển quốc tế, Norton Park kiến tạo một miền sống mới giữa tâm điểm tăng trưởng phía Bắc TP.HCM, nơi nhịp năng động chạm nhịp cân bằng, tiện nghi song hành cùng thiên nhiên và...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Wed, 02 Dec 26 08:00:00 +0700",
-      "source_url": "https://cafef.vn/nghe-thuat-tinh-chon-kien-tao-chuan-song-chuyen-gia-tai-norton-park-188261201144912662.chn"
+      "published_at": "Wed, 02 Dec 2026 12:27:20 GMT",
+      "source_url": "https://vneconomy.vn/nhung-dieu-khien-ty-phu-warren-buffett-tro-nen-khac-biet.htm"
     },
     {
       "market": "VIETNAM",
@@ -5576,6 +5647,30 @@
       "severity": "INFO",
       "published_at": "Fri, 27 Nov 2026 03:11:52 GMT",
       "source_url": "https://vneconomy.vn/vib-ghi-dau-an-doi-moi-sang-tao-trong-mang-the-tin-dung-voi-4-giai-thuong-tu-visa.htm"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "SHB"
+      ],
+      "title": "Loạt ngân hàng huy động hàng tỷ USD vốn ngoại",
+      "summary": "Techcombank mới vay hợp vốn 1,45 tỷ USD, còn SHB phát hành trái phiếu bằng đôla Singapore, nối dài danh sách nhà băng tìm nguồn vốn quốc tế....",
+      "event_type": "ESOP_PHAT_HANH",
+      "severity": "WARNING",
+      "published_at": "Thu, 03 Dec 2026 06:00:00 +0700",
+      "source_url": "https://vnexpress.net/loat-ngan-hang-huy-dong-hang-ty-usd-von-ngoai-5151574.html"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HCM"
+      ],
+      "title": "Đề xuất 9 thành phố lớn 'phấn đấu chuyển 100% xe ôm công nghệ sang điện'",
+      "summary": "Thay vì \"bắt buộc\", Bộ Xây dựng vừa điều chỉnh đề xuất, từ nay đến 2030, Hà Nội, TP HCM, Hải Phòng, Đà Nẵng, Cần Thơ, Huế, Đồng Nai, Quảng Ninh và Bắc Ninh \"phấn đấu chuyển đổi 100% xe máy công nghệ, taxi sang điện\"....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Wed, 02 Dec 2026 19:29:22 +0700",
+      "source_url": "https://vnexpress.net/de-xuat-9-thanh-pho-lon-phan-dau-chuyen-100-xe-om-cong-nghe-sang-dien-5151590.html"
     },
     {
       "market": "VIETNAM",
