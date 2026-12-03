@@ -1,6 +1,6 @@
 # RADAR CÔNG BỐ THÔNG TIN & SEC EDGAR FILINGS (35 US LEADERS)
-> **Thời gian quét:** 2026-12-03 07:18:15  
-> **Số lượng hồ sơ ghi nhận:** 380 hồ sơ SEC chính thức  
+> **Thời gian quét:** 2026-12-03 22:49:04  
+> **Số lượng hồ sơ ghi nhận:** 384 hồ sơ SEC chính thức  
 
 | Ticker | Loại Form | Mức Độ | Ngày Nộp | Mô Tả Hồ Sơ | Đường Dẫn SEC |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -14,7 +14,6 @@
 | **NVDA** | `4` | ℹ️ INFO | 2026-10-09 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
 | **NVDA** | `4` | ℹ️ INFO | 2026-09-23 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
 | **NVDA** | `4` | ℹ️ INFO | 2026-09-22 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
-| **NVDA** | `144` | ℹ️ INFO | 2026-09-21 | SEC Form 144 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
 | **AAPL** | `4` | ℹ️ INFO | 2026-11-30 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **AAPL** | `144` | ℹ️ INFO | 2026-11-27 | SEC Form 144 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **AAPL** | `4` | ℹ️ INFO | 2026-11-25 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
@@ -37,8 +36,9 @@
 | **MSFT** | `8-K` | ⚠️ WARNING | 2026-11-05 | 8-K | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `8-K` | ⚠️ WARNING | 2026-11-04 | 8-K | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `424B2` | ℹ️ INFO | 2026-11-02 | 424B2 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
+| **GOOGL** | `4` | ℹ️ INFO | 2026-12-02 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
+| **GOOGL** | `4` | ℹ️ INFO | 2026-12-02 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `144` | ℹ️ INFO | 2026-12-01 | SEC Form 144 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
-| **GOOGL** | `4` | ℹ️ INFO | 2026-11-30 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-11-30 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-11-30 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-11-30 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
