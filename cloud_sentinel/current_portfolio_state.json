@@ -160,7 +160,7 @@
     }
   ],
   "tactical_regime": "PATIENT_PREDATOR_100_CASH_STANDDOWN",
-  "last_updated": "2026-12-04 20:40:47",
+  "last_updated": "2026-12-05 06:23:20",
   "tcbs_mcp_url": "https://mcp.tcbs.com.vn/mcp/tcinvest/",
   "current_campaign_phase": "ROUND_1_COMPLETED_100_CASH_WAITING_ROUND_2",
   "initial_capital_vnd": 20000000.0,
@@ -205,17 +205,17 @@
     }
   ],
   "temporal_context": {
-    "timestamp_iso": "2026-12-04T20:40:47.584301",
-    "date_str": "2026-12-04",
-    "date_vn": "04/12/2026",
-    "time_vn": "20:40:47",
-    "weekday_index": 4,
-    "weekday_vn": "Thứ Sáu",
-    "full_time_label_vn": "20:40:47 Thứ Sáu, ngày 04/12/2026",
-    "market_phase": "AFTER_HOURS_CLOSED",
-    "market_phase_vn": "Ngoài giờ giao dịch (Thứ Sáu sau 15h00) — Sàn HOSE/HNX đã đóng cửa",
+    "timestamp_iso": "2026-12-05T06:23:20.775978",
+    "date_str": "2026-12-05",
+    "date_vn": "05/12/2026",
+    "time_vn": "06:23:20",
+    "weekday_index": 5,
+    "weekday_vn": "Thứ Bảy",
+    "full_time_label_vn": "06:23:20 Thứ Bảy, ngày 05/12/2026",
+    "market_phase": "WEEKEND_CLOSED",
+    "market_phase_vn": "Nghỉ cuối tuần (Thứ Bảy) — Sàn HOSE/HNX đóng cửa, 0% rủi ro biến động",
     "is_trading_hours": false,
-    "next_session_note": "Hệ thống thực hiện kiểm toán EOD, rà soát BCTC và chuẩn bị cho phiên kế tiếp."
+    "next_session_note": "Phiên giao dịch tiếp theo mở cửa lúc 09:00 sáng Thứ Hai."
   },
   "debt_vnd": 0.0
 }
