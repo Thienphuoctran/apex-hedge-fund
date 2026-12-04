@@ -1,11 +1,11 @@
 {
   "session_date": "2026-12-04",
-  "recorded_at": "2026-12-04 05:30:12",
+  "recorded_at": "2026-12-04 08:52:04",
   "total_stocks_scanned": 145,
   "total_sectors_scanned": 18,
   "market_breadth": {
     "pct_stocks_above_ma20": 9.7,
-    "pct_stocks_above_ma200": 8.3,
+    "pct_stocks_above_ma200": 7.6,
     "bctc_verified_count": 145,
     "bctc_unverified_list": [],
     "accounting_clean_count": 75,
@@ -25,7 +25,7 @@
     },
     {
       "sector_name": "Điện & Hạ Tầng Năng Lượng",
-      "score": 40.9,
+      "score": 40.8,
       "stage": "LAGGING (Ngành Yếu / Dòng Tiền Rút Ra)",
       "top_picks": [
         "NT2",
@@ -46,12 +46,12 @@
       "top_picks": [
         "OCB",
         "HDB",
-        "NAB"
+        "MSB"
       ]
     },
     {
       "sector_name": "Hóa Chất Cơ Bản & Phân Bón",
-      "score": 36.8,
+      "score": 36.9,
       "stage": "LAGGING (Ngành Yếu / Dòng Tiền Rút Ra)",
       "top_picks": [
         "BFC",
@@ -70,15 +70,15 @@
       "price": 45600.0,
       "rs_rating": 16,
       "rejected_by": "Ban 3 VN (VSA/RS) & Ban 4 VN (Capital Fit)",
-      "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,600 ₫) đang gãy dưới MA20 (50,330 ₫), sức mạnh giá RS rơi xuống 16/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 465781.41% NAV."
+      "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,600 ₫) đang gãy dưới MA20 (50,392 ₫), sức mạnh giá RS rơi xuống 16/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 465781.41% NAV."
     },
     {
       "code": "DGC",
       "name": "Tập đoàn Hóa chất Đức Giang",
       "price": 33800.0,
-      "rs_rating": 39,
+      "rs_rating": 40,
       "rejected_by": "Ban 3 VN (Wyckoff/RS)",
-      "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 39/99, giá 33,800 ₫ dưới MA20 32,738 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
+      "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 40/99, giá 33,800 ₫ dưới MA20 32,575 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
     },
     {
       "code": "MWG",

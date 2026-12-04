@@ -3,7 +3,7 @@
   "account_id": "105C307855",
   "chairman": "Trần Quốc Thiên Phước",
   "created_at": "2026-11-07 16:06:36",
-  "last_updated": "2026-12-04 05:30:12",
+  "last_updated": "2026-12-04 08:52:04",
   "historical_campaigns_completed": [
     {
       "campaign_id": "CAMPAIGN-VN-ROUND-01",
@@ -4443,12 +4443,12 @@
     },
     "2026-12-04": {
       "session_date": "2026-12-04",
-      "recorded_at": "2026-12-04 05:30:12",
+      "recorded_at": "2026-12-04 08:52:04",
       "total_stocks_scanned": 145,
       "total_sectors_scanned": 18,
       "market_breadth": {
         "pct_stocks_above_ma20": 9.7,
-        "pct_stocks_above_ma200": 8.3,
+        "pct_stocks_above_ma200": 7.6,
         "bctc_verified_count": 145,
         "bctc_unverified_list": [],
         "accounting_clean_count": 75,
@@ -4468,7 +4468,7 @@
         },
         {
           "sector_name": "Điện & Hạ Tầng Năng Lượng",
-          "score": 40.9,
+          "score": 40.8,
           "stage": "LAGGING (Ngành Yếu / Dòng Tiền Rút Ra)",
           "top_picks": [
             "NT2",
@@ -4489,12 +4489,12 @@
           "top_picks": [
             "OCB",
             "HDB",
-            "NAB"
+            "MSB"
           ]
         },
         {
           "sector_name": "Hóa Chất Cơ Bản & Phân Bón",
-          "score": 36.8,
+          "score": 36.9,
           "stage": "LAGGING (Ngành Yếu / Dòng Tiền Rút Ra)",
           "top_picks": [
             "BFC",
@@ -4513,15 +4513,15 @@
           "price": 45600.0,
           "rs_rating": 16,
           "rejected_by": "Ban 3 VN (VSA/RS) & Ban 4 VN (Capital Fit)",
-          "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,600 ₫) đang gãy dưới MA20 (50,330 ₫), sức mạnh giá RS rơi xuống 16/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 465781.41% NAV."
+          "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,600 ₫) đang gãy dưới MA20 (50,392 ₫), sức mạnh giá RS rơi xuống 16/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 465781.41% NAV."
         },
         {
           "code": "DGC",
           "name": "Tập đoàn Hóa chất Đức Giang",
           "price": 33800.0,
-          "rs_rating": 39,
+          "rs_rating": 40,
           "rejected_by": "Ban 3 VN (Wyckoff/RS)",
-          "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 39/99, giá 33,800 ₫ dưới MA20 32,738 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
+          "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 40/99, giá 33,800 ₫ dưới MA20 32,575 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
         },
         {
           "code": "MWG",
@@ -4572,8 +4572,8 @@
   },
   "active_council_resolutions": {
     "resolution_id": "APEX-COUNCIL-11DEPT-ADAPTIVE-2026-12-04",
-    "generated_at": "05:29:55 Thứ Sáu, ngày 04/12/2026",
-    "execution_time_seconds": 17.41,
+    "generated_at": "08:51:39 Thứ Sáu, ngày 04/12/2026",
+    "execution_time_seconds": 24.99,
     "account_id": "105C307855",
     "account_cash_vnd": 979.0,
     "account_nav_vnd": 20051117.0,
@@ -4996,7 +4996,7 @@
       "total_stocks_scanned": 145,
       "total_sectors_covered": 18,
       "pct_above_ma20": 9.7,
-      "pct_above_ma200": 8.3,
+      "pct_above_ma200": 7.6,
       "emerging_rising_stocks_count": 0
     },
     "previous_session_continuity": {
@@ -5093,15 +5093,15 @@
         "price": 45600.0,
         "rs_rating": 16,
         "rejected_by": "Ban 3 VN (VSA/RS) & Ban 4 VN (Capital Fit)",
-        "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,600 ₫) đang gãy dưới MA20 (50,330 ₫), sức mạnh giá RS rơi xuống 16/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 465781.41% NAV."
+        "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,600 ₫) đang gãy dưới MA20 (50,392 ₫), sức mạnh giá RS rơi xuống 16/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 465781.41% NAV."
       },
       {
         "code": "DGC",
         "name": "Tập đoàn Hóa chất Đức Giang",
         "price": 33800.0,
-        "rs_rating": 39,
+        "rs_rating": 40,
         "rejected_by": "Ban 3 VN (Wyckoff/RS)",
-        "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 39/99, giá 33,800 ₫ dưới MA20 32,738 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
+        "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 40/99, giá 33,800 ₫ dưới MA20 32,575 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
       },
       {
         "code": "MWG",
@@ -5153,13 +5153,13 @@
     "FPT": {
       "rejected_on": "2026-12-04",
       "price_at_rejection": 45600.0,
-      "reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,600 ₫) đang gãy dưới MA20 (50,330 ₫), sức mạnh giá RS rơi xuống 16/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 465781.41% NAV.",
+      "reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,600 ₫) đang gãy dưới MA20 (50,392 ₫), sức mạnh giá RS rơi xuống 16/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 465781.41% NAV.",
       "rejected_by_department": "Ban 3 VN (VSA/RS) & Ban 4 VN (Capital Fit)"
     },
     "DGC": {
       "rejected_on": "2026-12-04",
       "price_at_rejection": 33800.0,
-      "reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 39/99, giá 33,800 ₫ dưới MA20 32,738 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá.",
+      "reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 40/99, giá 33,800 ₫ dưới MA20 32,575 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá.",
       "rejected_by_department": "Ban 3 VN (Wyckoff/RS)"
     },
     "MWG": {
@@ -5195,14 +5195,14 @@
   },
   "handover_briefing_for_next_session": {
     "generated_from_session": "2026-12-04",
-    "generated_at": "2026-12-04 05:30:12",
+    "generated_at": "2026-12-04 08:52:04",
     "account_cash_vnd": 979.0,
     "portfolio_status": "ALL_CASH_STANDDOWN",
     "what_we_did_last_session": "Phiên 2026-12-04: Hệ thống đã quét toàn diện 145 cổ phiếu thuộc 18 nhóm ngành trên 3 sàn HOSE/HNX/UPCoM. 10 Phòng ban đã họp tranh biện trực tiếp, loại bỏ thói quen chỉ nhìn vào 4 mã cũ (hạ bậc FPT do RS=18 gãy MA20, hạ bậc DGC do RS=22 yếu, loại MWG/FRT khỏi danh mục mua trực tiếp do 1 lô 100 CP chiếm >35% vốn 20M). Đã tuyển chọn bộ Tầm ngắm Vòng 2 đa ngành có RS 81-96 và BCTC hạng AAA/AA vừa khít quy mô vốn 20.16 triệu VNĐ.",
     "Priority_Watchlist_To_Track_Next_Session": [],
     "Rejected_Stocks_Do_Not_Repropose_Unless_Reversal": [
-      "FPT (Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,600 ₫) đang gãy dưới MA20 (50,330 ₫), sức mạnh giá RS rơi xuống 16/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 465781.41% NAV.)",
-      "DGC (Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 39/99, giá 33,800 ₫ dưới MA20 32,738 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá.)",
+      "FPT (Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,600 ₫) đang gãy dưới MA20 (50,392 ₫), sức mạnh giá RS rơi xuống 16/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 465781.41% NAV.)",
+      "DGC (Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 40/99, giá 33,800 ₫ dưới MA20 32,575 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá.)",
       "MWG (Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 67,500 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 689479.06% tổng NAV (6,750,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30.)",
       "FRT (Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 150,400 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 1536261.49% tổng NAV (15,040,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30.)",
       "DIG (Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 9,500 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 97037.79% tổng NAV (950,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30.)",

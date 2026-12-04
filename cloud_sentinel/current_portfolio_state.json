@@ -160,7 +160,7 @@
     }
   ],
   "tactical_regime": "PATIENT_PREDATOR_100_CASH_STANDDOWN",
-  "last_updated": "2026-12-04 05:30:12",
+  "last_updated": "2026-12-04 08:52:04",
   "tcbs_mcp_url": "https://mcp.tcbs.com.vn/mcp/tcinvest/",
   "current_campaign_phase": "ROUND_1_COMPLETED_100_CASH_WAITING_ROUND_2",
   "initial_capital_vnd": 20000000.0,
@@ -205,13 +205,13 @@
     }
   ],
   "temporal_context": {
-    "timestamp_iso": "2026-12-04T05:30:12.511586",
+    "timestamp_iso": "2026-12-04T08:52:04.096143",
     "date_str": "2026-12-04",
     "date_vn": "04/12/2026",
-    "time_vn": "05:30:12",
+    "time_vn": "08:52:04",
     "weekday_index": 4,
     "weekday_vn": "Thứ Sáu",
-    "full_time_label_vn": "05:30:12 Thứ Sáu, ngày 04/12/2026",
+    "full_time_label_vn": "08:52:04 Thứ Sáu, ngày 04/12/2026",
     "market_phase": "PRE_MARKET_PREPARATION",
     "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Sáu) — Chuẩn bị kế hoạch tác chiến",
     "is_trading_hours": false,
