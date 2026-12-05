@@ -1,7 +1,7 @@
 {
   "resolution_id": "APEX-COUNCIL-11DEPT-ADAPTIVE-2026-12-05",
-  "generated_at": "06:23:01 Thứ Bảy, ngày 05/12/2026",
-  "execution_time_seconds": 19.26,
+  "generated_at": "11:52:53 Thứ Bảy, ngày 05/12/2026",
+  "execution_time_seconds": 23.99,
   "account_id": "105C307855",
   "account_cash_vnd": 979.0,
   "account_nav_vnd": 20051117.0,
@@ -429,8 +429,8 @@
   },
   "previous_session_continuity": {
     "has_previous_memory": true,
-    "last_session_date": "2026-12-04",
-    "what_we_did_last_session": "Phiên 2026-12-04: Hệ thống đã quét toàn diện 145 cổ phiếu thuộc 18 nhóm ngành trên 3 sàn HOSE/HNX/UPCoM. 10 Phòng ban đã họp tranh biện trực tiếp, loại bỏ thói quen chỉ nhìn vào 4 mã cũ (hạ bậc FPT do RS=18 gãy MA20, hạ bậc DGC do RS=22 yếu, loại MWG/FRT khỏi danh mục mua trực tiếp do 1 lô 100 CP chiếm >35% vốn 20M). Đã tuyển chọn bộ Tầm ngắm Vòng 2 đa ngành có RS 81-96 và BCTC hạng AAA/AA vừa khít quy mô vốn 20.16 triệu VNĐ.",
+    "last_session_date": "2026-12-05",
+    "what_we_did_last_session": "Phiên 2026-12-05: Hệ thống đã quét toàn diện 145 cổ phiếu thuộc 18 nhóm ngành trên 3 sàn HOSE/HNX/UPCoM. 10 Phòng ban đã họp tranh biện trực tiếp, loại bỏ thói quen chỉ nhìn vào 4 mã cũ (hạ bậc FPT do RS=18 gãy MA20, hạ bậc DGC do RS=22 yếu, loại MWG/FRT khỏi danh mục mua trực tiếp do 1 lô 100 CP chiếm >35% vốn 20M). Đã tuyển chọn bộ Tầm ngắm Vòng 2 đa ngành có RS 81-96 và BCTC hạng AAA/AA vừa khít quy mô vốn 20.16 triệu VNĐ.",
     "priority_watchlist": [],
     "rejected_stocks": [
       "FPT (Hạ bậc khỏi danh sách mua ngay: Giá thực tế (46,800 ₫) đang gãy dưới MA20 (50,390 ₫), sức mạnh giá RS rơi xuống 18/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 478038.82% NAV.)",
