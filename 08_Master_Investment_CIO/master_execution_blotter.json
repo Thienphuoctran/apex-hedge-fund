@@ -1,7 +1,7 @@
 {
   "report_title": "Apex Master CIO Final Investment Decision & Execution Blotter",
-  "generated_at_utc": "2026-12-06T04:30:29.505441+00:00",
-  "trading_date": "2026-12-06",
+  "generated_at_utc": "2026-12-06T22:51:11.660058+00:00",
+  "trading_date": "2026-12-07",
   "cio_desk_verdict": "100% TIỀN MẶT (979 ₫) — ĐÃ TẤT TOÁN VÒNG 1 (LÃI RÒNG +51,117 ₫) & ĐỢI TẦM NGẮM VÒNG 2",
   "active_market_regime": {
     "as_of_date": "2026-11-20",
@@ -723,20 +723,20 @@
     "sandbox_math_verified": true,
     "portfolio_allocation_verified": "100% TIỀN MẶT (979 VNĐ) | 0 CP NẮM GIỮ | LÃI ĐÃ CHỐT +51,117 VNĐ",
     "max_risk_locked_pct": 0.0,
-    "timestamp": "11:30:29 Chủ Nhật, ngày 06/12/2026"
+    "timestamp": "05:51:11 Thứ Hai, ngày 07/12/2026"
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-06T11:30:29.504122",
-    "date_str": "2026-12-06",
-    "date_vn": "06/12/2026",
-    "time_vn": "11:30:29",
-    "weekday_index": 6,
-    "weekday_vn": "Chủ Nhật",
-    "full_time_label_vn": "11:30:29 Chủ Nhật, ngày 06/12/2026",
-    "market_phase": "WEEKEND_CLOSED",
-    "market_phase_vn": "Nghỉ cuối tuần (Chủ Nhật) — Sàn HOSE/HNX đóng cửa, 0% rủi ro biến động",
+    "timestamp_iso": "2026-12-07T05:51:11.658755",
+    "date_str": "2026-12-07",
+    "date_vn": "07/12/2026",
+    "time_vn": "05:51:11",
+    "weekday_index": 0,
+    "weekday_vn": "Thứ Hai",
+    "full_time_label_vn": "05:51:11 Thứ Hai, ngày 07/12/2026",
+    "market_phase": "PRE_MARKET_PREPARATION",
+    "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Hai) — Chuẩn bị kế hoạch tác chiến",
     "is_trading_hours": false,
-    "next_session_note": "Phiên giao dịch tiếp theo mở cửa lúc 09:00 sáng Thứ Hai."
+    "next_session_note": "Đợi qua 09:15 (sau ATO) để quan sát cung cầu thực chất."
   },
   "completed_orders_history": [
     {
