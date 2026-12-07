@@ -160,7 +160,7 @@
     }
   ],
   "tactical_regime": "PATIENT_PREDATOR_100_CASH_STANDDOWN",
-  "last_updated": "2026-12-07 05:51:11",
+  "last_updated": "2026-12-07 11:51:09",
   "tcbs_mcp_url": "https://mcp.tcbs.com.vn/mcp/tcinvest/",
   "current_campaign_phase": "ROUND_1_COMPLETED_100_CASH_WAITING_ROUND_2",
   "initial_capital_vnd": 20000000.0,
@@ -205,17 +205,17 @@
     }
   ],
   "temporal_context": {
-    "timestamp_iso": "2026-12-07T05:51:11.658755",
+    "timestamp_iso": "2026-12-07T11:51:09.234807",
     "date_str": "2026-12-07",
     "date_vn": "07/12/2026",
-    "time_vn": "05:51:11",
+    "time_vn": "11:51:09",
     "weekday_index": 0,
     "weekday_vn": "Thứ Hai",
-    "full_time_label_vn": "05:51:11 Thứ Hai, ngày 07/12/2026",
-    "market_phase": "PRE_MARKET_PREPARATION",
-    "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Hai) — Chuẩn bị kế hoạch tác chiến",
+    "full_time_label_vn": "11:51:09 Thứ Hai, ngày 07/12/2026",
+    "market_phase": "LUNCH_BREAK",
+    "market_phase_vn": "Nghỉ trưa giữa hai phiên (Thứ Hai) — Sàn tạm nghỉ 11h30-13h00",
     "is_trading_hours": false,
-    "next_session_note": "Đợi qua 09:15 (sau ATO) để quan sát cung cầu thực chất."
+    "next_session_note": "Phiên chiều mở cửa lúc 13:00 (Hàng T+2.5 về tài khoản)."
   },
   "debt_vnd": 0.0
 }
