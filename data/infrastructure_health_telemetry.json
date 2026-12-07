@@ -1,6 +1,6 @@
 {
-  "audit_timestamp": "2026-12-07 11:51:17",
-  "audit_duration_seconds": 0.19,
+  "audit_timestamp": "2026-12-07 16:35:47",
+  "audit_duration_seconds": 0.34,
   "overall_infrastructure_health_score": 80,
   "health_verdict": "CẦN LƯU Ý",
   "appointed_officers": {
@@ -10,13 +10,13 @@
     "commissioner": "Chủ tịch HĐQT Trần Quốc Thiên Phước"
   },
   "check_1_report_counts_and_thresholds": {
-    "operational_institutional_reports": 686,
+    "operational_institutional_reports": 687,
     "total_markdown_documents": 949,
     "threshold_min": 50000,
     "threshold_max": 100000,
     "status": "GREEN_OPTIMAL_SQLITE_POWERED",
     "urgency": "OPTIMAL",
-    "action_guidance": "Hạ tầng V5.0 vận hành hoàn hảo với kiến trúc SQLite Lakehouse Vault (WAL Mode + FTS5 Search). Sức chứa an toàn lên tới 100,000 báo cáo (686 báo cáo thể chế / 949 tệp MD hiện có)."
+    "action_guidance": "Hạ tầng V5.0 vận hành hoàn hảo với kiến trúc SQLite Lakehouse Vault (WAL Mode + FTS5 Search). Sức chứa an toàn lên tới 100,000 báo cáo (687 báo cáo thể chế / 949 tệp MD hiện có)."
   },
   "check_2_directory_density": {
     "total_directories_scanned": 101,
@@ -53,7 +53,7 @@
     "status": "HEALTHY"
   },
   "check_4_git_repository_health": {
-    "git_directory_size_mb": 42.94,
+    "git_directory_size_mb": 42.97,
     "uncommitted_files_count": 13,
     "active_branch": "main",
     "status": "HEALTHY"
@@ -66,8 +66,8 @@
     "status": "HEALTHY"
   },
   "check_6_io_performance_latency": {
-    "json_directory_scan_latency_ms": 4.42,
-    "ssot_load_latency_ms": 0.17,
+    "json_directory_scan_latency_ms": 6.88,
+    "ssot_load_latency_ms": 0.18,
     "benchmark_passed": true,
     "status": "FAST_RESPONSIVE (<150ms)"
   },
@@ -102,7 +102,7 @@
           "SSOT_Portfolio: độ tươi đạt chuẩn (0.0h)"
         ],
         "failures": [],
-        "verified_at": "2026-12-07 11:51:17"
+        "verified_at": "2026-12-07 16:35:47"
       },
       "cbtt_gate": {
         "source": "CBTT_Radar",
@@ -113,7 +113,7 @@
           "CBTT_Radar: độ tươi đạt chuẩn (0.0h)"
         ],
         "failures": [],
-        "verified_at": "2026-12-07 11:51:17"
+        "verified_at": "2026-12-07 16:35:47"
       },
       "diagnostics_logged_events": 0,
       "overall_ok": false
