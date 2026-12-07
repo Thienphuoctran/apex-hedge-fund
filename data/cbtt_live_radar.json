@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-04T21:27:42.739557+00:00",
-  "scan_date": "2026-12-05",
-  "total_us_filings_count": 383,
-  "total_vn_announcements_count": 53,
+  "timestamp_utc": "2026-12-07T11:21:43.079018+00:00",
+  "scan_date": "2026-12-07",
+  "total_us_filings_count": 382,
+  "total_vn_announcements_count": 60,
   "ticker_filing_summary": {
     "NVDA": {
-      "latest_form": "4",
-      "latest_filing_date": "2026-11-23",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
+      "latest_form": "NT 10-Q",
+      "latest_filing_date": "2026-12-04",
+      "event_type": "EARNINGS_FINANCIAL_REPORT",
+      "severity": "CRITICAL",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001045810",
       "total_recent_filings": 10
     },
@@ -37,10 +37,10 @@
       "total_recent_filings": 11
     },
     "AMZN": {
-      "latest_form": "4",
-      "latest_filing_date": "2026-12-03",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
+      "latest_form": "8-K",
+      "latest_filing_date": "2026-12-04",
+      "event_type": "MATERIAL_EVENT_8K",
+      "severity": "WARNING",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001018724",
       "total_recent_filings": 12
     },
@@ -78,11 +78,11 @@
     },
     "JPM": {
       "latest_form": "424B2",
-      "latest_filing_date": "2026-12-04",
+      "latest_filing_date": "2026-12-07",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617",
-      "total_recent_filings": 12
+      "total_recent_filings": 11
     },
     "TSM": {
       "latest_form": "6-K",
@@ -146,7 +146,7 @@
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858",
-      "total_recent_filings": 11
+      "total_recent_filings": 12
     },
     "GS": {
       "latest_form": "424B2",
@@ -154,11 +154,11 @@
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982",
-      "total_recent_filings": 12
+      "total_recent_filings": 11
     },
     "V": {
-      "latest_form": "144",
-      "latest_filing_date": "2026-12-03",
+      "latest_form": "4",
+      "latest_filing_date": "2026-12-04",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161",
@@ -284,141 +284,101 @@
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000063908",
       "total_recent_filings": 11
     },
-    "FPT": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Cổ phiếu họ FPT bất ngờ nổi sóng: Chủ nhà thuốc Long Châu tăng kịch trần, FPT được kỳ vọng \"tái sinh\" với mức tăng hơn 72%",
+    "BSR": {
+      "latest_event_type": "NGHI_QUYET_HDQT_DU_AN",
+      "latest_title": "Bàn giao mặt bằng Dự án nâng cấp, mở rộng NMLD Dung Quất cho nhà thầu EPC",
       "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 15:21:00 +0700",
-      "source_url": "https://cafef.vn/co-phieu-ho-fpt-bat-ngo-noi-song-chu-nha-thuoc-long-chau-tang-kich-tran-fpt-duoc-ky-vong-tai-sinh-voi-muc-tang-hon-72-188261204151710124.chn",
-      "total_announcements": 10
-    },
-    "DXG": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Lãnh đạo Bluemarq Group mua 8,6 triệu cổ phiếu DXG",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 06:57:00 +0700",
-      "source_url": "https://cafef.vn/lanh-dao-bluemarq-group-mua-86-trieu-co-phieu-dxg-18826120406572188.chn",
+      "published_at": "Mon, 07 Dec 26 17:30:00 +0700",
+      "source_url": "https://cafef.vn/ban-giao-mat-bang-du-an-nang-cap-mo-rong-nmld-dung-quat-cho-nha-thau-epc-188261207172025141.chn",
       "total_announcements": 1
     },
     "HCM": {
       "latest_event_type": "NGHI_QUYET_HDQT_DU_AN",
-      "latest_title": "Động thổ trung tâm dữ liệu hơn 480 triệu USD tại TP.HCM, doanh nghiệp Việt Nam nắm 51% vốn",
+      "latest_title": "Tòa tháp biểu tượng của TP.HCM cắm cọc sâu tới 90 m để đỡ 123.680 tấn trên nền đất yếu: Móng bè dày 4 m, 4 tầng hầm đào từ trên xuống giúp rút ngắn ít nhất 1 năm thi công",
       "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 13:23:00 +0700",
-      "source_url": "https://cafef.vn/dong-tho-trung-tam-du-lieu-hon-480-trieu-usd-tai-tphcm-doanh-nghiep-viet-nam-nam-51-von-188261203132340575.chn",
-      "total_announcements": 8
+      "published_at": "Sun, 06 Dec 26 15:34:00 +0700",
+      "source_url": "https://cafef.vn/toa-thap-bieu-tuong-cua-tphcm-cam-coc-sau-toi-90-m-de-do-123680-tan-tren-nen-dat-yeu-mong-be-day-4-m-4-tang-ham-dao-tu-tren-xuong-giup-rut-ngan-it-nhat-1-nam-thi-cong-188261206153526663.chn",
+      "total_announcements": 14
     },
-    "PNJ": {
+    "DIG": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Chuyên gia về ‘thâu tóm’ doanh nghiệp nhắc khéo tới PNJ",
+      "latest_title": "DIG miễn nhiệm một Phó Tổng giám đốc và Chủ tịch Uỷ ban Kiểm toán",
       "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 09:32:00 +0700",
-      "source_url": "https://cafef.vn/chuyen-gia-ve-thau-tom-doanh-nghiep-nhac-kheo-toi-pnj-188261203093308407.chn",
-      "total_announcements": 7
+      "published_at": "Sun, 06 Dec 26 12:14:00 +0700",
+      "source_url": "https://cafef.vn/dig-mien-nhiem-mot-pho-tong-giam-doc-va-chu-tich-uy-ban-kiem-toan-188261206121428979.chn",
+      "total_announcements": 4
     },
-    "IDC": {
-      "latest_event_type": "CO_TUC",
-      "latest_title": "Nhóm quỹ của tỷ phú Bill Gates trở thành cổ đông lớn của DN Việt sở hữu hơn 4.500ha đất khu công nghiệp, đang nắm hơn 6.600 tỷ đồng tiền mặt và tiền gửi",
-      "severity": "WARNING",
-      "published_at": "Thu, 03 Dec 26 08:01:00 +0700",
-      "source_url": "https://cafef.vn/nhom-quy-cua-ty-phu-bill-gates-tro-thanh-co-dong-lon-cua-dn-viet-so-huu-hon-4500ha-dat-khu-cong-nghiep-dang-nam-hon-6600-ty-dong-tien-mat-va-tien-gui-188261203072005324.chn",
-      "total_announcements": 1
-    },
-    "PAN": {
-      "latest_event_type": "CO_TUC",
-      "latest_title": "Xác minh vụ việc trốn thuế liên quan Tập đoàn PAN: Doanh nghiệp nói gì?",
-      "severity": "WARNING",
-      "published_at": "Thu, 03 Dec 26 07:22:00 +0700",
-      "source_url": "https://cafef.vn/xac-minh-vu-viec-tron-thue-lien-quan-tap-doan-pan-doanh-nghiep-noi-gi-188261203072303931.chn",
-      "total_announcements": 1
+    "FPT": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Chủ tịch FPT Trương Gia Bình: Đừng nhầm lẫn, bán cà phê, bán phở thì không thể gọi là khởi nghiệp",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 18:00:00 +0700",
+      "source_url": "https://cafef.vn/chu-tich-fpt-truong-gia-binh-dung-nham-lan-ban-ca-phe-ban-pho-thi-khong-the-goi-la-khoi-nghiep-188261207161358769.chn",
+      "total_announcements": 5
     },
     "MBS": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "FPT, TCB, VCB dẫn đầu danh mục 8 cổ phiếu tháng 12 của MBS với dư địa tăng giá trên 50%",
+      "latest_title": "Gần 98.000 tỷ đồng vừa được \"tung\" ra thị trường, công ty chứng khoán nói gì?",
       "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 13:52:00 +0700",
-      "source_url": "https://cafef.vn/fpt-tcb-vcb-dan-dau-danh-muc-8-co-phieu-thang-12-cua-mbs-voi-du-dia-tang-gia-tren-50-188261204134918699.chn",
-      "total_announcements": 2
-    },
-    "POW": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "FPT, TCB, VCB dẫn đầu danh mục 8 cổ phiếu tháng 12 của MBS với dư địa tăng giá trên 50%",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 13:52:00 +0700",
-      "source_url": "https://cafef.vn/fpt-tcb-vcb-dan-dau-danh-muc-8-co-phieu-thang-12-cua-mbs-voi-du-dia-tang-gia-tren-50-188261204134918699.chn",
-      "total_announcements": 1
-    },
-    "QNS": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "FPT, TCB, VCB dẫn đầu danh mục 8 cổ phiếu tháng 12 của MBS với dư địa tăng giá trên 50%",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 13:52:00 +0700",
-      "source_url": "https://cafef.vn/fpt-tcb-vcb-dan-dau-danh-muc-8-co-phieu-thang-12-cua-mbs-voi-du-dia-tang-gia-tren-50-188261204134918699.chn",
-      "total_announcements": 1
-    },
-    "STB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "FPT, TCB, VCB dẫn đầu danh mục 8 cổ phiếu tháng 12 của MBS với dư địa tăng giá trên 50%",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 13:52:00 +0700",
-      "source_url": "https://cafef.vn/fpt-tcb-vcb-dan-dau-danh-muc-8-co-phieu-thang-12-cua-mbs-voi-du-dia-tang-gia-tren-50-188261204134918699.chn",
-      "total_announcements": 1
-    },
-    "TCB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "FPT, TCB, VCB dẫn đầu danh mục 8 cổ phiếu tháng 12 của MBS với dư địa tăng giá trên 50%",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 13:52:00 +0700",
-      "source_url": "https://cafef.vn/fpt-tcb-vcb-dan-dau-danh-muc-8-co-phieu-thang-12-cua-mbs-voi-du-dia-tang-gia-tren-50-188261204134918699.chn",
-      "total_announcements": 3
-    },
-    "VCB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "FPT, TCB, VCB dẫn đầu danh mục 8 cổ phiếu tháng 12 của MBS với dư địa tăng giá trên 50%",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 13:52:00 +0700",
-      "source_url": "https://cafef.vn/fpt-tcb-vcb-dan-dau-danh-muc-8-co-phieu-thang-12-cua-mbs-voi-du-dia-tang-gia-tren-50-188261204134918699.chn",
-      "total_announcements": 1
-    },
-    "VHM": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "FPT, TCB, VCB dẫn đầu danh mục 8 cổ phiếu tháng 12 của MBS với dư địa tăng giá trên 50%",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 13:52:00 +0700",
-      "source_url": "https://cafef.vn/fpt-tcb-vcb-dan-dau-danh-muc-8-co-phieu-thang-12-cua-mbs-voi-du-dia-tang-gia-tren-50-188261204134918699.chn",
-      "total_announcements": 3
-    },
-    "CMG": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Bất ngờ tại FPT và CMC",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 00:04:00 +0700",
-      "source_url": "https://cafef.vn/bat-ngo-tai-fpt-va-cmc-188261203160013745.chn",
-      "total_announcements": 1
-    },
-    "VNM": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Khối ngoại thẳng tay bán ròng gần 1.000 tỷ đồng trong ngày VN-Index giảm sâu, đâu là tâm điểm \"xả hàng\"?",
-      "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 15:45:00 +0700",
-      "source_url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-gan-1000-ty-dong-trong-ngay-vn-index-giam-sau-dau-la-tam-diem-xa-hang-188261203152726512.chn",
-      "total_announcements": 1
+      "published_at": "Mon, 07 Dec 26 17:05:00 +0700",
+      "source_url": "https://cafef.vn/gan-98000-ty-dong-vua-duoc-tung-ra-thi-truong-cong-ty-chung-khoan-noi-gi-188261207105323553.chn",
+      "total_announcements": 5
     },
     "CEO": {
-      "latest_event_type": "ESOP_PHAT_HANH",
-      "latest_title": "CEO CGIF: SHB ghi dấu ấn trên thị trường tài chính Singapore, là tham chiếu cho doanh nghiệp Việt Nam",
-      "severity": "WARNING",
-      "published_at": "Fri, 04 Dec 26 19:30:00 +0700",
-      "source_url": "https://cafef.vn/ceo-cgif-shb-ghi-dau-an-tren-thi-truong-tai-chinh-singapore-la-tham-chieu-cho-doanh-nghiep-viet-nam-18826120417571583.chn",
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "CEO một tập đoàn công nghệ về làm Phó Tổng Giám đốc ngân hàng",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 15:39:00 +0700",
+      "source_url": "https://cafef.vn/ceo-mot-tap-doan-cong-nghe-ve-lam-pho-tong-giam-doc-ngan-hang-188261207153827871.chn",
+      "total_announcements": 6
+    },
+    "PNJ": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Buồn của vàng PNJ",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 15:25:00 +0700",
+      "source_url": "https://cafef.vn/buon-cua-vang-pnj-188261207152527496.chn",
       "total_announcements": 5
     },
-    "SHB": {
-      "latest_event_type": "ESOP_PHAT_HANH",
-      "latest_title": "CEO CGIF: SHB ghi dấu ấn trên thị trường tài chính Singapore, là tham chiếu cho doanh nghiệp Việt Nam",
+    "MWG": {
+      "latest_event_type": "CO_TUC",
+      "latest_title": "\"Soi\" Google Maps, Pyn Elite Fund phát hiện điều thú vị về Bách Hóa Xanh",
       "severity": "WARNING",
-      "published_at": "Fri, 04 Dec 26 19:30:00 +0700",
-      "source_url": "https://cafef.vn/ceo-cgif-shb-ghi-dau-an-tren-thi-truong-tai-chinh-singapore-la-tham-chieu-cho-doanh-nghiep-viet-nam-18826120417571583.chn",
-      "total_announcements": 5
+      "published_at": "Mon, 07 Dec 26 00:06:00 +0700",
+      "source_url": "https://cafef.vn/soi-google-maps-pyn-elite-fund-phat-hien-dieu-thu-vi-ve-bach-hoa-xanh-188261205084212907.chn",
+      "total_announcements": 2
+    },
+    "ACB": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Ngày 7/12, gửi dưới 200 triệu đồng kỳ hạn 12 tháng tại Sacombank, SHB, HDBank, MB, VPBank, Techcombank và ACB nhận được bao nhiêu tiền lãi?",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 12:52:00 +0700",
+      "source_url": "https://cafef.vn/ngay-7-12-gui-duoi-200-trieu-dong-ky-han-12-thang-tai-sacombank-shb-hdbank-mb-vpbank-techcombank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261207115439843.chn",
+      "total_announcements": 6
+    },
+    "SHB": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Ngày 7/12, gửi dưới 200 triệu đồng kỳ hạn 12 tháng tại Sacombank, SHB, HDBank, MB, VPBank, Techcombank và ACB nhận được bao nhiêu tiền lãi?",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 12:52:00 +0700",
+      "source_url": "https://cafef.vn/ngay-7-12-gui-duoi-200-trieu-dong-ky-han-12-thang-tai-sacombank-shb-hdbank-mb-vpbank-techcombank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261207115439843.chn",
+      "total_announcements": 6
+    },
+    "VIB": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "VIB đẩy mạnh tài trợ nhập khẩu, được ngân hàng Áo vinh danh",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 08:05:00 +0700",
+      "source_url": "https://cafef.vn/vib-day-manh-tai-tro-nhap-khau-duoc-ngan-hang-ao-vinh-danh-188261207080514432.chn",
+      "total_announcements": 2
+    },
+    "VND": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "SACOMBANK khuấy động mùa lễ hội, gửi lộc gần 12 tỷ VND cho khách hàng",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 08:00:00 +0700",
+      "source_url": "https://cafef.vn/sacombank-khuay-dong-mua-le-hoi-gui-loc-gan-12-ty-vnd-cho-khach-hang-188261206215858213.chn",
+      "total_announcements": 2
     },
     "OCB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -428,53 +388,69 @@
       "source_url": "https://cafef.vn/ocb-mo-rong-giai-phap-tai-chinh-dong-hanh-cung-tang-truong-kinh-te-188261204165709674.chn",
       "total_announcements": 1
     },
-    "ACB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Ngày 4/12, gửi dưới 300 triệu đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 16:56:00 +0700",
-      "source_url": "https://cafef.vn/ngay-4-12-gui-duoi-300-trieu-dong-ky-han-6-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261204165804376.chn",
-      "total_announcements": 4
-    },
     "HDB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
       "latest_title": "HDBank tiếp tục dẫn đầu về quản trị công ty theo chuẩn ASEAN, khẳng định uy tín trên thị trường vốn quốc tế",
       "severity": "INFO",
       "published_at": "Fri, 04 Dec 26 10:04:00 +0700",
       "source_url": "https://cafef.vn/hdbank-tiep-tuc-dan-dau-ve-quan-tri-cong-ty-theo-chuan-asean-khang-dinh-uy-tin-tren-thi-truong-von-quoc-te-188261204100500649.chn",
-      "total_announcements": 3
+      "total_announcements": 2
     },
-    "VND": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Tỷ giá USD bất ngờ tăng vọt, chuyện gì đang xảy ra?",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 00:32:00 +0700",
-      "source_url": "https://cafef.vn/ty-gia-usd-bat-ngo-tang-vot-chuyen-gi-dang-xay-ra-188261204003330219.chn",
+    "PC1": {
+      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
+      "latest_title": "Tổng giám đốc CII nói về khoản chi nghìn tỷ đồng vào PC1 và cho biết: Vẫn tiếp tục mua vào",
+      "severity": "CRITICAL",
+      "published_at": "Mon, 07 Dec 26 17:58:00 +0700",
+      "source_url": "https://cafef.vn/tong-giam-doc-cii-noi-ve-khoan-chi-nghin-ty-dong-vao-pc1-va-cho-biet-van-tiep-tuc-mua-vao-188261207155917771.chn",
       "total_announcements": 1
     },
-    "VIB": {
+    "FTS": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Techcombank, SHB, VPBank, HDBank, VIB mang về hàng tỷ USD cho Việt Nam",
+      "latest_title": "Ngoài DIG, thêm hai cổ phiếu nguy cơ bị VanEck ETF loại khỏi danh mục",
       "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 11:28:00 +0700",
-      "source_url": "https://cafef.vn/techcombank-shb-vpbank-hdbank-vib-mang-ve-hang-ty-usd-cho-viet-nam-18826120311292203.chn",
-      "total_announcements": 3
+      "published_at": "Mon, 07 Dec 2026 08:48:04 GMT",
+      "source_url": "https://vneconomy.vn/ngoai-dig-them-hai-co-phieu-nguy-co-bi-vaneck-etf-loai-khoi-danh-muc.htm",
+      "total_announcements": 2
     },
-    "MSB": {
-      "latest_event_type": "ESOP_PHAT_HANH",
-      "latest_title": "MSB tiếp tục được Moody’s đánh giá triển vọng ổn định",
-      "severity": "WARNING",
-      "published_at": "Wed, 02 Dec 26 17:30:00 +0700",
-      "source_url": "https://cafef.vn/msb-tiep-tuc-duoc-moodys-danh-gia-trien-vong-on-dinh-188261202151443513.chn",
+    "HSG": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Ngoài DIG, thêm hai cổ phiếu nguy cơ bị VanEck ETF loại khỏi danh mục",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 2026 08:48:04 GMT",
+      "source_url": "https://vneconomy.vn/ngoai-dig-them-hai-co-phieu-nguy-co-bi-vaneck-etf-loai-khoi-danh-muc.htm",
+      "total_announcements": 2
+    },
+    "MBB": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Ngoài DIG, thêm hai cổ phiếu nguy cơ bị VanEck ETF loại khỏi danh mục",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 2026 08:48:04 GMT",
+      "source_url": "https://vneconomy.vn/ngoai-dig-them-hai-co-phieu-nguy-co-bi-vaneck-etf-loai-khoi-danh-muc.htm",
       "total_announcements": 1
     },
-    "ACV": {
+    "TCB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Bộ Xây dựng yêu cầu xác định rõ thời hạn triển khai các hạng mục, dịch vụ tại sân bay Long Thành",
+      "latest_title": "Ngoài DIG, thêm hai cổ phiếu nguy cơ bị VanEck ETF loại khỏi danh mục",
       "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 17:12:00 +0700",
-      "source_url": "https://cafef.vn/bo-xay-dung-yeu-cau-xac-dinh-ro-thoi-han-trien-khai-cac-hang-muc-dich-vu-tai-san-bay-long-thanh-188261204155400665.chn",
-      "total_announcements": 1
+      "published_at": "Mon, 07 Dec 2026 08:48:04 GMT",
+      "source_url": "https://vneconomy.vn/ngoai-dig-them-hai-co-phieu-nguy-co-bi-vaneck-etf-loai-khoi-danh-muc.htm",
+      "total_announcements": 2
+    },
+    "VHM": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Ước tính VanEck Vietnam ETF sắp loại một cổ phiếu bất động sản khỏi danh mục",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 2026 03:34:08 GMT",
+      "source_url": "https://vneconomy.vn/uoc-tinh-vaneck-vietnam-etf-sap-loai-mot-co-phieu-bat-dong-san-khoi-danh-muc.htm",
+      "total_announcements": 2
+    },
+    "VIC": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Ước tính VanEck Vietnam ETF sắp loại một cổ phiếu bất động sản khỏi danh mục",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 2026 03:34:08 GMT",
+      "source_url": "https://vneconomy.vn/uoc-tinh-vaneck-vietnam-etf-sap-loai-mot-co-phieu-bat-dong-san-khoi-danh-muc.htm",
+      "total_announcements": 2
     },
     "SSI": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -483,73 +459,33 @@
       "published_at": "Fri, 04 Dec 2026 08:35:41 GMT",
       "source_url": "https://vneconomy.vn/chuyen-gia-ssi-luot-song-ngan-han-rui-ro-cao-kien-nhan-ngoi-im-trong-nam-qua-moi-la-thanh-cong-nhat.htm",
       "total_announcements": 1
-    },
-    "VIC": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Khối ngoại mua ròng, blue-chips phục hồi giúp VN-Index đảo chiều thành công",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 2026 08:28:27 GMT",
-      "source_url": "https://vneconomy.vn/khoi-ngoai-mua-rong-blue-chips-phuc-hoi-giup-vn-index-dao-chieu-thanh-cong.htm",
-      "total_announcements": 3
-    },
-    "DIG": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Ba cổ phiếu dự kiến bị loại khỏi tên trong rổ MarketVector Vietnam Local Index",
-      "severity": "INFO",
-      "published_at": "Thu, 03 Dec 2026 01:50:34 GMT",
-      "source_url": "https://vneconomy.vn/ba-co-phieu-du-kien-bi-loai-khoi-ten-trong-ro-marketvector-vietnam-local-index.htm",
-      "total_announcements": 1
-    },
-    "FTS": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Ba cổ phiếu dự kiến bị loại khỏi tên trong rổ MarketVector Vietnam Local Index",
-      "severity": "INFO",
-      "published_at": "Thu, 03 Dec 2026 01:50:34 GMT",
-      "source_url": "https://vneconomy.vn/ba-co-phieu-du-kien-bi-loai-khoi-ten-trong-ro-marketvector-vietnam-local-index.htm",
-      "total_announcements": 1
-    },
-    "HSG": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Ba cổ phiếu dự kiến bị loại khỏi tên trong rổ MarketVector Vietnam Local Index",
-      "severity": "INFO",
-      "published_at": "Thu, 03 Dec 2026 01:50:34 GMT",
-      "source_url": "https://vneconomy.vn/ba-co-phieu-du-kien-bi-loai-khoi-ten-trong-ro-marketvector-vietnam-local-index.htm",
-      "total_announcements": 1
-    },
-    "HPG": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Khối ngoại bất ngờ quay lại mua ròng, một cổ phiếu ngân hàng được gom nhiều nhất",
-      "severity": "INFO",
-      "published_at": "Tue, 01 Dec 2026 14:34:42 GMT",
-      "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-quay-lai-mua-rong-mot-co-phieu-ngan-hang-duoc-gom-nhieu-nhat.htm",
-      "total_announcements": 1
-    },
-    "MBB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Khối ngoại bất ngờ quay lại mua ròng, một cổ phiếu ngân hàng được gom nhiều nhất",
-      "severity": "INFO",
-      "published_at": "Tue, 01 Dec 2026 14:34:42 GMT",
-      "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-quay-lai-mua-rong-mot-co-phieu-ngan-hang-duoc-gom-nhieu-nhat.htm",
-      "total_announcements": 1
-    },
-    "MSN": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Khối ngoại bất ngờ quay lại mua ròng, một cổ phiếu ngân hàng được gom nhiều nhất",
-      "severity": "INFO",
-      "published_at": "Tue, 01 Dec 2026 14:34:42 GMT",
-      "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-quay-lai-mua-rong-mot-co-phieu-ngan-hang-duoc-gom-nhieu-nhat.htm",
-      "total_announcements": 1
-    },
-    "VPB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Khối ngoại bất ngờ quay lại mua ròng, một cổ phiếu ngân hàng được gom nhiều nhất",
-      "severity": "INFO",
-      "published_at": "Tue, 01 Dec 2026 14:34:42 GMT",
-      "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-quay-lai-mua-rong-mot-co-phieu-ngan-hang-duoc-gom-nhieu-nhat.htm",
-      "total_announcements": 1
     }
   },
   "us_filings": [
+    {
+      "market": "US_GLOBAL",
+      "symbol": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "NT 10-Q",
+      "filing_date": "2026-12-04",
+      "description": "NT 10-Q",
+      "event_type": "EARNINGS_FINANCIAL_REPORT",
+      "severity": "CRITICAL",
+      "accession_number": "0001045810-26-000095",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "4",
+      "filing_date": "2026-12-04",
+      "description": "FORM 4",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001197647-26-000015",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
+    },
     {
       "market": "US_GLOBAL",
       "symbol": "NVDA",
@@ -644,30 +580,6 @@
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "accession_number": "0001197647-26-000011",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "NVDA",
-      "company_name": "NVIDIA CORP",
-      "form": "4",
-      "filing_date": "2026-09-23",
-      "description": "FORM 4",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001696841-26-000014",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "NVDA",
-      "company_name": "NVIDIA CORP",
-      "form": "4",
-      "filing_date": "2026-09-22",
-      "description": "FORM 4",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001199039-26-000016",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
     },
     {
@@ -1082,6 +994,18 @@
       "market": "US_GLOBAL",
       "symbol": "AMZN",
       "company_name": "AMAZON COM INC",
+      "form": "8-K",
+      "filing_date": "2026-12-04",
+      "description": "FORM 8-K",
+      "event_type": "MATERIAL_EVENT_8K",
+      "severity": "WARNING",
+      "accession_number": "0001104659-26-134848",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001018724"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "AMZN",
+      "company_name": "AMAZON COM INC",
       "form": "4",
       "filing_date": "2026-12-03",
       "description": "FORM 4",
@@ -1208,18 +1132,6 @@
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "accession_number": "0001628280-26-075452",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001018724"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "AMZN",
-      "company_name": "AMAZON COM INC",
-      "form": "144",
-      "filing_date": "2026-11-23",
-      "description": "SEC Form 144",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001959173-26-008213",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001018724"
     },
     {
@@ -1791,11 +1703,11 @@
       "symbol": "JPM",
       "company_name": "JPMORGAN CHASE & CO",
       "form": "424B2",
-      "filing_date": "2026-12-04",
+      "filing_date": "2026-12-07",
       "description": "PRELIMINARY PRICING SUPPLEMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001213900-26-126893",
+      "accession_number": "0001213900-26-127003",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -1807,7 +1719,7 @@
       "description": "PRELIMINARY PRICING SUPPLEMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001213900-26-126892",
+      "accession_number": "0001213900-26-126960",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -1819,7 +1731,7 @@
       "description": "PRELIMINARY PRICING SUPPLEMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001213900-26-126888",
+      "accession_number": "0001213900-26-126956",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -1831,7 +1743,7 @@
       "description": "PRELIMINARY PRICING SUPPLEMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001213900-26-126862",
+      "accession_number": "0001213900-26-126952",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -1843,7 +1755,7 @@
       "description": "PRELIMINARY PRICING SUPPLEMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-038490",
+      "accession_number": "0001213900-26-126950",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -1855,7 +1767,19 @@
       "description": "PRELIMINARY PRICING SUPPLEMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-038488",
+      "accession_number": "0001213900-26-126911",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "JPM",
+      "company_name": "JPMORGAN CHASE & CO",
+      "form": "424B2",
+      "filing_date": "2026-12-04",
+      "description": "PRELIMINARY PRICING SUPPLEMENT",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001213900-26-126909",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -1867,7 +1791,7 @@
       "description": "PRICING SUPPLEMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-038484",
+      "accession_number": "0001918704-26-038494",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -1879,31 +1803,7 @@
       "description": "PRICING SUPPLEMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001213900-26-126834",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "JPM",
-      "company_name": "JPMORGAN CHASE & CO",
-      "form": "424B2",
-      "filing_date": "2026-12-04",
-      "description": "PRICING SUPPLEMENT",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001213900-26-126830",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "JPM",
-      "company_name": "JPMORGAN CHASE & CO",
-      "form": "424B2",
-      "filing_date": "2026-12-04",
-      "description": "PRICING SUPPLEMENT",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001213900-26-126825",
+      "accession_number": "0001918704-26-038493",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -1915,7 +1815,7 @@
       "description": "PRELIMINARY PRICING SUPPLEMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-038465",
+      "accession_number": "0001213900-26-126903",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -1924,10 +1824,10 @@
       "company_name": "JPMORGAN CHASE & CO",
       "form": "424B2",
       "filing_date": "2026-12-04",
-      "description": "PRICING SUPPLEMENT",
+      "description": "PRELIMINARY PRICING SUPPLEMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001213900-26-126815",
+      "accession_number": "0001213900-26-126897",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000019617"
     },
     {
@@ -2839,6 +2739,42 @@
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
+      "accession_number": "0001918704-26-038499",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "BAC",
+      "company_name": "BANK OF AMERICA CORP /DE/",
+      "form": "424B2",
+      "filing_date": "2026-12-04",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001918704-26-038498",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "BAC",
+      "company_name": "BANK OF AMERICA CORP /DE/",
+      "form": "424B2",
+      "filing_date": "2026-12-04",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001918704-26-038495",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "BAC",
+      "company_name": "BANK OF AMERICA CORP /DE/",
+      "form": "424B2",
+      "filing_date": "2026-12-04",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
       "accession_number": "0001918704-26-038492",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
     },
@@ -2940,27 +2876,75 @@
     },
     {
       "market": "US_GLOBAL",
-      "symbol": "BAC",
-      "company_name": "BANK OF AMERICA CORP /DE/",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
       "form": "424B2",
       "filing_date": "2026-12-04",
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-038472",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
+      "accession_number": "0001193125-26-488549",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
     },
     {
       "market": "US_GLOBAL",
-      "symbol": "BAC",
-      "company_name": "BANK OF AMERICA CORP /DE/",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
       "form": "424B2",
       "filing_date": "2026-12-04",
       "description": "424B2",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001918704-26-038470",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000070858"
+      "accession_number": "0001193125-26-488512",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-04",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-488510",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-04",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-488483",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-04",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-488481",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+    },
+    {
+      "market": "US_GLOBAL",
+      "symbol": "GS",
+      "company_name": "GOLDMAN SACHS GROUP INC",
+      "form": "424B2",
+      "filing_date": "2026-12-04",
+      "description": "424B2",
+      "event_type": "INSIDER_TRADING",
+      "severity": "INFO",
+      "accession_number": "0001193125-26-488453",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
     },
     {
       "market": "US_GLOBAL",
@@ -3024,87 +3008,27 @@
     },
     {
       "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
+      "symbol": "V",
+      "company_name": "VISA INC.",
+      "form": "4",
       "filing_date": "2026-12-04",
-      "description": "424B2",
+      "description": "PRIMARY DOCUMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001193125-26-488152",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+      "accession_number": "0001403161-26-000170",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
     },
     {
       "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
+      "symbol": "V",
+      "company_name": "VISA INC.",
+      "form": "4",
       "filing_date": "2026-12-04",
-      "description": "424B2",
+      "description": "PRIMARY DOCUMENT",
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
-      "accession_number": "0001193125-26-488150",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
-      "filing_date": "2026-12-04",
-      "description": "424B2",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001193125-26-488148",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
-      "filing_date": "2026-12-04",
-      "description": "424B2",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001193125-26-488146",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
-      "filing_date": "2026-12-04",
-      "description": "424B2",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001193125-26-488118",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
-      "filing_date": "2026-12-04",
-      "description": "424B2",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001193125-26-488101",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "GS",
-      "company_name": "GOLDMAN SACHS GROUP INC",
-      "form": "424B2",
-      "filing_date": "2026-12-04",
-      "description": "424B2",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001193125-26-488092",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000886982"
+      "accession_number": "0001403161-26-000169",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
     },
     {
       "market": "US_GLOBAL",
@@ -3224,30 +3148,6 @@
       "event_type": "INSIDER_TRADING",
       "severity": "INFO",
       "accession_number": "0001403161-26-000162",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "V",
-      "company_name": "VISA INC.",
-      "form": "4",
-      "filing_date": "2026-11-25",
-      "description": "PRIMARY DOCUMENT",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001403161-26-000160",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
-    },
-    {
-      "market": "US_GLOBAL",
-      "symbol": "V",
-      "company_name": "VISA INC.",
-      "form": "144",
-      "filing_date": "2026-11-24",
-      "description": "SEC Form 144",
-      "event_type": "INSIDER_TRADING",
-      "severity": "INFO",
-      "accession_number": "0001964306-26-000525",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0001403161"
     },
     {
@@ -5151,191 +5051,305 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "FPT"
+        "BSR"
       ],
-      "title": "Cổ phiếu họ FPT bất ngờ nổi sóng: Chủ nhà thuốc Long Châu tăng kịch trần, FPT được kỳ vọng \"tái sinh\" với mức tăng hơn 72%",
-      "summary": "Hai cổ phiếu họ FPT vừa được các công ty chứng khoán đưa vào danh mục đầu tư triển vọng trong tháng cuối cùng của năm 2026....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 15:21:00 +0700",
-      "source_url": "https://cafef.vn/co-phieu-ho-fpt-bat-ngo-noi-song-chu-nha-thuoc-long-chau-tang-kich-tran-fpt-duoc-ky-vong-tai-sinh-voi-muc-tang-hon-72-188261204151710124.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "FPT"
-      ],
-      "title": "Ông Trương Gia Bình tiếp Đại sứ Mỹ, mở rộng triển vọng hợp tác AI và bán dẫn",
-      "summary": "FPT hiện phục vụ hơn 300 khách hàng tại thị trường châu Mỹ, trong đó có hơn 30 doanh nghiệp thuộc danh sách Fortune 500....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 13:55:00 +0700",
-      "source_url": "https://cafef.vn/ong-truong-gia-binh-tiep-dai-su-my-mo-rong-trien-vong-hop-tac-ai-va-ban-dan-188261204111931039.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "DXG"
-      ],
-      "title": "Lãnh đạo Bluemarq Group mua 8,6 triệu cổ phiếu DXG",
-      "summary": "Ông Hà Đức Hiếu- Thành viên HĐQT của Bluemarq Group, đã mua thành công 8,6 triệu cổ phiếu DXG trong tổng số 15 triệu cổ phiếu đăng ký mua....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 06:57:00 +0700",
-      "source_url": "https://cafef.vn/lanh-dao-bluemarq-group-mua-86-trieu-co-phieu-dxg-18826120406572188.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "HCM"
-      ],
-      "title": "Động thổ trung tâm dữ liệu hơn 480 triệu USD tại TP.HCM, doanh nghiệp Việt Nam nắm 51% vốn",
-      "summary": "Với diện tích 4,5 ha, công suất tải công nghệ thông tin có thể lên tới 90 MW, Tổ hợp Trung tâm dữ liệu STARMASON là dự án trung tâm dữ liệu đầu tiên của Tập đoàn Sembcorp (Singapore) tại Việt Nam, dự kiến vận hành giai đ...",
+      "title": "Bàn giao mặt bằng Dự án nâng cấp, mở rộng NMLD Dung Quất cho nhà thầu EPC",
+      "summary": "Ngày 30/11, Tổng Công ty Lọc hóa dầu Việt Nam (BSR, một đơn vị thành viên của PETROVIETNAM) tổ chức Lễ bàn giao mặt bằng Dự án Nâng cấp, mở rộng Nhà máy lọc dầu Dung Quất cho liên danh nhà thầu EPC....",
       "event_type": "NGHI_QUYET_HDQT_DU_AN",
       "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 13:23:00 +0700",
-      "source_url": "https://cafef.vn/dong-tho-trung-tam-du-lieu-hon-480-trieu-usd-tai-tphcm-doanh-nghiep-viet-nam-nam-51-von-188261203132340575.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "PNJ"
-      ],
-      "title": "Chuyên gia về ‘thâu tóm’ doanh nghiệp nhắc khéo tới PNJ",
-      "summary": "\"Không ai muốn thấy một công ty có giá 80.000 đồng/cổ phiếu, lại rơi xuống một con số rất điên rồ\", chuyên gia M&A nói khi lấy PNJ làm ví dụ. Theo đó, nhà đầu tư luôn tìm tăng trưởng, nhưng điều họ sợ nhất là khoản đầu t...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 09:32:00 +0700",
-      "source_url": "https://cafef.vn/chuyen-gia-ve-thau-tom-doanh-nghiep-nhac-kheo-toi-pnj-188261203093308407.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "IDC"
-      ],
-      "title": "Nhóm quỹ của tỷ phú Bill Gates trở thành cổ đông lớn của DN Việt sở hữu hơn 4.500ha đất khu công nghiệp, đang nắm hơn 6.600 tỷ đồng tiền mặt và tiền gửi",
-      "summary": "Nhóm quỹ ngoại Dragon Capital đã nâng sở hữu lên hơn 20,9 triệu cổ phiếu IDC trong bối cảnh doanh nghiệp này chuẩn bị đưa thêm khoảng 1.400ha đất khu công nghiệp vào khai thác....",
-      "event_type": "CO_TUC",
-      "severity": "WARNING",
-      "published_at": "Thu, 03 Dec 26 08:01:00 +0700",
-      "source_url": "https://cafef.vn/nhom-quy-cua-ty-phu-bill-gates-tro-thanh-co-dong-lon-cua-dn-viet-so-huu-hon-4500ha-dat-khu-cong-nghiep-dang-nam-hon-6600-ty-dong-tien-mat-va-tien-gui-188261203072005324.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "PAN"
-      ],
-      "title": "Xác minh vụ việc trốn thuế liên quan Tập đoàn PAN: Doanh nghiệp nói gì?",
-      "summary": "Cơ quan điều tra Công an tỉnh Tây Ninh đã gửi văn bản yêu cầu các công ty chứng khoán cung cấp thông tin để xác minh vụ việc trốn thuế liên quan đến Tập đoàn PAN. Doanh nghiệp cho biết sự việc liên quan đến khoản thuế th...",
-      "event_type": "CO_TUC",
-      "severity": "WARNING",
-      "published_at": "Thu, 03 Dec 26 07:22:00 +0700",
-      "source_url": "https://cafef.vn/xac-minh-vu-viec-tron-thue-lien-quan-tap-doan-pan-doanh-nghiep-noi-gi-188261203072303931.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "FPT"
-      ],
-      "title": "Tổng giám đốc FPT đề xuất Nhà nước trở thành khách hàng sử dụng chip Việt Nam",
-      "summary": "Tại SEMIEXPO Viet Nam 2026, ông Nguyễn Văn Khoa - Tổng giám đốc Tập đoàn FPT chia sẻ ba hướng hành động FPT đang theo đuổi: đưa sản phẩm chip ra thị trường, phát triển chip chuyên dụng và mở rộng hợp tác quốc tế....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 15:58:00 +0700",
-      "source_url": "https://cafef.vn/tong-giam-doc-fpt-de-xuat-nha-nuoc-tro-thanh-khach-hang-su-dung-chip-viet-nam-188261204155704294.chn"
+      "published_at": "Mon, 07 Dec 26 17:30:00 +0700",
+      "source_url": "https://cafef.vn/ban-giao-mat-bang-du-an-nang-cap-mo-rong-nmld-dung-quat-cho-nha-thau-epc-188261207172025141.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
         "HCM"
       ],
-      "title": "Muốn có cơ chế đặc thù, công ty của tỷ phú Nguyễn Thị Phương Thảo báo cáo về tuyến metro 204 ngàn tỷ đồng, chạy xuyên 21 xã, phường",
-      "summary": "Metro số 4 có vốn hơn 204.000 tỷ đồng, dài 45km và đi qua 21 phường, xã vừa được nhà đầu tư hoàn tất báo cáo nghiên cứu khả thi, thiết kế FEED, trình TP.HCM xem xét....",
-      "event_type": "TIN_DOANH_NGHIEP",
+      "title": "Tòa tháp biểu tượng của TP.HCM cắm cọc sâu tới 90 m để đỡ 123.680 tấn trên nền đất yếu: Móng bè dày 4 m, 4 tầng hầm đào từ trên xuống giúp rút ngắn ít nhất 1 năm thi công",
+      "summary": "Theo đơn vị thiết kế kết cấu LERA (Mỹ), trọng lượng ước tính khoảng 123.680 tấn cùng nền đất yếu buộc Bitexco Financial Tower phải dùng hệ móng rất sâu: cọc khoan nhồi dưới thân tháp dài 80–90 m, đỡ một khối móng bè dày ...",
+      "event_type": "NGHI_QUYET_HDQT_DU_AN",
       "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 15:25:00 +0700",
-      "source_url": "https://cafef.vn/muon-co-co-che-dac-thu-cong-ty-cua-ty-phu-nguyen-thi-phuong-thao-bao-cao-ve-tuyen-metro-204-ngan-ty-dong-chay-xuyen-21-xa-phuong-188261204142411737.chn"
+      "published_at": "Sun, 06 Dec 26 15:34:00 +0700",
+      "source_url": "https://cafef.vn/toa-thap-bieu-tuong-cua-tphcm-cam-coc-sau-toi-90-m-de-do-123680-tan-tren-nen-dat-yeu-mong-be-day-4-m-4-tang-ham-dao-tu-tren-xuong-giup-rut-ngan-it-nhat-1-nam-thi-cong-188261206153526663.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
-        "FPT",
-        "MBS",
-        "POW",
-        "QNS",
-        "STB",
-        "TCB",
-        "VCB",
-        "VHM"
+        "DIG"
       ],
-      "title": "FPT, TCB, VCB dẫn đầu danh mục 8 cổ phiếu tháng 12 của MBS với dư địa tăng giá trên 50%",
-      "summary": "Trong danh mục Alpha tháng 12/2026, Chứng khoán MB (MBS) lựa chọn 8 cổ phiếu gồm VCB, STB, TCB, VHM, POW, GEE, FPT và QNS. Đáng chú ý, FPT được đưa ra giá mục tiêu 77.000 đồng/cổ phiếu, tương ứng dư địa tăng giá 72,6%....",
+      "title": "DIG miễn nhiệm một Phó Tổng giám đốc và Chủ tịch Uỷ ban Kiểm toán",
+      "summary": "DIG miễn nhiệm Phó Tổng giám đốc đối với ông Nguyễn Tuấn Liêm và Chủ tịch Uỷ ban Kiểm toán với ông Đinh Hồng Kỳ....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 13:52:00 +0700",
-      "source_url": "https://cafef.vn/fpt-tcb-vcb-dan-dau-danh-muc-8-co-phieu-thang-12-cua-mbs-voi-du-dia-tang-gia-tren-50-188261204134918699.chn"
+      "published_at": "Sun, 06 Dec 26 12:14:00 +0700",
+      "source_url": "https://cafef.vn/dig-mien-nhiem-mot-pho-tong-giam-doc-va-chu-tich-uy-ban-kiem-toan-188261206121428979.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
         "FPT"
       ],
-      "title": "Đại sứ Mỹ đến thăm FPT, hé mở triển vọng hợp tác trong 3 lĩnh vực chiến lược",
-      "summary": "Đại sứ khẳng định cả ba ưu tiên này đều có mối liên hệ chặt chẽ với những nội dung mà FPT đang theo đuổi....",
+      "title": "Chủ tịch FPT Trương Gia Bình: Đừng nhầm lẫn, bán cà phê, bán phở thì không thể gọi là khởi nghiệp",
+      "summary": "Theo lãnh đạo, startup gắn với những đột phá về khoa học, công nghệ và những mô hình kinh doanh chưa từng xuất hiện....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 11:26:00 +0700",
-      "source_url": "https://cafef.vn/dai-su-my-den-tham-fpt-he-mo-trien-vong-hop-tac-trong-3-linh-vuc-chien-luoc-188261204111102985.chn"
+      "published_at": "Mon, 07 Dec 26 18:00:00 +0700",
+      "source_url": "https://cafef.vn/chu-tich-fpt-truong-gia-binh-dung-nham-lan-ban-ca-phe-ban-pho-thi-khong-the-goi-la-khoi-nghiep-188261207161358769.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
-        "CMG",
+        "HCM"
+      ],
+      "title": "Cần tăng vốn chủ thêm 12.000 tỷ đồng để đấu thầu dự án, CII nhận cái 'lắc đầu' từ cổ đông Nhà nước",
+      "summary": "Để đủ điều kiện dự thầu dự án mở rộng cao tốc Bắc - Nam phía Đông vào quý III/2027, CII phải tăng vốn chủ sở hữu thêm gần 12.000 tỷ đồng. Tuy nhiên, tại Đại hội cổ đồng bất thường ngày 7/12, đại diện Công ty Đầu tư Tài c...",
+      "event_type": "ESOP_PHAT_HANH",
+      "severity": "WARNING",
+      "published_at": "Mon, 07 Dec 26 17:46:00 +0700",
+      "source_url": "https://cafef.vn/can-tang-von-chu-them-12000-ty-dong-de-dau-thau-du-an-cii-nhan-cai-lac-dau-tu-co-dong-nha-nuoc-188261207173819434.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "MBS"
+      ],
+      "title": "Gần 98.000 tỷ đồng vừa được \"tung\" ra thị trường, công ty chứng khoán nói gì?",
+      "summary": "Theo MBS, chuỗi giải pháp hỗ trợ thanh khoản của Ngân hàng Nhà nước, kết hợp với làn sóng huy động khoảng 6 tỷ USD vốn quốc tế của các ngân hàng thương mại, đang tạo ra những chuyển biến tích cực trong bức tranh thanh kh...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 17:05:00 +0700",
+      "source_url": "https://cafef.vn/gan-98000-ty-dong-vua-duoc-tung-ra-thi-truong-cong-ty-chung-khoan-noi-gi-188261207105323553.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "CEO"
+      ],
+      "title": "CEO một tập đoàn công nghệ về làm Phó Tổng Giám đốc ngân hàng",
+      "summary": "Trước khi về làm Phó Tổng Giám đốc Ngân hàng PGBank, vị này từng làm Tổng Giám đốc G-Group....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 15:39:00 +0700",
+      "source_url": "https://cafef.vn/ceo-mot-tap-doan-cong-nghe-ve-lam-pho-tong-giam-doc-ngan-hang-188261207153827871.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "PNJ"
+      ],
+      "title": "Buồn của vàng PNJ",
+      "summary": "Hiện tượng giá bán vàng thấp hơn đáng kể so với các thương hiệu lớn nếu kéo dài có thể khiến PNJ phải đối mặt với rủi ro “lung lay” vị thế thương hiệu....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 15:25:00 +0700",
+      "source_url": "https://cafef.vn/buon-cua-vang-pnj-188261207152527496.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HCM"
+      ],
+      "title": "Công ty liên quan của Chủ tịch Đỗ Duy Thái đã chuyển nhượng 12 triệu cổ phiếu POM",
+      "summary": "Thép Việt đã chuyển quyền sở hữu 12 triệu cổ phiếu POM sang tài khoản của cơ quan thi hành án dân sự để xử lý tài sản thi hành án theo thông báo của cơ quan thi hành án dân sự TP.HCM....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 11:36:00 +0700",
+      "source_url": "https://cafef.vn/cong-ty-lien-quan-cua-chu-tich-do-duy-thai-da-chuyen-nhuong-12-trieu-co-phieu-pom-188261207102052186.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
         "FPT"
       ],
-      "title": "Bất ngờ tại FPT và CMC",
-      "summary": "Dù có diễn biến tích cực trong những phiên giao dịch đầu tháng 12, thị giá FPT và CMG vẫn giảm sâu so với đầu năm....",
+      "title": "FPT lên tiếng về tình hình nhân sự",
+      "summary": "Khối Công nghệ có 37.783 người, tăng 5,9% so với cùng kỳ năm trước, tương đương tăng 2.110 người sau một năm....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 00:04:00 +0700",
-      "source_url": "https://cafef.vn/bat-ngo-tai-fpt-va-cmc-188261203160013745.chn"
+      "published_at": "Mon, 07 Dec 26 11:33:00 +0700",
+      "source_url": "https://cafef.vn/fpt-len-tieng-ve-tinh-hinh-nhan-su-188261207113108617.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
-        "FPT",
-        "VNM"
+        "MBS"
       ],
-      "title": "Khối ngoại thẳng tay bán ròng gần 1.000 tỷ đồng trong ngày VN-Index giảm sâu, đâu là tâm điểm \"xả hàng\"?",
-      "summary": "Tại chiều mua, FPT dẫn đầu chiều mua ròng với giá trị 60,3 tỷ đồng, nhỉnh hơn VNM được mua ròng 60 tỷ đồng....",
+      "title": "Tin cực vui với thị trường chứng khoán tháng cuối năm",
+      "summary": "Sau ba tháng điều chỉnh liên tiếp, MBS cho rằng thị trường chứng khoán đang hội tụ những điều kiện thuận lợi để bước vào nhịp phục hồi kỹ thuật....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 15:45:00 +0700",
-      "source_url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-gan-1000-ty-dong-trong-ngay-vn-index-giam-sau-dau-la-tam-diem-xa-hang-188261203152726512.chn"
+      "published_at": "Mon, 07 Dec 26 10:40:00 +0700",
+      "source_url": "https://cafef.vn/tin-cuc-vui-voi-thi-truong-chung-khoan-thang-cuoi-nam-18826120710372005.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "FPT"
+      ],
+      "title": "Lịch chốt quyền trả cổ tức trong tuần từ ngày 7/12-11/12, tỷ lệ cao nhất 30%",
+      "summary": "Vĩnh Hoàn, FPT Telecom, Amy Grupo, Phân lân Văn Điển... là những cái tên đáng chú ý chốt quyền trả cổ tức trong tuần này, trong đó tỷ lệ cao nhất đạt 30%....",
+      "event_type": "CO_TUC",
+      "severity": "WARNING",
+      "published_at": "Mon, 07 Dec 26 10:34:00 +0700",
+      "source_url": "https://cafef.vn/lich-chot-quyen-tra-co-tuc-trong-tuan-tu-ngay-7-12-11-12-ty-le-cao-nhat-30-188261207102256796.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "MWG"
+      ],
+      "title": "\"Soi\" Google Maps, Pyn Elite Fund phát hiện điều thú vị về Bách Hóa Xanh",
+      "summary": "Quỹ ngoại PYN Elite lựa chọn Thế Giới Di Động (MWG) là cổ phiếu tiêu điểm tháng 11, đồng thời đưa ra những dự phóng đáng chú ý về triển vọng kinh doanh, định giá và tỷ suất cổ tức của doanh nghiệp này....",
+      "event_type": "CO_TUC",
+      "severity": "WARNING",
+      "published_at": "Mon, 07 Dec 26 00:06:00 +0700",
+      "source_url": "https://cafef.vn/soi-google-maps-pyn-elite-fund-phat-hien-dieu-thu-vi-ve-bach-hoa-xanh-188261205084212907.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "MWG"
+      ],
+      "title": "Thế Giới Di Động (MWG) được dự báo vượt kế hoạch lợi nhuận năm 2026, doanh thu có thể cán mốc nào?",
+      "summary": "Sau 10 tháng năm 2026, CTCP Đầu tư Thế giới Di động (HoSE: MWG) ghi nhận doanh thu hơn 167.235 tỷ đồng, hoàn thành 90,4% kế hoạch năm. Trong khi đó, lợi nhuận sau thuế sau 9 tháng đã vượt 4,7% kế hoạch cả năm. VikkiBankS...",
+      "event_type": "BCTC_KET_QUA_KINH_DOANH",
+      "severity": "CRITICAL",
+      "published_at": "Sun, 06 Dec 26 17:16:00 +0700",
+      "source_url": "https://cafef.vn/the-gioi-di-dong-mwg-duoc-du-bao-vuot-ke-hoach-loi-nhuan-nam-2026-doanh-thu-co-the-can-moc-nao-188261206171635552.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
         "PNJ"
       ],
-      "title": "PNJ đã chi 181 tỷ đồng mua bất động sản từ công ty của diễn viên Trương Ngọc Ánh",
-      "summary": "Đây cũng là địa điểm khai trương cửa hàng flagship PNJ Next đầu tiên vào năm 2019....",
+      "title": "Giá vàng miếng, vàng nhẫn 9999 chiều ngày 7/12 tại SJC, Bảo Tín Mạnh Hải, DOJI, PNJ,...",
+      "summary": "Chiều 7/12, giá vàng trong nước đồng loạt có sự điều chỉnh tại nhiều thương hiệu so với đầu ngày....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 15:12:00 +0700",
-      "source_url": "https://cafef.vn/pnj-da-chi-181-ty-dong-mua-bat-dong-san-tu-cong-ty-cua-dien-vien-truong-ngoc-anh-188261203150721615.chn"
+      "published_at": "Mon, 07 Dec 26 13:41:00 +0700",
+      "source_url": "https://cafef.vn/gia-vang-mieng-vang-nhan-9999-sang-ngay-7-12-tai-sjc-bao-tin-manh-hai-doji-pnj-188261207063007283.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "ACB",
+        "SHB"
+      ],
+      "title": "Ngày 7/12, gửi dưới 200 triệu đồng kỳ hạn 12 tháng tại Sacombank, SHB, HDBank, MB, VPBank, Techcombank và ACB nhận được bao nhiêu tiền lãi?",
+      "summary": "Lãi suất tiết kiệm kỳ hạn 12 tháng tại Sacombank, SHB, HDBank, MB, VPBank, Techcombank và ACB dao động từ 4,8% đến 6,8%/năm. Với khoản tiền gửi 100 triệu đồng, khách hàng có thể nhận được từ 4,8 triệu đến 6,8 triệu đồng ...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 12:52:00 +0700",
+      "source_url": "https://cafef.vn/ngay-7-12-gui-duoi-200-trieu-dong-ky-han-12-thang-tai-sacombank-shb-hdbank-mb-vpbank-techcombank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261207115439843.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "ACB"
+      ],
+      "title": "Nhà kinh tế trưởng của Chứng khoán ACB: Vốn ngoại trên sàn đã hụt hơn 30 tỷ USD sau 4 năm",
+      "summary": "Trong 4 năm qua, thị trường chứng khoán Việt Nam ghi nhận mức sụt giảm hơn 30 tỷ USD liên quan tới vốn ngoại, theo thống kê của ACBS. Cùng lúc, tổng giá trị M&A công bố trong 10 tháng đầu năm 2026 chỉ còn 2,16 tỷ USD, bằ...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 11:53:00 +0700",
+      "source_url": "https://cafef.vn/nha-kinh-te-truong-cua-chung-khoan-acb-von-ngoai-tren-san-da-hut-hon-30-ty-usd-sau-4-nam-188261207115332011.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HCM"
+      ],
+      "title": "VietinBank đấu giá loạt lô đất tại TP HCM của một công ty bất động sản",
+      "summary": "Công ty bất động sản này từng thế chấp 91/147 lô đất tại một dự án khu nhà ở có quy mô gần 3 ha cho VietinBank....",
+      "event_type": "NGHI_QUYET_HDQT_DU_AN",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 11:49:00 +0700",
+      "source_url": "https://cafef.vn/vietinbank-dau-gia-loat-lo-dat-tai-tp-hcm-cua-mot-cong-ty-bat-dong-san-18826120711512087.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HCM"
+      ],
+      "title": "VPBank tri ân khách hàng với đêm nhạc đặc quyền cùng Đức Trí",
+      "summary": "Ngày 5/12/2026 tại GEM Center (TP.HCM), VPBank sẽ mang đến đêm nhạc đặc quyền - The Timeless Night với sự góp mặt của nhạc sĩ Đức Trí và dàn nhạc Musique De Salon. Qua năm chương nhạc, chương trình sẽ mở ra không gian th...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 11:30:00 +0700",
+      "source_url": "https://cafef.vn/vpbank-tri-an-khach-hang-voi-dem-nhac-dac-quyen-cung-duc-tri-188261207105358481.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "VIB"
+      ],
+      "title": "VIB đẩy mạnh tài trợ nhập khẩu, được ngân hàng Áo vinh danh",
+      "summary": "Trên nền tảng công nghệ hiện đại, đội ngũ chuyên gia giàu kinh nghiệm và mạng lưới hợp tác quốc tế có lịch sử phát triển lâu dài, Ngân hàng Quốc Tế (VIB) đang đẩy mạnh tài trợ nhập khẩu với doanh số L/C trả chậm, thanh t...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 08:05:00 +0700",
+      "source_url": "https://cafef.vn/vib-day-manh-tai-tro-nhap-khau-duoc-ngan-hang-ao-vinh-danh-188261207080514432.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "VND"
+      ],
+      "title": "SACOMBANK khuấy động mùa lễ hội, gửi lộc gần 12 tỷ VND cho khách hàng",
+      "summary": "Trong nhịp sống số hiện nay, tài khoản ngân hàng không chỉ phục vụ nhu cầu nhận tiền, chuyển khoản hay thanh toán mà còn mở ra nhiều tiện ích giúp khách hàng quản lý và gia tăng giá trị dòng tiền....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 08:00:00 +0700",
+      "source_url": "https://cafef.vn/sacombank-khuay-dong-mua-le-hoi-gui-loc-gan-12-ty-vnd-cho-khach-hang-188261206215858213.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "ACB"
+      ],
+      "title": "Sau khoản vay hợp vốn 500 triệu USD và hai lần nâng hạng tín nhiệm, ACB khẳng định vị thế trong Top doanh nghiệp dẫn đầu về quản trị",
+      "summary": "Tiếp nối thành công của khoản vay hợp vốn quốc tế trị giá 500 triệu USD và hai lần nâng hạng tín nhiệm, ACB tiếp tục được vinh danh ACGS20, VNCG50, Top 10 Doanh nghiệp quản trị công ty tốt nhất (nhóm vốn hóa lớn) và Giải...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 07:56:00 +0700",
+      "source_url": "https://cafef.vn/sau-khoan-vay-hop-von-500-trieu-usd-va-hai-lan-nang-hang-tin-nhiem-acb-khang-dinh-vi-the-trong-top-doanh-nghiep-dan-dau-ve-quan-tri-18826120707564153.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
         "PNJ"
       ],
-      "title": "Giá vàng miếng, vàng nhẫn trơn ngày 5/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
-      "summary": "Hiện chênh lệch giá mua - giá bán vàng miếng phổ biến là 4 triệu đồng/lượng....",
+      "title": "Giá vàng miếng, vàng nhẫn trơn chiều tối 6/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải và Phú Quý",
+      "summary": "Tuần qua (30/11–6/12), giá vàng miếng tăng 2 triệu đồng/lượng, chốt tuần ở mức 134–138 triệu đồng/lượng (mua vào – bán ra)....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Sat, 05 Dec 26 03:19:00 +0700",
-      "source_url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-5-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261205001939992.chn"
+      "published_at": "Sun, 06 Dec 26 16:32:00 +0700",
+      "source_url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-toi-6-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261205235429401.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "ACB",
+        "SHB"
+      ],
+      "title": "Ngày 6/12, gửi dưới 100 triệu đồng kỳ hạn 9 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "summary": "Lãi suất tiết kiệm kỳ hạn 9 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 4,1% đến 6,6%/năm. Với khoản tiền gửi 90 triệu đồng, khách hàng có thể nhận được từ gần 2,77 triệu đến gần 4,46 tri...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Sun, 06 Dec 26 12:49:00 +0700",
+      "source_url": "https://cafef.vn/ngay-6-12-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261206115109194.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "ACB",
+        "SHB"
+      ],
+      "title": "Ngày 5/12, gửi dưới 300 triệu đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "summary": "Lãi suất tiết kiệm kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 4,8% đến 6,8%/năm. Với khoản tiền gửi 200 triệu đồng, khách hàng có thể nhận được từ 9,6 triệu đến 13,6 triệu đồng...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Sat, 05 Dec 26 14:56:00 +0700",
+      "source_url": "https://cafef.vn/ngay-5-12-gui-duoi-300-trieu-dong-ky-han-12-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261205145744723.chn"
     },
     {
       "market": "VIETNAM",
@@ -5402,136 +5416,92 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "VND"
+        "PC1"
       ],
-      "title": "Tỷ giá USD bất ngờ tăng vọt, chuyện gì đang xảy ra?",
-      "summary": "Giá USD tại thị trường ngân hàng bất ngờ tăng vọt trong bối cảnh chênh lệch lãi suất VND - USD thu hẹp nhanh chóng và đồng bạc xanh phục hồi trên thị trường quốc tế. Những động thái về giá mua - bán ngoại tệ cùng việc ti...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 00:32:00 +0700",
-      "source_url": "https://cafef.vn/ty-gia-usd-bat-ngo-tang-vot-chuyen-gi-dang-xay-ra-188261204003330219.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "ACB",
-        "SHB"
-      ],
-      "title": "Ngày 3/12, gửi dưới 200 triệu đồng 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-      "summary": "Lãi suất tiết kiệm kỳ hạn 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB hiện dao động từ 3,5% đến 4,65%/năm. Với khoản tiền gửi 100 triệu đồng, người gửi tiền có thể nhận được từ gần 292.000 đồng đến...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 15:57:00 +0700",
-      "source_url": "https://cafef.vn/ngay-3-12-gui-duoi-200-trieu-dong-1-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261203155900561.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "SHB",
-        "VIB"
-      ],
-      "title": "Techcombank, SHB, VPBank, HDBank, VIB mang về hàng tỷ USD cho Việt Nam",
-      "summary": "Hàng loạt ngân hàng Việt Nam liên tiếp công bố các thương vụ huy động vốn quốc tế trị giá hàng trăm triệu đến hơn một tỷ USD, bổ sung nguồn lực tài chính trong bối cảnh nhu cầu vốn của nền kinh tế ngày càng lớn....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 11:28:00 +0700",
-      "source_url": "https://cafef.vn/techcombank-shb-vpbank-hdbank-vib-mang-ve-hang-ty-usd-cho-viet-nam-18826120311292203.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "PNJ"
-      ],
-      "title": "PNJ đột ngột tăng mạnh giá vàng nhẫn, mức tăng gấp nhiều lần các doanh nghiệp khác",
-      "summary": "Tuy nhiên, dù tăng mạnh nhất, nhẫn PNJ vẫn rẻ nhất thị trường....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 10:19:00 +0700",
-      "source_url": "https://cafef.vn/pnj-dot-ngot-tang-manh-gia-vang-nhan-muc-tang-gap-nhieu-lan-cac-doanh-nghiep-khac-188261203100002668.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "ACB"
-      ],
-      "title": "Đầu tư chứng chỉ quỹ cùng ACB: Khi thời gian cũng là tài sản",
-      "summary": "Khi tài sản gia tăng, bài toán tài chính không chỉ là tìm kiếm cơ hội sinh lời, mà còn là phân bổ nguồn vốn phù hợp với mục tiêu dài hạn, quản trị rủi ro và dành thời gian cho những điều thực sự quan trọng. Với thông điệ...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 08:00:00 +0700",
-      "source_url": "https://cafef.vn/dau-tu-chung-chi-quy-cung-acb-khi-thoi-gian-cung-la-tai-san-188261202220304113.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "VIB"
-      ],
-      "title": "Từ mua sắm, du lịch đến tiệc cuối năm: Nhận lại tiền triệu khi chi tiêu với thẻ tín dụng VIB",
-      "summary": "Cuối năm thường là dịp có nhiều khoản cần chi tiêu, từ mua sắm, du lịch đến tiệc liên hoan. Với thẻ tín dụng VIB và chương trình \"Siêu Tiệc Đáng Giá\", chủ thẻ có thể kết hợp voucher, hoàn tiền và ưu đãi từ đối tác để tối...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 03 Dec 26 07:30:00 +0700",
-      "source_url": "https://cafef.vn/tu-mua-sam-du-lich-den-tiec-cuoi-nam-nhan-lai-tien-trieu-khi-chi-tieu-voi-the-tin-dung-vib-188261202144435704.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "MSB"
-      ],
-      "title": "MSB tiếp tục được Moody’s đánh giá triển vọng ổn định",
-      "summary": "Moody’s Ratings (Moody’s) vừa công bố kết quả đánh giá định kỳ đối với MSB, Xếp hạng tiền gửi, Nhà phát hành Ba3 và triển vọng xếp hạng tín nhiệm của ngân hàng tiếp tục được đánh giá ở mức Ổn định (Stable)....",
-      "event_type": "ESOP_PHAT_HANH",
-      "severity": "WARNING",
-      "published_at": "Wed, 02 Dec 26 17:30:00 +0700",
-      "source_url": "https://cafef.vn/msb-tiep-tuc-duoc-moodys-danh-gia-trien-vong-on-dinh-188261202151443513.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "ACB"
-      ],
-      "title": "Toàn cảnh dự phòng bao nợ xấu của 28 ngân hàng: Nhà băng Top 3 gây bất ngờ, không phải Techcombank, MB hay ACB",
-      "summary": "Phần lớn ngân hàng ghi nhận tỷ lệ dự phòng bao phủ nợ xấu sụt giảm trong 9 tháng đầu năm. Chỉ còn 4 ngân hàng có tỷ lệ này trên mức 100%....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Wed, 02 Dec 26 15:20:00 +0700",
-      "source_url": "https://cafef.vn/toan-canh-du-phong-bao-no-xau-cua-28-ngan-hang-nha-bang-top-3-gay-bat-ngo-khong-phai-techcombank-mb-hay-acb-188261202152108347.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "ACV"
-      ],
-      "title": "Bộ Xây dựng yêu cầu xác định rõ thời hạn triển khai các hạng mục, dịch vụ tại sân bay Long Thành",
-      "summary": "Bộ Xây dựng yêu cầu ACV, Vietnam Airlines và Vietjet xác định rõ thời gian đưa các hạng mục tại sân bay Long Thành vào khai thác. Trường hợp không bảo đảm tiến độ, các đơn vị phải báo cáo đề xuất điều chỉnh trước ngày 5/...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 17:12:00 +0700",
-      "source_url": "https://cafef.vn/bo-xay-dung-yeu-cau-xac-dinh-ro-thoi-han-trien-khai-cac-hang-muc-dich-vu-tai-san-bay-long-thanh-188261204155400665.chn"
+      "title": "Tổng giám đốc CII nói về khoản chi nghìn tỷ đồng vào PC1 và cho biết: Vẫn tiếp tục mua vào",
+      "summary": "Tại Đại hội đồng cổ đông bất thường sáng 7/12, ông Lê Quốc Bình, Tổng giám đốc CII, khẳng định khoản đầu tư vào Tập đoàn PC1 là 'đầu tư chiến lược dài hạn' chứ không phải 'đầu tư tài chính ngắn hạn'. Ông đưa ra ba lý do ...",
+      "event_type": "BCTC_KET_QUA_KINH_DOANH",
+      "severity": "CRITICAL",
+      "published_at": "Mon, 07 Dec 26 17:58:00 +0700",
+      "source_url": "https://cafef.vn/tong-giam-doc-cii-noi-ve-khoan-chi-nghin-ty-dong-vao-pc1-va-cho-biet-van-tiep-tuc-mua-vao-188261207155917771.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
         "HCM"
       ],
-      "title": "‏Đòn bẩy hạ tầng và du lịch “kích hoạt” khẩu vị căn hộ mặt biển của người Đà Nẵng‏",
-      "summary": "‏Bên cạnh dòng vốn từ các nhà đầu tư Hà Nội, TP.HCM, thị trường bất động sản Đà Nẵng chứng kiến chuyển động đáng chú ý khi tầng lớp trung lưu bản địa bắt đầu tái cơ cấu danh mục tài sản, hướng dòng tiền về phân khúc căn ...",
+      "title": "TP.HCM phê duyệt dự án sửa đổi, bổ sung Bảng giá đất áp dụng từ ngày 1/1/2027",
+      "summary": "UBND TP.HCM đã ban hành Quyết định phê duyệt dự án sửa đổi, bổ sung Bảng giá đất trên địa bàn Thành phố, áp dụng từ ngày 1/1/2027....",
+      "event_type": "NGHI_QUYET_HDQT_DU_AN",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 26 14:59:00 +0700",
+      "source_url": "https://cafef.vn/tphcm-phe-duyet-du-an-sua-doi-bo-sung-bang-gia-dat-ap-dung-tu-ngay-1-1-2027-188261207135237432.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HCM"
+      ],
+      "title": "Thu hồi 220ha đất tại phường Tam Thắng từng giao cho VungTau Intourco",
+      "summary": "TP.HCM thu hồi 220ha đất tại phường Tam Thắng từng giao cho VungTau Intourco để liên doanh với nước ngoài xây dựng và kinh doanh khu văn hóa, thể thao và du lịch....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 16:30:00 +0700",
-      "source_url": "https://cafef.vn/don-bay-ha-tang-va-du-lich-kich-hoat-khau-vi-can-ho-mat-bien-cua-nguoi-da-nang-188261204161350613.chn"
+      "published_at": "Mon, 07 Dec 26 12:00:00 +0700",
+      "source_url": "https://cafef.vn/thu-hoi-220ha-dat-tai-phuong-tam-thang-tung-giao-cho-vungtau-intourco-188261207103040373.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "DIG",
+        "FTS",
+        "HSG",
+        "MBB",
+        "TCB"
+      ],
+      "title": "Ngoài DIG, thêm hai cổ phiếu nguy cơ bị VanEck ETF loại khỏi danh mục",
+      "summary": "Trong khi FTSE giữ nguyên thành phần rổ FTSE Vietnam Index, bộ chỉ số FTSE Vietnam All-Share FOL-adjusted Index bổ sung LPS và loại ba cổ phiếu HT1, MBB, TCB. Ở chiều khác, dự báo VanEck Vietnam ETF sẽ không thêm cổ phiế...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 2026 08:48:04 GMT",
+      "source_url": "https://vneconomy.vn/ngoai-dig-them-hai-co-phieu-nguy-co-bi-vaneck-etf-loai-khoi-danh-muc.htm"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "MBS"
+      ],
+      "title": "Dự báo lãi suất huy động có thể đi ngang hoặc điều chỉnh giảm nhẹ trong tháng cuối năm",
+      "summary": "MBS dự báo lãi suất huy động có thể đi ngang hoặc điều chỉnh giảm nhẹ trong tháng cuối năm....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 2026 06:37:29 GMT",
+      "source_url": "https://vneconomy.vn/du-bao-lai-suat-huy-dong-co-the-di-ngang-hoac-dieu-chinh-giam-nhe-trong-thang-cuoi-nam.htm"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "DIG",
+        "VHM",
+        "VIC"
+      ],
+      "title": "Ước tính VanEck Vietnam ETF sắp loại một cổ phiếu bất động sản khỏi danh mục",
+      "summary": "Ước tính VHM là cổ phiếu được VanEck Vietnam ETF mua vào mạnh nhất, trong khi VIC nằm trong nhóm bị bán ra đáng kể. Cổ phiếu DIG cũng dự kiến bị loại khỏi danh mục....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 2026 03:34:08 GMT",
+      "source_url": "https://vneconomy.vn/uoc-tinh-vaneck-vietnam-etf-sap-loai-mot-co-phieu-bat-dong-san-khoi-danh-muc.htm"
     },
     {
       "market": "VIETNAM",
       "symbols": [
         "FPT"
       ],
-      "title": "FPT sắp làm tổ hợp giáo dục tại một tỉnh đặc biệt, đón hơn 3.800 học sinh, sinh viên mỗi năm",
-      "summary": "Dự án Tổ hợp giáo dục tại phường Đồng Hới có tổng vốn đầu tư 338 tỷ đồng, diện tích sử dụng đất dự kiến 5,1 ha, quy mô tiếp nhận khoảng 3.840 học sinh, sinh viên mỗi năm....",
-      "event_type": "NGHI_QUYET_HDQT_DU_AN",
+      "title": "Khối ngoại bất ngờ quay lại mua ròng trên HoSE, FPT được gom nhiều nhất",
+      "summary": "Giao dịch của nhà đầu tư nước ngoài là điểm sáng phiên cuối tuần khi nhóm này mua ròng 158,3 tỷ đồng trên HOSE. FPT được mua ròng mạnh nhất với 169,2 tỷ đồng......",
+      "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Fri, 04 Dec 26 12:47:00 +0700",
-      "source_url": "https://cafef.vn/fpt-sap-lam-to-hop-giao-duc-tai-mot-tinh-dac-biet-don-hon-3800-hoc-sinh-sinh-vien-moi-nam-188261204110255365.chn"
+      "published_at": "Sun, 06 Dec 2026 03:12:18 GMT",
+      "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-quay-lai-mua-rong-tren-hose-fpt-duoc-gom-nhieu-nhat.htm"
     },
     {
       "market": "VIETNAM",
@@ -5599,46 +5569,38 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "CEO"
+        "VND"
       ],
-      "title": "Những điều khiến tỷ phú Warren Buffett trở nên khác biệt",
-      "summary": "Ngày thứ Ba (1/12), tỷ phú Warren Buffett, cựu CEO tập đoàn Berkshire Hathaway, qua đời ở tuổi 96, để lại di sản không chỉ là khối tài sản 158 tỷ USD mà còn là những phẩm chất như kiên nhẫn, cần mẫn và khiêm tốn......",
+      "title": "Đồng Việt Nam tăng giá trên thị trường ngoại tệ chính thức",
+      "summary": "Trong phiên sáng 7/12 so với phiên cuối tuần trước, tỷ giá USD trên thị trường liên ngân hàng và các ngân hàng thương mại đồng loạt giảm khoảng 130 đồng/USD, tương đương 0,5%. Cập nhật thị trường cho thấy, VND là 1 trong...",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Wed, 02 Dec 2026 12:27:20 GMT",
-      "source_url": "https://vneconomy.vn/nhung-dieu-khien-ty-phu-warren-buffett-tro-nen-khac-biet.htm"
+      "published_at": "Mon, 07 Dec 2026 10:08:23 GMT",
+      "source_url": "https://vneconomy.vn/dong-viet-nam-tang-gia-tren-thi-truong-ngoai-te-chinh-thuc.htm"
     },
     {
       "market": "VIETNAM",
       "symbols": [
-        "VHM",
-        "VIC"
+        "VIB"
       ],
-      "title": "Blue-chips “hụt hơi”, VN-Index mất sạch đà tăng, thanh khoản vẫn cực thấp",
-      "summary": "Ngay cả khi VIC, VHM vẫn còn xanh, VN-Index cũng đã để mất toàn bộ mức tăng trong phiên sáng nay. Nguyên nhân quan trọng là thị trường thiếu dòng tiền đủ bền vững để nâng đỡ giá trong khi khối ngoại vẫn xả không ngừng....",
+      "title": "VIB đẩy mạnh tài trợ nhập khẩu, được ngân hàng Áo vinh danh",
+      "summary": "Trên nền tảng công nghệ hiện đại, đội ngũ chuyên gia giàu kinh nghiệm và mạng lưới hợp tác quốc tế có lịch sử phát triển lâu dài, Ngân hàng Quốc Tế (VIB) đang đẩy mạnh tài trợ nhập khẩu với doanh số L/C trả chậm, thanh t...",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Wed, 02 Dec 2026 05:03:56 GMT",
-      "source_url": "https://vneconomy.vn/blue-chips-hut-hoi-vn-index-mat-sach-da-tang-thanh-khoan-van-cuc-thap.htm"
+      "published_at": "Mon, 07 Dec 2026 04:50:15 GMT",
+      "source_url": "https://vneconomy.vn/vib-day-manh-tai-tro-nhap-khau-duoc-ngan-hang-ao-vinh-danh.htm"
     },
     {
       "market": "VIETNAM",
       "symbols": [
-        "FPT",
-        "HDB",
-        "HPG",
-        "MBB",
-        "MSN",
-        "TCB",
-        "VIC",
-        "VPB"
+        "PNJ"
       ],
-      "title": "Khối ngoại bất ngờ quay lại mua ròng, một cổ phiếu ngân hàng được gom nhiều nhất",
-      "summary": "Dòng tiền ngoại đảo chiều mua ròng nhẹ với giá trị 41,7 tỷ đồng. TCB được mua ròng mạnh nhất với 113,9 tỷ đồng, tiếp đến là MBB, VIC, MSN và HPG. Ở chiều bán ròng, VPB dẫn đầu với 93,3 tỷ đồng, tiếp đến là FPT và HDB....",
+      "title": "Giá vàng SJC phục hồi, vàng nhẫn tăng vọt 3,5 triệu đồng mỗi lượng",
+      "summary": "Trong phiên 5/12, giá vàng miếng SJC đảo chiều tăng phổ biến 2,5 triệu đồng/lượng ở cả hai chiều mua và bán sau chuỗi giảm trước đó. Vàng nhẫn tăng 1,5–3,5 triệu đồng/lượng tùy thương hiệu. PNJ tăng mạnh nhất, chênh lệch...",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Tue, 01 Dec 2026 14:34:42 GMT",
-      "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-quay-lai-mua-rong-mot-co-phieu-ngan-hang-duoc-gom-nhieu-nhat.htm"
+      "published_at": "Sun, 06 Dec 2026 00:39:07 GMT",
+      "source_url": "https://vneconomy.vn/gia-vang-sjc-phuc-hoi-vang-nhan-tang-vot-35-trieu-dong-moi-luong.htm"
     },
     {
       "market": "VIETNAM",
@@ -5703,14 +5665,74 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "VIB"
+        "HCM"
       ],
-      "title": "VIB 6 năm liên tiếp trong Top 50 công ty kinh doanh hiệu quả nhất Việt Nam",
-      "summary": "Ngân hàng Quốc Tế (VIB) lần thứ sáu liên tiếp được vinh danh trong Top 50 công ty kinh doanh hiệu quả nhất Việt Nam. Theo số liệu của bảng xếp hạng, giai đoạn 2023–2025, ngân hàng đạt tỷ suất lợi nhuận trên vốn chủ sở hữ...",
-      "event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "severity": "CRITICAL",
-      "published_at": "Mon, 30 Nov 2026 04:50:54 GMT",
-      "source_url": "https://vneconomy.vn/vib-6-nam-lien-tiep-trong-top-50-cong-ty-kinh-doanh-hieu-qua-nhat-viet-nam.htm"
+      "title": "Cổ phiếu ngân hàng nhỏ nhất sàn TP HCM tăng gấp rưỡi trong nửa tháng",
+      "summary": "Lội ngược dòng thị trường, cổ phiếu KienlongBank - nhà băng từng có vốn hóa nhỏ nhất sàn TP HCM - tăng hơn 60% sau 9 phiên đi lên liên tiếp....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 2026 14:20:59 +0700",
+      "source_url": "https://vnexpress.net/co-phieu-ngan-hang-nho-nhat-san-tp-hcm-tang-gap-ruoi-trong-nua-thang-5153241.html"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HCM"
+      ],
+      "title": "TP HCM lần đầu thu ngân sách hơn một triệu tỷ đồng",
+      "summary": "Thu ngân sách trên địa bàn TP HCM năm 2026 ước vượt một triệu tỷ đồng, tăng gần 25% so với năm trước....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Mon, 07 Dec 2026 10:47:20 +0700",
+      "source_url": "https://vnexpress.net/tp-hcm-lan-dau-thu-ngan-sach-hon-mot-trieu-ty-dong-5153150.html"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "MBS"
+      ],
+      "title": "MBS: 'Lãi suất tiết kiệm khó giảm sâu'",
+      "summary": "Tăng trưởng huy động vốn đã theo sát tín dụng, song MBS dự báo lãi suất tiền gửi vẫn khó giảm sâu trong năm tới....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Sun, 06 Dec 2026 15:42:07 +0700",
+      "source_url": "https://vnexpress.net/mbs-lai-suat-tiet-kiem-kho-giam-sau-5152970.html"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HCM"
+      ],
+      "title": "Vietjet mở đường bay TP HCM - Maldives qua Colombo",
+      "summary": "Vietjet khai trương đường bay TP HCM - Maldives từ ngày 5/12, với ba chuyến khứ hồi mỗi tuần, quá cảnh tại Colombo (Sri Lanka) khoảng 1-1,5 giờ....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Sun, 06 Dec 2026 13:30:00 +0700",
+      "source_url": "https://vnexpress.net/vietjet-mo-duong-bay-tp-hcm-maldives-qua-colombo-5152955.html"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "CEO"
+      ],
+      "title": "Jensen Huang mất 10 tỷ USD sau phiên điều trần",
+      "summary": "Tài sản của CEO Nvidia giảm 10 tỷ USD chỉ trong một phiên, do cổ phiếu hãng chip lao dốc sau phiên điều trần của Huang....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Sat, 05 Dec 2026 08:05:43 +0700",
+      "source_url": "https://vnexpress.net/jensen-huang-mat-10-ty-usd-sau-phien-dieu-tran-5152601.html"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "SHB"
+      ],
+      "title": "SHB triển khai thanh toán qua Apple Pay cho chủ thẻ Mastercard",
+      "summary": "Chủ thẻ tín dụng, thẻ ghi nợ Mastercard của SHB có thể thanh toán qua Apple Pay trên các thiết bị Apple, đồng thời được hoàn 50.000 đồng cho giao dịch đầu tiên nếu đủ điều kiện....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Sat, 05 Dec 2026 09:00:00 +0700",
+      "source_url": "https://vnexpress.net/shb-trien-khai-thanh-toan-qua-apple-pay-cho-chu-the-mastercard-5152487.html"
     },
     {
       "market": "VIETNAM",
@@ -5759,54 +5781,6 @@
       "severity": "CRITICAL",
       "published_at": "Fri, 04 Dec 2026 16:00:00 +0700",
       "source_url": "https://vnexpress.net/chuyen-gia-ban-cach-ung-dung-ai-tang-loi-nhuan-ban-le-5152354.html"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "SHB"
-      ],
-      "title": "Loạt ngân hàng huy động hàng tỷ USD vốn ngoại",
-      "summary": "Techcombank mới vay hợp vốn 1,45 tỷ USD, còn SHB phát hành trái phiếu bằng đôla Singapore, nối dài danh sách nhà băng tìm nguồn vốn quốc tế....",
-      "event_type": "ESOP_PHAT_HANH",
-      "severity": "WARNING",
-      "published_at": "Thu, 03 Dec 2026 06:00:00 +0700",
-      "source_url": "https://vnexpress.net/loat-ngan-hang-huy-dong-hang-ty-usd-von-ngoai-5151574.html"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "HCM"
-      ],
-      "title": "Đề xuất 9 thành phố lớn 'phấn đấu chuyển 100% xe ôm công nghệ sang điện'",
-      "summary": "Thay vì \"bắt buộc\", Bộ Xây dựng vừa điều chỉnh đề xuất, từ nay đến 2030, Hà Nội, TP HCM, Hải Phòng, Đà Nẵng, Cần Thơ, Huế, Đồng Nai, Quảng Ninh và Bắc Ninh \"phấn đấu chuyển đổi 100% xe máy công nghệ, taxi sang điện\"....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Wed, 02 Dec 2026 19:29:22 +0700",
-      "source_url": "https://vnexpress.net/de-xuat-9-thanh-pho-lon-phan-dau-chuyen-100-xe-om-cong-nghe-sang-dien-5151590.html"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "PNJ"
-      ],
-      "title": "PNJ còn 8.300 tỷ đồng hàng tồn kho để xử lý thu đổi",
-      "summary": "Trong 14.300 tỷ đồng hàng tồn kho, khoảng 42% đã dùng bảo đảm khoản vay, nên PNJ chỉ còn 8.300 tỷ đồng cho chương trình thu đổi sản phẩm....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Wed, 02 Dec 2026 15:19:35 +0700",
-      "source_url": "https://vnexpress.net/pnj-con-8-300-ty-dong-hang-ton-kho-de-xu-ly-thu-doi-5151493.html"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "PNJ"
-      ],
-      "title": "PNJ nới chênh lệch giá mua, bán vàng nhẫn lên 6 triệu đồng",
-      "summary": "PNJ tiếp tục hạ giá nhẫn trơn xuống thấp hơn thị trường, xuống 124,8 - 131 triệu đồng, chênh lệch giữa chiều mua và bán lên kỷ lục trên 6 triệu một lượng....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Wed, 02 Dec 2026 11:32:53 +0700",
-      "source_url": "https://vnexpress.net/pnj-noi-chenh-lech-gia-mua-ban-vang-nhan-len-6-trieu-dong-5151372.html"
     }
   ]
 }
