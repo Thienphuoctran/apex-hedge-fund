@@ -160,7 +160,7 @@
     }
   ],
   "tactical_regime": "PATIENT_PREDATOR_100_CASH_STANDDOWN",
-  "last_updated": "2026-12-08 18:44:15",
+  "last_updated": "2026-12-09 08:58:56",
   "tcbs_mcp_url": "https://mcp.tcbs.com.vn/mcp/tcinvest/",
   "current_campaign_phase": "ROUND_1_COMPLETED_100_CASH_WAITING_ROUND_2",
   "initial_capital_vnd": 20000000.0,
@@ -205,17 +205,17 @@
     }
   ],
   "temporal_context": {
-    "timestamp_iso": "2026-12-08T18:44:15.533607",
-    "date_str": "2026-12-08",
-    "date_vn": "08/12/2026",
-    "time_vn": "18:44:15",
-    "weekday_index": 1,
-    "weekday_vn": "Thứ Ba",
-    "full_time_label_vn": "18:44:15 Thứ Ba, ngày 08/12/2026",
-    "market_phase": "AFTER_HOURS_CLOSED",
-    "market_phase_vn": "Ngoài giờ giao dịch (Thứ Ba sau 15h00) — Sàn HOSE/HNX đã đóng cửa",
+    "timestamp_iso": "2026-12-09T08:58:56.985603",
+    "date_str": "2026-12-09",
+    "date_vn": "09/12/2026",
+    "time_vn": "08:58:56",
+    "weekday_index": 2,
+    "weekday_vn": "Thứ Tư",
+    "full_time_label_vn": "08:58:56 Thứ Tư, ngày 09/12/2026",
+    "market_phase": "PRE_MARKET_PREPARATION",
+    "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Tư) — Chuẩn bị kế hoạch tác chiến",
     "is_trading_hours": false,
-    "next_session_note": "Hệ thống thực hiện kiểm toán EOD, rà soát BCTC và chuẩn bị cho phiên kế tiếp."
+    "next_session_note": "Đợi qua 09:15 (sau ATO) để quan sát cung cầu thực chất."
   },
   "debt_vnd": 0.0
 }
