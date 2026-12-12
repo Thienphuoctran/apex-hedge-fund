@@ -160,7 +160,7 @@
     }
   ],
   "tactical_regime": "PATIENT_PREDATOR_100_CASH_STANDDOWN",
-  "last_updated": "2026-12-12 15:18:59",
+  "last_updated": "2026-12-12 19:39:54",
   "tcbs_mcp_url": "https://mcp.tcbs.com.vn/mcp/tcinvest/",
   "current_campaign_phase": "ROUND_1_COMPLETED_100_CASH_WAITING_ROUND_2",
   "initial_capital_vnd": 20000000.0,
@@ -205,13 +205,13 @@
     }
   ],
   "temporal_context": {
-    "timestamp_iso": "2026-12-12T15:18:59.090825",
+    "timestamp_iso": "2026-12-12T19:39:54.389511",
     "date_str": "2026-12-12",
     "date_vn": "12/12/2026",
-    "time_vn": "15:18:59",
+    "time_vn": "19:39:54",
     "weekday_index": 5,
     "weekday_vn": "Thứ Bảy",
-    "full_time_label_vn": "15:18:59 Thứ Bảy, ngày 12/12/2026",
+    "full_time_label_vn": "19:39:54 Thứ Bảy, ngày 12/12/2026",
     "market_phase": "WEEKEND_CLOSED",
     "market_phase_vn": "Nghỉ cuối tuần (Thứ Bảy) — Sàn HOSE/HNX đóng cửa, 0% rủi ro biến động",
     "is_trading_hours": false,
