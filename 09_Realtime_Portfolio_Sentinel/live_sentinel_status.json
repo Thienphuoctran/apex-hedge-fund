@@ -1,5 +1,5 @@
 {
-  "last_scan_utc": "2026-12-13T10:28:47.285617+00:00",
+  "last_scan_utc": "2026-12-14T06:36:33.132411+00:00",
   "total_positions_monitored": 0,
   "emergency_alerts_active": 0,
   "take_profit_alerts_active": 0,
@@ -23,17 +23,17 @@
     ]
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-13T17:28:47.241010",
-    "date_str": "2026-12-13",
-    "date_vn": "13/12/2026",
-    "time_vn": "17:28:47",
-    "weekday_index": 6,
-    "weekday_vn": "Chủ Nhật",
-    "full_time_label_vn": "17:28:47 Chủ Nhật, ngày 13/12/2026",
-    "market_phase": "WEEKEND_CLOSED",
-    "market_phase_vn": "Nghỉ cuối tuần (Chủ Nhật) — Sàn HOSE/HNX đóng cửa, 0% rủi ro biến động",
-    "is_trading_hours": false,
-    "next_session_note": "Phiên giao dịch tiếp theo mở cửa lúc 09:00 sáng Thứ Hai."
+    "timestamp_iso": "2026-12-14T13:36:33.130339",
+    "date_str": "2026-12-14",
+    "date_vn": "14/12/2026",
+    "time_vn": "13:36:33",
+    "weekday_index": 0,
+    "weekday_vn": "Thứ Hai",
+    "full_time_label_vn": "13:36:33 Thứ Hai, ngày 14/12/2026",
+    "market_phase": "AFTERNOON_T2_ABSORPTION",
+    "market_phase_vn": "Phiên Chiều: Khung hấp thụ lượng hàng T+2.5 về tài khoản (13h00-14h00)",
+    "is_trading_hours": true,
+    "next_session_note": "Chờ Khung Giờ Vàng 14h00-14h25 để xác nhận 90% nến ngày."
   },
   "cash_balance_vnd": 979.0,
   "realized_pnl_vnd": 51117.0,
