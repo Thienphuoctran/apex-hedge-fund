@@ -1,5 +1,5 @@
 {
-  "audit_timestamp": "2026-12-14 18:14:03",
+  "audit_timestamp": "2026-12-14 22:24:25",
   "audit_duration_seconds": 0.42,
   "overall_infrastructure_health_score": 80,
   "health_verdict": "CẦN LƯU Ý",
@@ -53,7 +53,7 @@
     "status": "HEALTHY"
   },
   "check_4_git_repository_health": {
-    "git_directory_size_mb": 43.38,
+    "git_directory_size_mb": 43.4,
     "uncommitted_files_count": 13,
     "active_branch": "main",
     "status": "HEALTHY"
@@ -66,8 +66,8 @@
     "status": "HEALTHY"
   },
   "check_6_io_performance_latency": {
-    "json_directory_scan_latency_ms": 6.93,
-    "ssot_load_latency_ms": 0.21,
+    "json_directory_scan_latency_ms": 5.26,
+    "ssot_load_latency_ms": 0.25,
     "benchmark_passed": true,
     "status": "FAST_RESPONSIVE (<150ms)"
   },
@@ -102,7 +102,7 @@
           "SSOT_Portfolio: độ tươi đạt chuẩn (0.0h)"
         ],
         "failures": [],
-        "verified_at": "2026-12-14 18:14:03"
+        "verified_at": "2026-12-14 22:24:26"
       },
       "cbtt_gate": {
         "source": "CBTT_Radar",
@@ -113,7 +113,7 @@
           "CBTT_Radar: độ tươi đạt chuẩn (0.0h)"
         ],
         "failures": [],
-        "verified_at": "2026-12-14 18:14:03"
+        "verified_at": "2026-12-14 22:24:26"
       },
       "diagnostics_logged_events": 0,
       "overall_ok": false
