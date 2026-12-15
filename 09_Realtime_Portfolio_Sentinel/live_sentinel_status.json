@@ -1,5 +1,5 @@
 {
-  "last_scan_utc": "2026-12-15T17:15:09.729974+00:00",
+  "last_scan_utc": "2026-12-15T20:06:16.128624+00:00",
   "total_positions_monitored": 0,
   "emergency_alerts_active": 0,
   "take_profit_alerts_active": 0,
@@ -23,13 +23,13 @@
     ]
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-16T00:15:09.727926",
+    "timestamp_iso": "2026-12-16T03:06:16.126181",
     "date_str": "2026-12-16",
     "date_vn": "16/12/2026",
-    "time_vn": "00:15:09",
+    "time_vn": "03:06:16",
     "weekday_index": 2,
     "weekday_vn": "Thứ Tư",
-    "full_time_label_vn": "00:15:09 Thứ Tư, ngày 16/12/2026",
+    "full_time_label_vn": "03:06:16 Thứ Tư, ngày 16/12/2026",
     "market_phase": "PRE_MARKET_PREPARATION",
     "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Tư) — Chuẩn bị kế hoạch tác chiến",
     "is_trading_hours": false,
