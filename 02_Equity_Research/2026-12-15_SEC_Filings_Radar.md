@@ -1,9 +1,10 @@
 # RADAR CÔNG BỐ THÔNG TIN & SEC EDGAR FILINGS (35 US LEADERS)
-> **Thời gian quét:** 2026-12-15 00:13:55  
-> **Số lượng hồ sơ ghi nhận:** 386 hồ sơ SEC chính thức  
+> **Thời gian quét:** 2026-12-15 17:45:05  
+> **Số lượng hồ sơ ghi nhận:** 387 hồ sơ SEC chính thức  
 
 | Ticker | Loại Form | Mức Độ | Ngày Nộp | Mô Tả Hồ Sơ | Đường Dẫn SEC |
 | :--- | :---: | :---: | :---: | :--- | :---: |
+| **NVDA** | `144` | ℹ️ INFO | 2026-12-14 | SEC Form 144 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
 | **NVDA** | `4` | ℹ️ INFO | 2026-12-11 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
 | **NVDA** | `4` | ℹ️ INFO | 2026-12-11 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
 | **NVDA** | `4` | ℹ️ INFO | 2026-12-11 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
@@ -15,7 +16,6 @@
 | **NVDA** | `4` | ℹ️ INFO | 2026-12-10 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
 | **NVDA** | `4` | ℹ️ INFO | 2026-12-10 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
 | **NVDA** | `4` | ℹ️ INFO | 2026-12-10 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
-| **NVDA** | `4` | ℹ️ INFO | 2026-12-09 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
 | **AAPL** | `4` | ℹ️ INFO | 2026-12-10 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **AAPL** | `4` | ℹ️ INFO | 2026-12-03 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **AAPL** | `4` | ℹ️ INFO | 2026-11-30 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
