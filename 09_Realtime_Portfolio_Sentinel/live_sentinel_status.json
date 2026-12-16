@@ -1,5 +1,5 @@
 {
-  "last_scan_utc": "2026-12-15T20:06:16.128624+00:00",
+  "last_scan_utc": "2026-12-16T07:44:58.186907+00:00",
   "total_positions_monitored": 0,
   "emergency_alerts_active": 0,
   "take_profit_alerts_active": 0,
@@ -23,17 +23,17 @@
     ]
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-16T03:06:16.126181",
+    "timestamp_iso": "2026-12-16T14:44:58.184086",
     "date_str": "2026-12-16",
     "date_vn": "16/12/2026",
-    "time_vn": "03:06:16",
+    "time_vn": "14:44:58",
     "weekday_index": 2,
     "weekday_vn": "Thứ Tư",
-    "full_time_label_vn": "03:06:16 Thứ Tư, ngày 16/12/2026",
-    "market_phase": "PRE_MARKET_PREPARATION",
-    "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Tư) — Chuẩn bị kế hoạch tác chiến",
-    "is_trading_hours": false,
-    "next_session_note": "Đợi qua 09:15 (sau ATO) để quan sát cung cầu thực chất."
+    "full_time_label_vn": "14:44:58 Thứ Tư, ngày 16/12/2026",
+    "market_phase": "ATC_SESSION",
+    "market_phase_vn": "Phiên khớp lệnh định kỳ đóng cửa ATC (14h30-14h45 Thứ Tư)",
+    "is_trading_hours": true,
+    "next_session_note": "Đóng bảng lúc 14h45, tổng kết lúc 15h00."
   },
   "cash_balance_vnd": 979.0,
   "realized_pnl_vnd": 51117.0,
