@@ -1,7 +1,7 @@
 {
-  "resolution_id": "APEX-COUNCIL-11DEPT-ADAPTIVE-2026-12-16",
-  "generated_at": "19:09:42 Thứ Tư, ngày 16/12/2026",
-  "execution_time_seconds": 12.98,
+  "resolution_id": "APEX-COUNCIL-11DEPT-ADAPTIVE-2026-12-17",
+  "generated_at": "06:09:50 Thứ Năm, ngày 17/12/2026",
+  "execution_time_seconds": 18.44,
   "account_id": "105C307855",
   "account_cash_vnd": 979.0,
   "account_nav_vnd": 20051117.0,
@@ -521,15 +521,15 @@
       "price": 47750.0,
       "rs_rating": 23,
       "rejected_by": "Ban 3 VN (VSA/RS) & Ban 4 VN (Capital Fit)",
-      "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (47,750 ₫) đang gãy dưới MA20 (50,438 ₫), sức mạnh giá RS rơi xuống 23/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 487742.59% NAV."
+      "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (47,750 ₫) đang gãy dưới MA20 (50,392 ₫), sức mạnh giá RS rơi xuống 23/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 487742.59% NAV."
     },
     {
       "code": "DGC",
       "name": "Tập đoàn Hóa chất Đức Giang",
       "price": 33700.0,
-      "rs_rating": 40,
+      "rs_rating": 41,
       "rejected_by": "Ban 3 VN (Wyckoff/RS)",
-      "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 40/99, giá 33,700 ₫ dưới MA20 32,732 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
+      "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 41/99, giá 33,700 ₫ dưới MA20 32,575 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
     },
     {
       "code": "MWG",
@@ -559,7 +559,7 @@
       "code": "DXG",
       "name": "Tập đoàn Đất Xanh",
       "price": 10100.0,
-      "rs_rating": 33,
+      "rs_rating": 34,
       "rejected_by": "Ban 4 VN (Quản trị Rủi ro Lô 100 CP)",
       "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 10,100 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 103166.5% tổng NAV (1,010,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
     },
