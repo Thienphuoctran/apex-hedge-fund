@@ -160,7 +160,7 @@
     }
   ],
   "tactical_regime": "PATIENT_PREDATOR_100_CASH_STANDDOWN",
-  "last_updated": "2026-12-17 10:40:43",
+  "last_updated": "2026-12-17 13:58:05",
   "tcbs_mcp_url": "https://mcp.tcbs.com.vn/mcp/tcinvest/",
   "current_campaign_phase": "ROUND_1_COMPLETED_100_CASH_WAITING_ROUND_2",
   "initial_capital_vnd": 20000000.0,
@@ -205,17 +205,17 @@
     }
   ],
   "temporal_context": {
-    "timestamp_iso": "2026-12-17T10:40:43.513566",
+    "timestamp_iso": "2026-12-17T13:58:05.652174",
     "date_str": "2026-12-17",
     "date_vn": "17/12/2026",
-    "time_vn": "10:40:43",
+    "time_vn": "13:58:05",
     "weekday_index": 3,
     "weekday_vn": "Thứ Năm",
-    "full_time_label_vn": "10:40:43 Thứ Năm, ngày 17/12/2026",
-    "market_phase": "MORNING_SESSION",
-    "market_phase_vn": "Đang trong Phiên Sáng (Thứ Năm) — Kỷ luật KHÔNG FOMO mua đuổi giá xanh",
+    "full_time_label_vn": "13:58:05 Thứ Năm, ngày 17/12/2026",
+    "market_phase": "AFTERNOON_T2_ABSORPTION",
+    "market_phase_vn": "Phiên Chiều: Khung hấp thụ lượng hàng T+2.5 về tài khoản (13h00-14h00)",
     "is_trading_hours": true,
-    "next_session_note": "Quan sát áp lực cung cầu; chờ nhịp hấp thụ chiều."
+    "next_session_note": "Chờ Khung Giờ Vàng 14h00-14h25 để xác nhận 90% nến ngày."
   },
   "debt_vnd": 0.0
 }
