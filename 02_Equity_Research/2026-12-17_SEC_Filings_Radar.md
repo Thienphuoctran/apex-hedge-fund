@@ -1,6 +1,6 @@
 # RADAR CÔNG BỐ THÔNG TIN & SEC EDGAR FILINGS (35 US LEADERS)
-> **Thời gian quét:** 2026-12-17 15:19:39  
-> **Số lượng hồ sơ ghi nhận:** 384 hồ sơ SEC chính thức  
+> **Thời gian quét:** 2026-12-17 22:12:52  
+> **Số lượng hồ sơ ghi nhận:** 383 hồ sơ SEC chính thức  
 
 | Ticker | Loại Form | Mức Độ | Ngày Nộp | Mô Tả Hồ Sơ | Đường Dẫn SEC |
 | :--- | :---: | :---: | :---: | :--- | :---: |
