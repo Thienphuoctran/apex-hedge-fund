@@ -1,6 +1,6 @@
 # RADAR CÔNG BỐ THÔNG TIN & SEC EDGAR FILINGS (35 US LEADERS)
-> **Thời gian quét:** 2026-12-18 05:18:42  
-> **Số lượng hồ sơ ghi nhận:** 388 hồ sơ SEC chính thức  
+> **Thời gian quét:** 2026-12-18 15:01:14  
+> **Số lượng hồ sơ ghi nhận:** 389 hồ sơ SEC chính thức  
 
 | Ticker | Loại Form | Mức Độ | Ngày Nộp | Mô Tả Hồ Sơ | Đường Dẫn SEC |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -16,6 +16,8 @@
 | **NVDA** | `4` | ℹ️ INFO | 2026-12-10 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
 | **NVDA** | `4` | ℹ️ INFO | 2026-12-10 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
 | **NVDA** | `4` | ℹ️ INFO | 2026-12-10 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001045810) |
+| **AAPL** | `4` | ℹ️ INFO | 2026-12-17 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
+| **AAPL** | `4` | ℹ️ INFO | 2026-12-17 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **AAPL** | `4` | ℹ️ INFO | 2026-12-10 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **AAPL** | `4` | ℹ️ INFO | 2026-12-03 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **AAPL** | `4` | ℹ️ INFO | 2026-11-30 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
@@ -26,7 +28,6 @@
 | **AAPL** | `4` | ℹ️ INFO | 2026-11-18 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **AAPL** | `144` | ℹ️ INFO | 2026-11-16 | SEC Form 144 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **AAPL** | `4` | ℹ️ INFO | 2026-11-12 | FORM 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
-| **AAPL** | `8-K` | ⚠️ WARNING | 2026-11-09 | SEC Form 8-K | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000320193) |
 | **MSFT** | `4` | ℹ️ INFO | 2026-12-15 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `4` | ℹ️ INFO | 2026-12-15 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `4` | ℹ️ INFO | 2026-12-11 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
@@ -38,9 +39,8 @@
 | **MSFT** | `4` | ℹ️ INFO | 2026-12-11 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `4` | ℹ️ INFO | 2026-12-11 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `4` | ℹ️ INFO | 2026-12-11 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
-| **GOOGL** | `4` | ℹ️ INFO | 2026-12-16 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
-| **GOOGL** | `4` | ℹ️ INFO | 2026-12-16 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
-| **GOOGL** | `4` | ℹ️ INFO | 2026-12-16 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
+| **GOOGL** | `4` | ℹ️ INFO | 2026-12-17 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
+| **GOOGL** | `4` | ℹ️ INFO | 2026-12-17 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-12-16 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-12-16 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-12-16 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
