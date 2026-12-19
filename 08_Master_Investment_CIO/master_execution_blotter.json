@@ -1,6 +1,6 @@
 {
   "report_title": "Apex Master CIO Final Investment Decision & Execution Blotter",
-  "generated_at_utc": "2026-12-18T20:40:07.410028+00:00",
+  "generated_at_utc": "2026-12-19T02:51:16.946861+00:00",
   "trading_date": "2026-12-19",
   "cio_desk_verdict": "100% TIỀN MẶT (979 ₫) — ĐÃ TẤT TOÁN VÒNG 1 (LÃI RÒNG +51,117 ₫) & ĐỢI TẦM NGẮM VÒNG 2",
   "active_market_regime": {
@@ -723,16 +723,16 @@
     "sandbox_math_verified": true,
     "portfolio_allocation_verified": "100% TIỀN MẶT (979 VNĐ) | 0 CP NẮM GIỮ | LÃI ĐÃ CHỐT +51,117 VNĐ",
     "max_risk_locked_pct": 0.0,
-    "timestamp": "03:40:07 Thứ Bảy, ngày 19/12/2026"
+    "timestamp": "09:51:16 Thứ Bảy, ngày 19/12/2026"
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-19T03:40:07.409242",
+    "timestamp_iso": "2026-12-19T09:51:16.945439",
     "date_str": "2026-12-19",
     "date_vn": "19/12/2026",
-    "time_vn": "03:40:07",
+    "time_vn": "09:51:16",
     "weekday_index": 5,
     "weekday_vn": "Thứ Bảy",
-    "full_time_label_vn": "03:40:07 Thứ Bảy, ngày 19/12/2026",
+    "full_time_label_vn": "09:51:16 Thứ Bảy, ngày 19/12/2026",
     "market_phase": "WEEKEND_CLOSED",
     "market_phase_vn": "Nghỉ cuối tuần (Thứ Bảy) — Sàn HOSE/HNX đóng cửa, 0% rủi ro biến động",
     "is_trading_hours": false,
