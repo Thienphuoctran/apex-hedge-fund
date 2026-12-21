@@ -1,6 +1,6 @@
 {
   "report_title": "Apex Master CIO Final Investment Decision & Execution Blotter",
-  "generated_at_utc": "2026-12-21T02:51:45.709764+00:00",
+  "generated_at_utc": "2026-12-21T07:00:22.037027+00:00",
   "trading_date": "2026-12-21",
   "cio_desk_verdict": "100% TIỀN MẶT (979 ₫) — ĐÃ TẤT TOÁN VÒNG 1 (LÃI RÒNG +51,117 ₫) & ĐỢI TẦM NGẮM VÒNG 2",
   "active_market_regime": {
@@ -723,20 +723,20 @@
     "sandbox_math_verified": true,
     "portfolio_allocation_verified": "100% TIỀN MẶT (979 VNĐ) | 0 CP NẮM GIỮ | LÃI ĐÃ CHỐT +51,117 VNĐ",
     "max_risk_locked_pct": 0.0,
-    "timestamp": "09:51:45 Thứ Hai, ngày 21/12/2026"
+    "timestamp": "14:00:22 Thứ Hai, ngày 21/12/2026"
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-21T09:51:45.708649",
+    "timestamp_iso": "2026-12-21T14:00:22.035234",
     "date_str": "2026-12-21",
     "date_vn": "21/12/2026",
-    "time_vn": "09:51:45",
+    "time_vn": "14:00:22",
     "weekday_index": 0,
     "weekday_vn": "Thứ Hai",
-    "full_time_label_vn": "09:51:45 Thứ Hai, ngày 21/12/2026",
-    "market_phase": "MORNING_SESSION",
-    "market_phase_vn": "Đang trong Phiên Sáng (Thứ Hai) — Kỷ luật KHÔNG FOMO mua đuổi giá xanh",
+    "full_time_label_vn": "14:00:22 Thứ Hai, ngày 21/12/2026",
+    "market_phase": "GOLDEN_HOUR_14H00_14H25",
+    "market_phase_vn": "🔥 KHUNG GIỜ VÀNG TÁC CHIẾN (14h00-14h25 Thứ Hai) — Thời điểm quyết định giải ngân/cơ cấu",
     "is_trading_hours": true,
-    "next_session_note": "Quan sát áp lực cung cầu; chờ nhịp hấp thụ chiều."
+    "next_session_note": "Sau 14h30 bước vào phiên ATC."
   },
   "completed_orders_history": [
     {
