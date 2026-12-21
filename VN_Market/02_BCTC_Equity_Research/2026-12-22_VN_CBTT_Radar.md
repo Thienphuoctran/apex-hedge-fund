@@ -1,6 +1,6 @@
 # RADAR CÔNG BỐ THÔNG TIN, BCTC & NGHỊ QUYẾT HĐQT (TOÀN THỊ TRƯỜNG 144+ MÃ TTCK VIỆT NAM)
-> **Thời gian quét:** 2026-12-22 01:16:29  
-> **Số sự kiện ghi nhận:** 48 thông báo  
+> **Thời gian quét:** 2026-12-22 04:38:37  
+> **Số sự kiện ghi nhận:** 49 thông báo  
 
 | Mã CK | Phân Loại Sự Kiện | Mức Độ | Tiêu Đề Công Bố | Nguồn Tin |
 | :--- | :---: | :---: | :--- | :---: |
@@ -47,6 +47,7 @@
 | **VIB** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Du học kỳ xuân 2027: Tận dụng nhịp giảm tỷ giá cùng VIB | [Xem Link](https://vneconomy.vn/du-hoc-ky-xuan-2027-tan-dung-nhip-giam-ty-gia-cung-vib.htm) |
 | **SHB** | `NGHI_QUYET_HDQT_DU_AN` | ℹ️ TIN TỨC | Ngân hàng tư nhân hiếm hoi nắm giữ 100% quyền sở hữu trụ sở chính | [Xem Link](https://vneconomy.vn/ngan-hang-tu-nhan-hiem-hoi-nam-giu-100-quyen-so-huu-tru-so-chinh.htm) |
 | **PNJ** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Giá vàng miếng SJC nằm im trong phiên đầu tuần | [Xem Link](https://vneconomy.vn/gia-vang-mieng-sjc-nam-im-trong-phien-dau-tuan.htm) |
+| **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Chợ đầu mối TP HCM có thể được hỗ trợ đến 10 tỷ đồng kiểm soát thực phẩm | [Xem Link](https://vnexpress.net/cho-dau-moi-tp-hcm-co-the-duoc-ho-tro-den-10-ty-dong-kiem-soat-thuc-pham-5158507.html) |
 | **CEO** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI | [Xem Link](https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-kiem-soat-xuat-khau-chip-ai-5158298.html) |
 | **FPT** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | FPT Telecom được vinh danh tại hai giải thưởng Marketing năm 2026 | [Xem Link](https://vnexpress.net/fpt-telecom-duoc-vinh-danh-tai-hai-giai-thuong-marketing-nam-2026-5157850.html) |
 | **BSR** | `BCTC_KET_QUA_KINH_DOANH` | 🔥 BCTC MỚI | Chủ nhà máy lọc hóa dầu Dung Quất muốn giữ lại lợi nhuận để tái đầu tư | [Xem Link](https://vnexpress.net/chu-nha-may-loc-hoa-dau-dung-quat-muon-giu-lai-loi-nhuan-de-tai-dau-tu-5157716.html) |
