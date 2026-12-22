@@ -1,6 +1,6 @@
 {
   "report_title": "Apex Master CIO Final Investment Decision & Execution Blotter",
-  "generated_at_utc": "2026-12-22T04:34:42.851450+00:00",
+  "generated_at_utc": "2026-12-22T07:24:27.393927+00:00",
   "trading_date": "2026-12-22",
   "cio_desk_verdict": "100% TIỀN MẶT (979 ₫) — ĐÃ TẤT TOÁN VÒNG 1 (LÃI RÒNG +51,117 ₫) & ĐỢI TẦM NGẮM VÒNG 2",
   "active_market_regime": {
@@ -723,20 +723,20 @@
     "sandbox_math_verified": true,
     "portfolio_allocation_verified": "100% TIỀN MẶT (979 VNĐ) | 0 CP NẮM GIỮ | LÃI ĐÃ CHỐT +51,117 VNĐ",
     "max_risk_locked_pct": 0.0,
-    "timestamp": "11:34:42 Thứ Ba, ngày 22/12/2026"
+    "timestamp": "14:24:27 Thứ Ba, ngày 22/12/2026"
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-22T11:34:42.850690",
+    "timestamp_iso": "2026-12-22T14:24:27.393056",
     "date_str": "2026-12-22",
     "date_vn": "22/12/2026",
-    "time_vn": "11:34:42",
+    "time_vn": "14:24:27",
     "weekday_index": 1,
     "weekday_vn": "Thứ Ba",
-    "full_time_label_vn": "11:34:42 Thứ Ba, ngày 22/12/2026",
-    "market_phase": "LUNCH_BREAK",
-    "market_phase_vn": "Nghỉ trưa giữa hai phiên (Thứ Ba) — Sàn tạm nghỉ 11h30-13h00",
-    "is_trading_hours": false,
-    "next_session_note": "Phiên chiều mở cửa lúc 13:00 (Hàng T+2.5 về tài khoản)."
+    "full_time_label_vn": "14:24:27 Thứ Ba, ngày 22/12/2026",
+    "market_phase": "GOLDEN_HOUR_14H00_14H25",
+    "market_phase_vn": "🔥 KHUNG GIỜ VÀNG TÁC CHIẾN (14h00-14h25 Thứ Ba) — Thời điểm quyết định giải ngân/cơ cấu",
+    "is_trading_hours": true,
+    "next_session_note": "Sau 14h30 bước vào phiên ATC."
   },
   "completed_orders_history": [
     {
