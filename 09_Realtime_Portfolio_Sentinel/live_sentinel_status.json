@@ -1,5 +1,5 @@
 {
-  "last_scan_utc": "2026-12-23T03:47:58.579976+00:00",
+  "last_scan_utc": "2026-12-23T06:57:52.469894+00:00",
   "total_positions_monitored": 0,
   "emergency_alerts_active": 0,
   "take_profit_alerts_active": 0,
@@ -23,17 +23,17 @@
     ]
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-23T10:47:58.577414",
+    "timestamp_iso": "2026-12-23T13:57:52.468044",
     "date_str": "2026-12-23",
     "date_vn": "23/12/2026",
-    "time_vn": "10:47:58",
+    "time_vn": "13:57:52",
     "weekday_index": 2,
     "weekday_vn": "Thứ Tư",
-    "full_time_label_vn": "10:47:58 Thứ Tư, ngày 23/12/2026",
-    "market_phase": "MORNING_SESSION",
-    "market_phase_vn": "Đang trong Phiên Sáng (Thứ Tư) — Kỷ luật KHÔNG FOMO mua đuổi giá xanh",
+    "full_time_label_vn": "13:57:52 Thứ Tư, ngày 23/12/2026",
+    "market_phase": "AFTERNOON_T2_ABSORPTION",
+    "market_phase_vn": "Phiên Chiều: Khung hấp thụ lượng hàng T+2.5 về tài khoản (13h00-14h00)",
     "is_trading_hours": true,
-    "next_session_note": "Quan sát áp lực cung cầu; chờ nhịp hấp thụ chiều."
+    "next_session_note": "Chờ Khung Giờ Vàng 14h00-14h25 để xác nhận 90% nến ngày."
   },
   "cash_balance_vnd": 979.0,
   "realized_pnl_vnd": 51117.0,
