@@ -1,6 +1,6 @@
 # RADAR CÔNG BỐ THÔNG TIN, BCTC & NGHỊ QUYẾT HĐQT (TOÀN THỊ TRƯỜNG 144+ MÃ TTCK VIỆT NAM)
-> **Thời gian quét:** 2026-12-24 02:33:23  
-> **Số sự kiện ghi nhận:** 57 thông báo  
+> **Thời gian quét:** 2026-12-24 06:50:53  
+> **Số sự kiện ghi nhận:** 55 thông báo  
 
 | Mã CK | Phân Loại Sự Kiện | Mức Độ | Tiêu Đề Công Bố | Nguồn Tin |
 | :--- | :---: | :---: | :--- | :---: |
@@ -38,8 +38,6 @@
 | **ACB, SHB** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Ngày 21/12, gửi dưới 100 triệu đồng kỳ hạn 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi? | [Xem Link](https://cafef.vn/ngay-21-12-gui-duoi-100-trieu-dong-ky-han-1-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261221170435451.chn) |
 | **PNJ** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Giá vàng miếng, vàng nhẫn trơn chiều 21/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Bảo Tín Minh Châu | [Xem Link](https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-21-12-tai-sjc-pnj-doji-bao-tin-manh-hai-bao-tin-minh-chau-18826122022554557.chn) |
 | **ACB, SHB** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Điều ít ai ngờ tới: Giá cổ phiếu Kienlongbank vượt BIDV, Techcombank, ACB, VPBank, đắt gần gấp rưỡi MB và gấp đôi SHB | [Xem Link](https://cafef.vn/dieu-it-ai-ngo-toi-gia-co-phieu-kienlongbank-vuot-bidv-techcombank-acb-vpbank-dat-gan-gap-ruoi-mb-va-gap-doi-shb-188261221152646623.chn) |
-| **SHB** | `CO_TUC` | ⚠️ CHÚ Ý | SHB chốt ngày thanh toán gần 3.200 tỷ đồng cổ tức tiền mặt, tỷ lệ 6% | [Xem Link](https://cafef.vn/shb-chot-ngay-thanh-toan-gan-3200-ty-dong-co-tuc-tien-mat-ty-le-6-188261221152323487.chn) |
-| **ACB** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | ACB bổ nhiệm lại ba Phó Tổng giám đốc | [Xem Link](https://cafef.vn/acb-bo-nhiem-lai-ba-pho-tong-giam-doc-188261221145214454.chn) |
 | **CEO** | `NGHI_QUYET_HDQT_DU_AN` | ℹ️ TIN TỨC | Tung 5.000 căn hộ hàng hiệu tại khu Ciputra - Starlake ra thị trường, CEO Sunshine Group lần đầu tiên tiết lộ lý do doanh nghiệp này làm điều đặc biệt suốt một thập kỷ qua | [Xem Link](https://cafef.vn/tung-5000-can-ho-hang-hieu-tai-khu-ciputra-starlake-ra-thi-truong-ceo-sunshine-group-lan-dau-tien-tiet-lo-ly-do-doanh-nghiep-nay-lam-dieu-dac-biet-suot-mot-thap-ky-qua-188261223191902692.chn) |
 | **HCM, KDH** | `NGHI_QUYET_HDQT_DU_AN` | ℹ️ TIN TỨC | Khang Điền (KDH) trình cổ đông phương án điều chỉnh vốn đầu tư hai dự án tại TP.HCM | [Xem Link](https://cafef.vn/khang-dien-kdh-trinh-co-dong-phuong-an-dieu-chinh-von-dau-tu-hai-du-an-tai-tphcm-188261223171435525.chn) |
 | **NLG** | `NGHI_QUYET_HDQT_DU_AN` | ℹ️ TIN TỨC | Nam Long (NLG) được dự báo đạt doanh số bán hàng 9.000 tỷ đồng năm 2027, dự án nào sẽ mang tiền về? | [Xem Link](https://cafef.vn/nam-long-nlg-duoc-du-bao-dat-doanh-so-ban-hang-9000-ty-dong-nam-2027-du-an-nao-se-mang-tien-ve-188261223105719991.chn) |
