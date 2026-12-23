@@ -1,6 +1,6 @@
 # RADAR CÔNG BỐ THÔNG TIN, BCTC & NGHỊ QUYẾT HĐQT (TOÀN THỊ TRƯỜNG 144+ MÃ TTCK VIỆT NAM)
-> **Thời gian quét:** 2026-12-23 02:53:26  
-> **Số sự kiện ghi nhận:** 53 thông báo  
+> **Thời gian quét:** 2026-12-23 07:23:22  
+> **Số sự kiện ghi nhận:** 52 thông báo  
 
 | Mã CK | Phân Loại Sự Kiện | Mức Độ | Tiêu Đề Công Bố | Nguồn Tin |
 | :--- | :---: | :---: | :--- | :---: |
@@ -37,7 +37,6 @@
 | **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Vợ chồng ở TP.HCM thu nhập 55 - 60 triệu đồng/tháng được ưu tiên mua nhà xã hội | [Xem Link](https://cafef.vn/vo-chong-o-tphcm-thu-nhap-55-60-trieu-dong-thang-duoc-uu-tien-mua-nha-xa-hoi-188261222204212528.chn) |
 | **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Hàng trăm khách hàng chọn được căn hộ Qtopia Phước Hải ưng ý | [Xem Link](https://cafef.vn/hang-tram-khach-hang-chon-duoc-can-ho-qtopia-phuoc-hai-ung-y-188261222141340454.chn) |
 | **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Destino Centro đón lợi thế đầu tư căn hộ dòng tiền tại cửa ngõ phía Tây TP.HCM | [Xem Link](https://cafef.vn/destino-centro-don-loi-the-dau-tu-can-ho-dong-tien-tai-cua-ngo-phia-tay-tphcm-188261221170416904.chn) |
-| **HCM** | `NGHI_QUYET_HDQT_DU_AN` | ℹ️ TIN TỨC | TP.HCM sắp có tuyến đường trên cao dài gần 8 km, quy mô 10 làn xe, vốn đầu tư gần 7.000 tỷ đồng, kết nối cao tốc Bến Lức - Long Thành và Vành đai 4 | [Xem Link](https://cafef.vn/tphcm-sap-co-tuyen-duong-tren-cao-dai-gan-8-km-quy-mo-10-lan-xe-von-dau-tu-gan-7000-ty-dong-ket-noi-cao-toc-ben-luc-long-thanh-va-vanh-dai-4-188261221233543136.chn) |
 | **MBS** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Dự báo lãi suất giảm nhẹ xuống vùng 7,5% trong nửa sau năm 2027 | [Xem Link](https://vneconomy.vn/du-bao-lai-suat-giam-nhe-xuong-vung-75-trong-nua-sau-nam-2027.htm) |
 | **BID, HDB, STB, TCB, VCB, VIC** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Khối ngoại vẫn xả hàng đều đặn, bán ròng thêm hơn 700 tỷ đồng phiên nay | [Xem Link](https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm) |
 | **VIC** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Blog chứng khoán: Nguy cơ phá đáy | [Xem Link](https://vneconomy.vn/blog-chung-khoan-nguy-co-pha-day.htm) |
