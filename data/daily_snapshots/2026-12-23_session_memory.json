@@ -1,11 +1,11 @@
 {
   "session_date": "2026-12-23",
-  "recorded_at": "2026-12-23 04:36:54",
+  "recorded_at": "2026-12-23 10:47:58",
   "total_stocks_scanned": 145,
   "total_sectors_scanned": 18,
   "market_breadth": {
-    "pct_stocks_above_ma20": 11.7,
-    "pct_stocks_above_ma200": 4.8,
+    "pct_stocks_above_ma20": 10.3,
+    "pct_stocks_above_ma200": 5.5,
     "bctc_verified_count": 145,
     "bctc_unverified_list": [],
     "accounting_clean_count": 75,
@@ -14,19 +14,9 @@
   },
   "top_leading_sectors": [
     {
-      "sector_name": "Điện & Hạ Tầng Năng Lượng",
-      "score": 55.7,
-      "stage": "IMPROVING (Đang Tích Lũy Thu Hút Dòng Tiền)",
-      "top_picks": [
-        "NT2",
-        "PC1",
-        "QTP"
-      ]
-    },
-    {
       "sector_name": "Thực Phẩm & Đồ Uống Thiết Yếu",
-      "score": 51.2,
-      "stage": "WEAKENING (Phân Hóa / Chững Lại)",
+      "score": 56.9,
+      "stage": "IMPROVING (Đang Tích Lũy Thu Hút Dòng Tiền)",
       "top_picks": [
         "QNS",
         "VNM",
@@ -34,14 +24,24 @@
       ]
     },
     {
+      "sector_name": "Điện & Hạ Tầng Năng Lượng",
+      "score": 51.8,
+      "stage": "WEAKENING (Phân Hóa / Chững Lại)",
+      "top_picks": [
+        "NT2",
+        "PC1",
+        "QTP"
+      ]
+    },
+    {
       "sector_name": "Bán Lẻ & Phân Phối Hiện Đại",
-      "score": 46.8,
+      "score": 46.6,
       "stage": "WEAKENING (Phân Hóa / Chững Lại)",
       "top_picks": []
     },
     {
       "sector_name": "Dệt May Xuất Khẩu",
-      "score": 44.9,
+      "score": 44.8,
       "stage": "WEAKENING (Phân Hóa / Chững Lại)",
       "top_picks": [
         "VGT"
@@ -49,8 +49,8 @@
     },
     {
       "sector_name": "Hóa Chất Cơ Bản & Phân Bón",
-      "score": 42.2,
-      "stage": "WEAKENING (Phân Hóa / Chững Lại)",
+      "score": 38.7,
+      "stage": "LAGGING (Ngành Yếu / Dòng Tiền Rút Ra)",
       "top_picks": [
         "BFC",
         "DPM",
@@ -65,50 +65,50 @@
     {
       "code": "FPT",
       "name": "Tập đoàn FPT",
-      "price": 47800.0,
+      "price": 47500.0,
       "rs_rating": 25,
       "rejected_by": "Ban 3 VN (VSA/RS) & Ban 4 VN (Capital Fit)",
-      "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (47,800 ₫) đang gãy dưới MA20 (50,440 ₫), sức mạnh giá RS rơi xuống 25/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 488253.32% NAV."
+      "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (47,500 ₫) đang gãy dưới MA20 (50,425 ₫), sức mạnh giá RS rơi xuống 25/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 485188.97% NAV."
     },
     {
       "code": "DGC",
       "name": "Tập đoàn Hóa chất Đức Giang",
-      "price": 32850.0,
-      "rs_rating": 40,
+      "price": 32600.0,
+      "rs_rating": 41,
       "rejected_by": "Ban 3 VN (Wyckoff/RS)",
-      "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 40/99, giá 32,850 ₫ dưới MA20 32,690 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
+      "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 41/99, giá 32,600 ₫ dưới MA20 32,678 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
     },
     {
       "code": "MWG",
       "name": "Đầu tư Thế Giới Di Động",
-      "price": 68000.0,
+      "price": 67000.0,
       "rs_rating": 71,
       "rejected_by": "Ban 4 VN (Quản trị Rủi ro Lô 100 CP)",
-      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 68,000 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 694586.31% tổng NAV (6,800,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
+      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 67,000 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 684371.81% tổng NAV (6,700,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
     },
     {
       "code": "FRT",
       "name": "Bán lẻ Kỹ thuật số FPT (Long Châu)",
-      "price": 148000.0,
-      "rs_rating": 96,
+      "price": 145900.0,
+      "rs_rating": 95,
       "rejected_by": "Ban 4 VN (Quản trị Rủi ro Lô 100 CP)",
-      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 148,000 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 1511746.68% tổng NAV (14,800,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
+      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 145,900 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 1490296.22% tổng NAV (14,590,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
     },
     {
       "code": "DIG",
       "name": "Tổng Công ty Đầu tư Phát triển Xây dựng (DIC Corp)",
-      "price": 8440.0,
-      "rs_rating": 22,
+      "price": 8490.0,
+      "rs_rating": 23,
       "rejected_by": "Ban 4 VN (Quản trị Rủi ro Lô 100 CP)",
-      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 8,440 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 86210.42% tổng NAV (844,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
+      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 8,490 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 86721.14% tổng NAV (849,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
     },
     {
       "code": "DXG",
       "name": "Tập đoàn Đất Xanh",
-      "price": 9480.0,
-      "rs_rating": 29,
+      "price": 9660.0,
+      "rs_rating": 34,
       "rejected_by": "Ban 4 VN (Quản trị Rủi ro Lô 100 CP)",
-      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 9,480 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 96833.5% tổng NAV (948,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
+      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 9,660 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 98672.11% tổng NAV (966,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
     },
     {
       "code": "LTG",
