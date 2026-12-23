@@ -1,18 +1,18 @@
 {
   "system_name": "APEX HEDGE FUND — UNIFIED EPISODIC MEMORY & TEMPORAL AWARENESS LEDGER",
-  "last_synchronized": "13:57:52 Thứ Tư, ngày 23/12/2026",
+  "last_synchronized": "21:46:15 Thứ Tư, ngày 23/12/2026",
   "temporal_awareness": {
-    "timestamp_iso": "2026-12-23T13:57:52.468044",
+    "timestamp_iso": "2026-12-23T21:46:15.245617",
     "date_str": "2026-12-23",
     "date_vn": "23/12/2026",
-    "time_vn": "13:57:52",
+    "time_vn": "21:46:15",
     "weekday_index": 2,
     "weekday_vn": "Thứ Tư",
-    "full_time_label_vn": "13:57:52 Thứ Tư, ngày 23/12/2026",
-    "market_phase": "AFTERNOON_T2_ABSORPTION",
-    "market_phase_vn": "Phiên Chiều: Khung hấp thụ lượng hàng T+2.5 về tài khoản (13h00-14h00)",
-    "is_trading_hours": true,
-    "next_session_note": "Chờ Khung Giờ Vàng 14h00-14h25 để xác nhận 90% nến ngày."
+    "full_time_label_vn": "21:46:15 Thứ Tư, ngày 23/12/2026",
+    "market_phase": "AFTER_HOURS_CLOSED",
+    "market_phase_vn": "Ngoài giờ giao dịch (Thứ Tư sau 15h00) — Sàn HOSE/HNX đã đóng cửa",
+    "is_trading_hours": false,
+    "next_session_note": "Hệ thống thực hiện kiểm toán EOD, rà soát BCTC và chuẩn bị cho phiên kế tiếp."
   },
   "current_situational_awareness": {
     "account_id": "105C307855",
