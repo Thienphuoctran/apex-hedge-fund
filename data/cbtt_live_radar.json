@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-24T15:58:18.460663+00:00",
-  "scan_date": "2026-12-24",
+  "timestamp_utc": "2026-12-24T19:29:22.687686+00:00",
+  "scan_date": "2026-12-25",
   "total_us_filings_count": 393,
-  "total_vn_announcements_count": 47,
+  "total_vn_announcements_count": 45,
   "ticker_filing_summary": {
     "NVDA": {
       "latest_form": "4",
@@ -290,7 +290,7 @@
       "severity": "INFO",
       "published_at": "Thu, 24 Dec 26 10:40:00 +0700",
       "source_url": "https://cafef.vn/bamboo-airways-de-xuat-acv-mien-2000-ty-dong-tien-no-188261224104035475.chn",
-      "total_announcements": 2
+      "total_announcements": 1
     },
     "HCM": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -298,7 +298,7 @@
       "severity": "INFO",
       "published_at": "Thu, 24 Dec 26 08:59:00 +0700",
       "source_url": "https://cafef.vn/nganh-go-lao-dao-vi-thieu-khoang-80000-lao-dong-doanh-nghiep-phai-tu-choi-don-hang-khach-chuyen-sang-trung-quoc-campuchia-malaysia-188261224085925871.chn",
-      "total_announcements": 12
+      "total_announcements": 9
     },
     "DXG": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -370,17 +370,17 @@
       "severity": "INFO",
       "published_at": "Wed, 23 Dec 26 16:23:00 +0700",
       "source_url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-      "total_announcements": 3
-    },
-    "ACB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Ngày 24/12, gửi dưới 1 tỷ đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-      "severity": "INFO",
-      "published_at": "Thu, 24 Dec 26 16:55:00 +0700",
-      "source_url": "https://cafef.vn/ngay-24-12-gui-duoi-1-ty-dong-ky-han-12-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261224165651999.chn",
       "total_announcements": 4
     },
     "SHB": {
+      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
+      "latest_title": "Ba ngân hàng lớn sắp dùng gần 38.000 tỷ đồng để trả cổ tức",
+      "severity": "CRITICAL",
+      "published_at": "Fri, 25 Dec 26 00:34:00 +0700",
+      "source_url": "https://cafef.vn/ba-ngan-hang-lon-sap-dung-gan-38000-ty-dong-de-tra-co-tuc-188261224223448761.chn",
+      "total_announcements": 5
+    },
+    "ACB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
       "latest_title": "Ngày 24/12, gửi dưới 1 tỷ đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
       "severity": "INFO",
@@ -5351,30 +5351,6 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "HCM"
-      ],
-      "title": "HEINEKEN Việt Nam 35 năm: Tiên phong đổi mới từ sự thấu hiểu",
-      "summary": "Trải qua 35 năm hoạt động tại Việt Nam, HEINEKEN Việt Nam đã phát triển từ một nhà máy tại Hóc Môn (TP.HCM) thành hệ thống 5 nhà máy trên khắp cả nước....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Wed, 23 Dec 26 11:00:00 +0700",
-      "source_url": "https://cafef.vn/heineken-viet-nam-35-nam-tien-phong-doi-moi-tu-su-thau-hieu-188261223105103522.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "ACV"
-      ],
-      "title": "Hé lộ chi tiết 11 khoản nợ gần 8.783 tỷ đồng của Bamboo Airways: Riêng Sacombank và ACV chiếm hơn 74%",
-      "summary": "Ngoài hàng nghìn tỷ đồng công nợ tại các ngân hàng và doanh nghiệp cung cấp dịch vụ hàng không, Bamboo Airways còn nợ tiền thuế, bảo hiểm xã hội, tiền lương và tiền hoàn vé của khách hàng. Hãng đang đề xuất dành 90% lợi ...",
-      "event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "severity": "CRITICAL",
-      "published_at": "Wed, 23 Dec 26 09:24:00 +0700",
-      "source_url": "https://cafef.vn/he-lo-chi-tiet-11-khoan-no-gan-8783-ty-dong-cua-bamboo-airways-rieng-sacombank-va-acv-chiem-hon-74-18826122309241649.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
         "NLG"
       ],
       "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
@@ -5445,6 +5421,30 @@
       "severity": "INFO",
       "published_at": "Wed, 23 Dec 26 15:32:00 +0700",
       "source_url": "https://cafef.vn/ceo-son-kim-capital-nha-dau-tu-bat-dong-san-hien-muon-rut-ngan-thoi-gian-cap-von-tu-7-20-nam-xuong-con-3-5-nam-188261223153247416.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "PNJ"
+      ],
+      "title": "Giá vàng miếng, vàng nhẫn trơn ngày 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+      "summary": "Trước đó, kết phiên 24/12, giá bán vàng miếng phổ biến ở mức 135,5 triệu đồng/lượng, giá bán vàng nhẫn phổ biến ở mức 133,4 – 135,3 triệu đồng/lượng....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Fri, 25 Dec 26 01:17:00 +0700",
+      "source_url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-25-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261225001812576.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "SHB"
+      ],
+      "title": "Ba ngân hàng lớn sắp dùng gần 38.000 tỷ đồng để trả cổ tức",
+      "summary": "Trong khi Vietcombank và VietinBank dự kiến dành tổng cộng hơn 34.600 tỷ đồng lợi nhuận để chia cổ tức bằng cổ phiếu, SHB sẽ chi gần 3.200 tỷ đồng trả cổ tức bằng tiền mặt ngay trong tuần đầu tiên của năm 2027 và có kế h...",
+      "event_type": "BCTC_KET_QUA_KINH_DOANH",
+      "severity": "CRITICAL",
+      "published_at": "Fri, 25 Dec 26 00:34:00 +0700",
+      "source_url": "https://cafef.vn/ba-ngan-hang-lon-sap-dung-gan-38000-ty-dong-de-tra-co-tuc-188261224223448761.chn"
     },
     {
       "market": "VIETNAM",
@@ -5615,30 +5615,6 @@
       "severity": "INFO",
       "published_at": "Thu, 24 Dec 26 13:30:00 +0700",
       "source_url": "https://cafef.vn/ha-tang-lien-vung-mo-loi-bat-dong-san-loi-dong-nai-giu-nhip-hut-dong-tien-188261224115259563.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "HCM"
-      ],
-      "title": "Cận cảnh đường cửa ngõ TP.HCM trước ngày mở rộng lên 10 làn, xây đường trên cao",
-      "summary": "Đường Nguyễn Hữu Thọ (TP.HCM) nâng cấp từ 4 lên 10 làn xe, trong đó 4 làn xây trên cao, nhằm tăng năng lực lưu thông, giảm ùn tắc tại cửa ngõ phía nam thành phố....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 24 Dec 26 12:08:00 +0700",
-      "source_url": "https://cafef.vn/can-canh-duong-cua-ngo-tphcm-truoc-ngay-mo-rong-len-10-lan-xay-duong-tren-cao-188261224120155714.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "HCM"
-      ],
-      "title": "Nơi Trấn Thành và Hari Won tổ chức đám cưới thiếc tại TP.HCM: Khách sạn 5 sao nằm trong tòa nhà cao nhất Việt Nam, giá lên tới 250 triệu/đêm",
-      "summary": "Sau một buổi tiệc riêng tư bên bờ biển, cặp đôi tiếp tục đánh dấu cột mốc 10 năm hôn nhân bằng sự kiện quy tụ đông đảo bạn bè, đồng nghiệp tại TP.HCM. Địa điểm được lựa chọn là một khách sạn sang trọng nằm giữa tòa tháp ...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 24 Dec 26 12:00:00 +0700",
-      "source_url": "https://cafef.vn/noi-tran-thanh-va-hari-won-to-chuc-dam-cuoi-thiec-tai-tphcm-khach-san-5-sao-nam-trong-toa-nha-cao-nhat-viet-nam-gia-len-toi-250-trieu-dem-188261223171911621.chn"
     },
     {
       "market": "VIETNAM",
