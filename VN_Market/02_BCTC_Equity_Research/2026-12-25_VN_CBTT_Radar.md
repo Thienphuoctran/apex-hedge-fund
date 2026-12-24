@@ -1,6 +1,6 @@
 # RADAR CÔNG BỐ THÔNG TIN, BCTC & NGHỊ QUYẾT HĐQT (TOÀN THỊ TRƯỜNG 144+ MÃ TTCK VIỆT NAM)
-> **Thời gian quét:** 2026-12-25 02:29:22  
-> **Số sự kiện ghi nhận:** 45 thông báo  
+> **Thời gian quét:** 2026-12-25 06:44:55  
+> **Số sự kiện ghi nhận:** 44 thông báo  
 
 | Mã CK | Phân Loại Sự Kiện | Mức Độ | Tiêu Đề Công Bố | Nguồn Tin |
 | :--- | :---: | :---: | :--- | :---: |
@@ -48,4 +48,3 @@
 | **DXG** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Ông Lương Trí Thìn muốn mua 20 triệu cổ phiếu DXG | [Xem Link](https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html) |
 | **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Mua sắm được tặng vé concert ở TP HCM | [Xem Link](https://vnexpress.net/mua-sam-duoc-tang-ve-concert-o-tp-hcm-5158927.html) |
 | **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Chợ đầu mối TP HCM có thể được hỗ trợ đến 10 tỷ đồng kiểm soát thực phẩm | [Xem Link](https://vnexpress.net/cho-dau-moi-tp-hcm-co-the-duoc-ho-tro-den-10-ty-dong-kiem-soat-thuc-pham-5158507.html) |
-| **MSB** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | MSB ra mắt thẻ tín dụng dành cho chủ hộ kinh doanh | [Xem Link](https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html) |

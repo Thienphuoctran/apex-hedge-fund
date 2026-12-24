@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-24T19:29:22.687686+00:00",
+  "timestamp_utc": "2026-12-24T23:44:55.430471+00:00",
   "scan_date": "2026-12-25",
   "total_us_filings_count": 393,
-  "total_vn_announcements_count": 45,
+  "total_vn_announcements_count": 44,
   "ticker_filing_summary": {
     "NVDA": {
       "latest_form": "4",
@@ -546,14 +546,6 @@
       "severity": "INFO",
       "published_at": "Mon, 21 Dec 2026 14:38:25 GMT",
       "source_url": "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm",
-      "total_announcements": 1
-    },
-    "MSB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "MSB ra mắt thẻ tín dụng dành cho chủ hộ kinh doanh",
-      "severity": "INFO",
-      "published_at": "Tue, 22 Dec 2026 08:00:00 +0700",
-      "source_url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
       "total_announcements": 1
     }
   },
@@ -5823,18 +5815,6 @@
       "severity": "INFO",
       "published_at": "Tue, 22 Dec 2026 02:54:21 +0700",
       "source_url": "https://vnexpress.net/cho-dau-moi-tp-hcm-co-the-duoc-ho-tro-den-10-ty-dong-kiem-soat-thuc-pham-5158507.html"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "MSB"
-      ],
-      "title": "MSB ra mắt thẻ tín dụng dành cho chủ hộ kinh doanh",
-      "summary": "MSB ra mắt thẻ tín dụng Visa M.Wave hạng Platinum dành riêng cho nhóm chủ hộ kinh doanh, hoàn tiền tới 36 triệu đồng mỗi năm cho chi phí quảng cáo và phần mềm kinh doanh....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Tue, 22 Dec 2026 08:00:00 +0700",
-      "source_url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html"
     }
   ]
 }
