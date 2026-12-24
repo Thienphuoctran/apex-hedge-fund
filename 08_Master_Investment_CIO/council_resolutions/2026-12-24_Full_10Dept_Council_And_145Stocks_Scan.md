@@ -1,6 +1,6 @@
 # BIÊN BẢN HỌP THƯỢNG ĐỈNH 11 ĐƠN VỊ ĐỘC LẬP & QUÉT TOÀN THỊ TRƯỜNG (145 MÃ / 18 NGÀNH)
 **Mã Nghị Quyết:** `APEX-COUNCIL-11DEPT-ADAPTIVE-2026-12-24`  
-**Thời điểm thực thi:** `10:51:19 Thứ Năm, ngày 24/12/2026` *(Thời gian xử lý: `12.44s`)*  
+**Thời điểm thực thi:** `14:10:31 Thứ Năm, ngày 24/12/2026` *(Thời gian xử lý: `17.2s`)*  
 **Tài khoản Chủ tịch:** TCBS `105C307855` — **NAV live:** `20,051,117 ₫` | **Tiền mặt:** `979 ₫` | **Đang giữ:** `0 CP (100% Cash)`  
 **Chế độ Thị trường sống:** `BEAR_WITH_SPRING_WATCH` (`VNI 1,688.79`, `Breadth>MA20 = 23.0%`)  
 
@@ -10,24 +10,24 @@
 
 | Hạng | Nhóm Ngành Kinh Tế | Số Mã Quét | Điểm Sức Mạnh Ngành | RS Trung Bình | % Mã Trên MA20 | Biến Động 1 Tháng | Trạng Thái Chu Kỳ Dòng Tiền | Top Cổ Phiếu Dẫn Dắt Ngành |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| **01** | **Thực Phẩm & Đồ Uống Thiết Yếu** | 6 | **`62.6`** | `85.3` | `66.7%` | `-4.82%` | LEADING (Ngành Dẫn Dắt Dòng Tiền Chủ Lực) | **`VNM, QNS, SAB`** |
-| **02** | **Bán Lẻ & Phân Phối Hiện Đại** | 6 | **`41.3`** | `62.2` | `16.7%` | `-14.84%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **``** |
-| **03** | **Điện & Hạ Tầng Năng Lượng** | 7 | **`41.0`** | `73.7` | `14.3%` | `-3.55%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`NT2, PC1, QTP`** |
-| **04** | **Hóa Chất Cơ Bản & Phân Bón** | 7 | **`38.3`** | `50.1` | `28.6%` | `-11.47%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`BFC, DPM, DCM`** |
-| **05** | **Thủy Sản Xuất Khẩu (Cá Tra & Tôm)** | 6 | **`33.9`** | `55.0` | `16.7%` | `-12.74%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`FMC`** |
-| **06** | **Ngân Hàng TMCP** | 17 | **`30.8`** | `65.2` | `0.0%` | `-11.55%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`HDB, NAB, MSB`** |
-| **07** | **Cảng Biển, Vận Tải Biển & Hàng Không** | 10 | **`30.4`** | `67.6` | `0.0%` | `-15.56%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`PVT, PVP, VTO`** |
-| **08** | **Dệt May Xuất Khẩu** | 5 | **`28.5`** | `63.4` | `0.0%` | `-11.61%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`VGT`** |
-| **09** | **Thép & Kim Loại Công Nghiệp** | 6 | **`27.4`** | `51.5` | `0.0%` | `-12.04%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`HPG, TLH, NKG`** |
-| **10** | **BĐS Khu Công Nghiệp & Cao Su** | 12 | **`26.5`** | `58.8` | `0.0%` | `-16.43%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`SIP, VGC, GVR`** |
-| **11** | **Nông Nghiệp & Chăn Nuôi 3F** | 6 | **`26.5`** | `49.7` | `0.0%` | `-14.84%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`PAN, HAG`** |
-| **12** | **Dầu Khí Thượng Nguồn & Phân Phối** | 6 | **`25.1`** | `55.8` | `0.0%` | `-22.96%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`BSR, GAS, PVS`** |
-| **13** | **Chứng Khoán & Đầu Tư** | 13 | **`24.7`** | `50.7` | `0.0%` | `-9.55%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`SSI, MBS`** |
-| **14** | **Công Nghệ Thông Tin & Viễn Thông** | 7 | **`24.4`** | `36.7` | `14.3%` | `-10.89%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`ITD, VGI, CTR`** |
-| **15** | **Bảo Hiểm Nhân Thọ & Phi Nhân Thọ** | 3 | **`24.2`** | `53.7` | `0.0%` | `-18.80%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`MIG`** |
-| **16** | **Đầu Tư Công, Xây Dựng & Vật Liệu** | 11 | **`21.7`** | `43.2` | `0.0%` | `-14.12%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`PLC, FCN, HHV`** |
-| **17** | **Dược Phẩm & Bệnh Viện** | 5 | **`21.2`** | `47.0` | `0.0%` | `-17.69%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`DHG, TRA, IMP`** |
-| **18** | **Bất Động Sản Dân Cư & Đô Thị** | 12 | **`18.2`** | `35.8` | `0.0%` | `-14.13%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`VIC, VHM, DIG`** |
+| **01** | **Thực Phẩm & Đồ Uống Thiết Yếu** | 6 | **`58.0`** | `86.3` | `50.0%` | `-4.94%` | IMPROVING (Đang Tích Lũy Thu Hút Dòng Tiền) | **`QNS, VNM, SAB`** |
+| **02** | **Dệt May Xuất Khẩu** | 5 | **`41.1`** | `66.8` | `20.0%` | `-10.82%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`VGT`** |
+| **03** | **Điện & Hạ Tầng Năng Lượng** | 7 | **`37.4`** | `73.6` | `14.3%` | `-4.35%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`NT2, PC1, QTP`** |
+| **04** | **Bán Lẻ & Phân Phối Hiện Đại** | 6 | **`37.1`** | `62.0` | `16.7%` | `-16.52%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **``** |
+| **05** | **Ngân Hàng TMCP** | 17 | **`30.9`** | `65.4` | `0.0%` | `-12.29%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`NAB, MSB, HDB`** |
+| **06** | **Cảng Biển, Vận Tải Biển & Hàng Không** | 10 | **`30.5`** | `67.7` | `0.0%` | `-16.33%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`PVT, PVP, VTO`** |
+| **07** | **Hóa Chất Cơ Bản & Phân Bón** | 7 | **`30.0`** | `49.3` | `14.3%` | `-12.66%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`BFC, DPM, DCM`** |
+| **08** | **Thủy Sản Xuất Khẩu (Cá Tra & Tôm)** | 6 | **`28.6`** | `54.3` | `0.0%` | `-14.07%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`FMC`** |
+| **09** | **Thép & Kim Loại Công Nghiệp** | 6 | **`27.1`** | `51.0` | `0.0%` | `-13.04%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`HPG, TLH, NKG`** |
+| **10** | **Nông Nghiệp & Chăn Nuôi 3F** | 6 | **`26.5`** | `49.5` | `0.0%` | `-15.37%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`PAN, HAG`** |
+| **11** | **BĐS Khu Công Nghiệp & Cao Su** | 12 | **`26.4`** | `58.6` | `0.0%` | `-17.17%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`SIP, VGC, GVR`** |
+| **12** | **Bảo Hiểm Nhân Thọ & Phi Nhân Thọ** | 3 | **`24.9`** | `55.3` | `0.0%` | `-19.10%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`MIG`** |
+| **13** | **Dầu Khí Thượng Nguồn & Phân Phối** | 6 | **`24.7`** | `54.8` | `0.0%` | `-24.06%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`BSR, GAS, PVS`** |
+| **14** | **Công Nghệ Thông Tin & Viễn Thông** | 7 | **`23.6`** | `34.9` | `14.3%` | `-12.64%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`ITD, VGI, CTR`** |
+| **15** | **Chứng Khoán & Đầu Tư** | 13 | **`22.2`** | `49.3` | `0.0%` | `-11.20%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`SSI, MBS`** |
+| **16** | **Dược Phẩm & Bệnh Viện** | 5 | **`22.1`** | `49.2` | `0.0%` | `-17.32%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`DHG, TRA, IMP`** |
+| **17** | **Đầu Tư Công, Xây Dựng & Vật Liệu** | 11 | **`22.0`** | `43.8` | `0.0%` | `-14.72%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`PLC, FCN, CTD`** |
+| **18** | **Bất Động Sản Dân Cư & Đô Thị** | 12 | **`18.4`** | `36.2` | `0.0%` | `-15.03%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`VIC, VHM, DIG`** |
 
 ---
 
@@ -83,13 +83,13 @@
 
 | Mã CP | Tên Doanh Nghiệp | Giá Hiện Tại | RS Rating | Phòng Ban Phủ Quyết | Lý Do Bác Bỏ / Hạ Bậc Dựa Trên Số Liệu Thực Tế |
 | :---: | :--- | :---: | :---: | :--- | :--- |
-| **`FPT`** | Tập đoàn FPT | `47,500 ₫` | `27/99` | **Ban 3 VN (VSA/RS) & Ban 4 VN (Capital Fit)** | Hạ bậc khỏi danh sách mua ngay: Giá thực tế (47,500 ₫) đang gãy dưới MA20 (50,425 ₫), sức mạnh giá RS rơi xuống 27/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 485188.97% NAV. |
-| **`DGC`** | Tập đoàn Hóa chất Đức Giang | `31,950 ₫` | `42/99` | **Ban 3 VN (Wyckoff/RS)** | Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 42/99, giá 31,950 ₫ dưới MA20 32,645 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá. |
-| **`MWG`** | Đầu tư Thế Giới Di Động | `65,900 ₫` | `70/99` | **Ban 4 VN (Quản trị Rủi ro Lô 100 CP)** | Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 65,900 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 673135.85% tổng NAV (6,590,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30. |
-| **`FRT`** | Bán lẻ Kỹ thuật số FPT (Long Châu) | `144,400 ₫` | `95/99` | **Ban 4 VN (Quản trị Rủi ro Lô 100 CP)** | Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 144,400 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 1474974.46% tổng NAV (14,440,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30. |
-| **`DIG`** | Tổng Công ty Đầu tư Phát triển Xây dựng (DIC Corp) | `8,280 ₫` | `23/99` | **Ban 4 VN (Quản trị Rủi ro Lô 100 CP)** | Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 8,280 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 84576.1% tổng NAV (828,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30. |
-| **`DXG`** | Tập đoàn Đất Xanh | `9,370 ₫` | `33/99` | **Ban 4 VN (Quản trị Rủi ro Lô 100 CP)** | Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 9,370 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 95709.91% tổng NAV (937,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30. |
-| **`LTG`** | Tập đoàn Lộc Trời | `5,300 ₫` | `37/99` | **Ban 4 VN (Quản trị Rủi ro Lô 100 CP)** | Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 5,300 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 54136.87% tổng NAV (530,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30. |
+| **`FPT`** | Tập đoàn FPT | `47,200 ₫` | `26/99` | **Ban 3 VN (VSA/RS) & Ban 4 VN (Capital Fit)** | Hạ bậc khỏi danh sách mua ngay: Giá thực tế (47,200 ₫) đang gãy dưới MA20 (50,410 ₫), sức mạnh giá RS rơi xuống 26/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 482124.62% NAV. |
+| **`DGC`** | Tập đoàn Hóa chất Đức Giang | `31,750 ₫` | `42/99` | **Ban 3 VN (Wyckoff/RS)** | Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 42/99, giá 31,750 ₫ dưới MA20 32,635 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá. |
+| **`MWG`** | Đầu tư Thế Giới Di Động | `64,500 ₫` | `67/99` | **Ban 4 VN (Quản trị Rủi ro Lô 100 CP)** | Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 64,500 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 658835.55% tổng NAV (6,450,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30. |
+| **`FRT`** | Bán lẻ Kỹ thuật số FPT (Long Châu) | `143,500 ₫` | `95/99` | **Ban 4 VN (Quản trị Rủi ro Lô 100 CP)** | Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 143,500 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 1465781.41% tổng NAV (14,350,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30. |
+| **`DIG`** | Tổng Công ty Đầu tư Phát triển Xây dựng (DIC Corp) | `8,070 ₫` | `22/99` | **Ban 4 VN (Quản trị Rủi ro Lô 100 CP)** | Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 8,070 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 82431.05% tổng NAV (807,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30. |
+| **`DXG`** | Tập đoàn Đất Xanh | `9,270 ₫` | `34/99` | **Ban 4 VN (Quản trị Rủi ro Lô 100 CP)** | Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 9,270 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 94688.46% tổng NAV (927,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30. |
+| **`LTG`** | Tập đoàn Lộc Trời | `5,300 ₫` | `38/99` | **Ban 4 VN (Quản trị Rủi ro Lô 100 CP)** | Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 5,300 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 54136.87% tổng NAV (530,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30. |
 
 ---
 
