@@ -1,6 +1,6 @@
 {
   "report_title": "Apex Master CIO Final Investment Decision & Execution Blotter",
-  "generated_at_utc": "2026-12-25T03:36:57.542121+00:00",
+  "generated_at_utc": "2026-12-25T07:30:28.049781+00:00",
   "trading_date": "2026-12-25",
   "cio_desk_verdict": "100% TIỀN MẶT (979 ₫) — ĐÃ TẤT TOÁN VÒNG 1 (LÃI RÒNG +51,117 ₫) & ĐỢI TẦM NGẮM VÒNG 2",
   "active_market_regime": {
@@ -723,20 +723,20 @@
     "sandbox_math_verified": true,
     "portfolio_allocation_verified": "100% TIỀN MẶT (979 VNĐ) | 0 CP NẮM GIỮ | LÃI ĐÃ CHỐT +51,117 VNĐ",
     "max_risk_locked_pct": 0.0,
-    "timestamp": "10:36:57 Thứ Sáu, ngày 25/12/2026"
+    "timestamp": "14:30:28 Thứ Sáu, ngày 25/12/2026"
   },
   "temporal_context": {
-    "timestamp_iso": "2026-12-25T10:36:57.540846",
+    "timestamp_iso": "2026-12-25T14:30:28.048634",
     "date_str": "2026-12-25",
     "date_vn": "25/12/2026",
-    "time_vn": "10:36:57",
+    "time_vn": "14:30:28",
     "weekday_index": 4,
     "weekday_vn": "Thứ Sáu",
-    "full_time_label_vn": "10:36:57 Thứ Sáu, ngày 25/12/2026",
-    "market_phase": "MORNING_SESSION",
-    "market_phase_vn": "Đang trong Phiên Sáng (Thứ Sáu) — Kỷ luật KHÔNG FOMO mua đuổi giá xanh",
+    "full_time_label_vn": "14:30:28 Thứ Sáu, ngày 25/12/2026",
+    "market_phase": "ATC_SESSION",
+    "market_phase_vn": "Phiên khớp lệnh định kỳ đóng cửa ATC (14h30-14h45 Thứ Sáu)",
     "is_trading_hours": true,
-    "next_session_note": "Quan sát áp lực cung cầu; chờ nhịp hấp thụ chiều."
+    "next_session_note": "Đóng bảng lúc 14h45, tổng kết lúc 15h00."
   },
   "completed_orders_history": [
     {
