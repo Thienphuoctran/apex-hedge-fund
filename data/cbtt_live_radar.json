@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-28T23:19:26.094238+00:00",
+  "timestamp_utc": "2026-12-29T09:24:17.651651+00:00",
   "scan_date": "2026-12-29",
   "total_us_filings_count": 393,
-  "total_vn_announcements_count": 48,
+  "total_vn_announcements_count": 56,
   "ticker_filing_summary": {
     "NVDA": {
       "latest_form": "4",
@@ -284,20 +284,52 @@
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000063908",
       "total_recent_filings": 11
     },
+    "FOX": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Karofi mang năng lực chuyên sâu về nước và các giải pháp đột phá đến CES 2027",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 15:30:00 +0700",
+      "source_url": "https://cafef.vn/karofi-mang-nang-luc-chuyen-sau-ve-nuoc-va-cac-giai-phap-dot-pha-den-ces-2027-188261229150328775.chn",
+      "total_announcements": 1
+    },
+    "ACV": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Ngoài Bamboo Airways, hãng hàng không nào đang nợ ACV?",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 13:31:00 +0700",
+      "source_url": "https://cafef.vn/ngoai-bamboo-airways-hang-hang-khong-nao-dang-no-acv-188261229131250925.chn",
+      "total_announcements": 3
+    },
+    "VND": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "IPA dùng 60 triệu cổ phiếu VND để góp vốn vào công ty con nào?",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 08:20:00 +0700",
+      "source_url": "https://cafef.vn/ipa-dung-60-trieu-co-phieu-vnd-de-gop-von-vao-cong-ty-con-nao-188261229073837982.chn",
+      "total_announcements": 2
+    },
+    "TNG": {
+      "latest_event_type": "CO_TUC",
+      "latest_title": "TNG chốt ngày tạm ứng cổ tức tiền mặt tỷ lệ 5%",
+      "severity": "WARNING",
+      "published_at": "Tue, 29 Dec 26 08:03:00 +0700",
+      "source_url": "https://cafef.vn/tng-chot-ngay-tam-ung-co-tuc-tien-mat-ty-le-5-188261229073731134.chn",
+      "total_announcements": 1
+    },
+    "HAG": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Chủ tịch Đoàn Nguyên Đức đăng ký mua 50 triệu cổ phiếu HAG",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 07:35:00 +0700",
+      "source_url": "https://cafef.vn/chu-tich-doan-nguyen-duc-dang-ky-mua-50-trieu-co-phieu-hag-188261229073555417.chn",
+      "total_announcements": 3
+    },
     "GAS": {
       "latest_event_type": "NGHI_QUYET_HDQT_DU_AN",
       "latest_title": "PV GAS khởi công kho cảng khí hóa lỏng lớn nhất cả nước hơn 30.000 tỷ đồng: Đắp 1,5 km đê chắn sóng, đón được tàu 123.000 tấn",
       "severity": "INFO",
       "published_at": "Mon, 28 Dec 26 22:15:00 +0700",
       "source_url": "https://cafef.vn/pv-gas-khoi-cong-kho-cang-khi-hoa-long-lon-nhat-ca-nuoc-hon-30000-ty-dong-dap-15-km-de-chan-song-don-duoc-tau-123000-tan-188261228221542606.chn",
-      "total_announcements": 2
-    },
-    "ACV": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Bamboo Airways xin miễn 2.000 tỷ đồng nợ, Chủ tịch ACV nói: Muốn hai bên ngồi lại",
-      "severity": "INFO",
-      "published_at": "Mon, 28 Dec 26 15:40:00 +0700",
-      "source_url": "https://cafef.vn/bamboo-airways-xin-mien-2000-ty-dong-no-chu-tich-acv-noi-muon-hai-ben-ngoi-lai-188261228154018151.chn",
       "total_announcements": 2
     },
     "NLG": {
@@ -314,46 +346,30 @@
       "severity": "INFO",
       "published_at": "Mon, 28 Dec 26 00:04:00 +0700",
       "source_url": "https://cafef.vn/4-gio-35-phut-sang-thaco-cung-nha-thau-trung-quoc-lam-xong-buc-tuong-ngam-sau-42m-mo-duong-cho-2-may-dao-ham-cua-tuyen-metro-55179-ty-dong-188261227232428415.chn",
-      "total_announcements": 10
+      "total_announcements": 12
     },
-    "HPG": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Doanh nghiệp xây dựng phân hóa lợi nhuận, ngành thép dự báo tăng trưởng mạnh",
-      "severity": "CRITICAL",
-      "published_at": "Sun, 27 Dec 26 13:34:00 +0700",
-      "source_url": "https://cafef.vn/doanh-nghiep-xay-dung-phan-hoa-loi-nhuan-nganh-thep-du-bao-tang-truong-manh-188261227133441879.chn",
+    "VIC": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index hồi phục, tâm điểm bộ đôi cổ phiếu ngân hàng",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 15:45:00 +0700",
+      "source_url": "https://cafef.vn/khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-hoi-phuc-tam-diem-bo-doi-co-phieu-ngan-hang-188261229153828308.chn",
       "total_announcements": 3
-    },
-    "HSG": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Doanh nghiệp xây dựng phân hóa lợi nhuận, ngành thép dự báo tăng trưởng mạnh",
-      "severity": "CRITICAL",
-      "published_at": "Sun, 27 Dec 26 13:34:00 +0700",
-      "source_url": "https://cafef.vn/doanh-nghiep-xay-dung-phan-hoa-loi-nhuan-nganh-thep-du-bao-tang-truong-manh-188261227133441879.chn",
-      "total_announcements": 2
-    },
-    "NKG": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Doanh nghiệp xây dựng phân hóa lợi nhuận, ngành thép dự báo tăng trưởng mạnh",
-      "severity": "CRITICAL",
-      "published_at": "Sun, 27 Dec 26 13:34:00 +0700",
-      "source_url": "https://cafef.vn/doanh-nghiep-xay-dung-phan-hoa-loi-nhuan-nganh-thep-du-bao-tang-truong-manh-188261227133441879.chn",
-      "total_announcements": 2
     },
     "PNJ": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "PNJ giảm sàn",
+      "latest_title": "PNJ quay ngoắt 180 độ",
       "severity": "INFO",
-      "published_at": "Mon, 28 Dec 26 15:45:00 +0700",
-      "source_url": "https://cafef.vn/pnj-giam-san-188261228153144191.chn",
-      "total_announcements": 9
+      "published_at": "Tue, 29 Dec 26 15:17:00 +0700",
+      "source_url": "https://cafef.vn/pnj-quay-ngoat-180-do-188261229151707089.chn",
+      "total_announcements": 10
     },
-    "HAG": {
+    "HHV": {
       "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Từng tuyên bố “nếu lỗ cứ kêu tôi ra chửi”, bầu Đức bất ngờ đăng ký mua 50 triệu cổ phiếu Hoàng Anh Gia Lai (HAG)",
+      "latest_title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
       "severity": "CRITICAL",
-      "published_at": "Mon, 28 Dec 26 13:56:00 +0700",
-      "source_url": "https://cafef.vn/tung-tuyen-bo-neu-lo-cu-keu-toi-ra-chui-bau-duc-bat-ngo-dang-ky-mua-50-trieu-co-phieu-hoang-anh-gia-lai-hag-188261228135647772.chn",
+      "published_at": "Tue, 29 Dec 26 10:27:00 +0700",
+      "source_url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
       "total_announcements": 2
     },
     "SHB": {
@@ -372,6 +388,22 @@
       "source_url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
       "total_announcements": 1
     },
+    "VCB": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Tổng Giám đốc Vietcombank đã mua khớp lệnh cổ phiếu VCB ở vùng giá thấp nhất 4 năm qua",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 12:00:00 +0700",
+      "source_url": "https://cafef.vn/tong-giam-doc-vietcombank-da-mua-khop-lenh-co-phieu-vcb-o-vung-gia-thap-nhat-4-nam-qua-188261229120120862.chn",
+      "total_announcements": 1
+    },
+    "ACB": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Từ công tác đến du lịch nước ngoài: Vì sao nên có ACB Visa Signature trong ví?",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 09:00:00 +0700",
+      "source_url": "https://cafef.vn/tu-cong-tac-den-du-lich-nuoc-ngoai-vi-sao-nen-co-acb-visa-signature-trong-vi-188261229090021697.chn",
+      "total_announcements": 4
+    },
     "OCB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
       "latest_title": "Biến động nhân sự cấp cao tại nhiều ngân hàng",
@@ -379,14 +411,6 @@
       "published_at": "Mon, 28 Dec 26 19:19:00 +0700",
       "source_url": "https://cafef.vn/bien-dong-nhan-su-cap-cao-tai-nhieu-ngan-hang-188261228153036178.chn",
       "total_announcements": 2
-    },
-    "ACB": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "So sánh ACB, SHB, HDBank và Sacombank: Ai đang dẫn đầu sau 9 tháng năm 2026?",
-      "severity": "CRITICAL",
-      "published_at": "Mon, 28 Dec 26 10:34:00 +0700",
-      "source_url": "https://cafef.vn/so-sanh-acb-shb-hdbank-va-sacombank-ai-dang-dan-dau-sau-9-thang-nam-2026-188261228103450525.chn",
-      "total_announcements": 3
     },
     "VIB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -402,15 +426,7 @@
       "severity": "CRITICAL",
       "published_at": "Sun, 27 Dec 26 09:56:00 +0700",
       "source_url": "https://cafef.vn/du-bao-loi-nhuan-quy-4-2026-cua-13-ngan-hang-vietcombank-vietinbank-bidv-vpbank-techcombank-188261227012137651.chn",
-      "total_announcements": 3
-    },
-    "VIC": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Nhu cầu “thoát hàng” tăng mạnh, cổ phiếu giảm la liệt, 70 mã kịch sàn",
-      "severity": "INFO",
-      "published_at": "Mon, 28 Dec 2026 08:37:14 GMT",
-      "source_url": "https://vneconomy.vn/nhu-cau-thoat-hang-tang-manh-co-phieu-giam-la-liet-70-ma-kich-san.htm",
-      "total_announcements": 3
+      "total_announcements": 4
     },
     "CTG": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -426,7 +442,7 @@
       "severity": "INFO",
       "published_at": "Fri, 25 Dec 2026 13:18:59 GMT",
       "source_url": "https://vneconomy.vn/khoi-ngoai-lai-ban-rong-gan-500-ty.htm",
-      "total_announcements": 2
+      "total_announcements": 1
     },
     "MBB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -434,7 +450,7 @@
       "severity": "INFO",
       "published_at": "Fri, 25 Dec 2026 13:18:59 GMT",
       "source_url": "https://vneconomy.vn/khoi-ngoai-lai-ban-rong-gan-500-ty.htm",
-      "total_announcements": 2
+      "total_announcements": 1
     },
     "MSB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -468,14 +484,6 @@
       "source_url": "https://vneconomy.vn/loi-nhuan-nganh-xay-dung-co-phieu-nao-dan-dau-tang-truong.htm",
       "total_announcements": 1
     },
-    "HHV": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Lợi nhuận ngành xây dựng: Cổ phiếu nào dẫn đầu tăng trưởng?",
-      "severity": "CRITICAL",
-      "published_at": "Fri, 25 Dec 2026 03:17:51 GMT",
-      "source_url": "https://vneconomy.vn/loi-nhuan-nganh-xay-dung-co-phieu-nao-dan-dau-tang-truong.htm",
-      "total_announcements": 1
-    },
     "VCG": {
       "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
       "latest_title": "Lợi nhuận ngành xây dựng: Cổ phiếu nào dẫn đầu tăng trưởng?",
@@ -484,100 +492,36 @@
       "source_url": "https://vneconomy.vn/loi-nhuan-nganh-xay-dung-co-phieu-nao-dan-dau-tang-truong.htm",
       "total_announcements": 1
     },
-    "MSN": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Khối ngoại bất ngờ gom hàng",
-      "severity": "INFO",
-      "published_at": "Fri, 25 Dec 2026 00:37:10 GMT",
-      "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm",
-      "total_announcements": 1
-    },
-    "KDH": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Giá cổ phiếu giảm sâu liên tục, lãnh đạo doanh nghiệp cũng bắt đáy thất bại",
-      "severity": "CRITICAL",
-      "published_at": "Thu, 24 Dec 2026 09:27:13 GMT",
-      "source_url": "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm",
-      "total_announcements": 1
-    },
-    "PDR": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Giá cổ phiếu giảm sâu liên tục, lãnh đạo doanh nghiệp cũng bắt đáy thất bại",
-      "severity": "CRITICAL",
-      "published_at": "Thu, 24 Dec 2026 09:27:13 GMT",
-      "source_url": "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm",
-      "total_announcements": 1
-    },
-    "HDG": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
-      "severity": "CRITICAL",
-      "published_at": "Thu, 24 Dec 2026 03:13:04 GMT",
-      "source_url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm",
-      "total_announcements": 1
-    },
-    "NT2": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
-      "severity": "CRITICAL",
-      "published_at": "Thu, 24 Dec 2026 03:13:04 GMT",
-      "source_url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm",
-      "total_announcements": 1
-    },
-    "PC1": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
-      "severity": "CRITICAL",
-      "published_at": "Thu, 24 Dec 2026 03:13:04 GMT",
-      "source_url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm",
-      "total_announcements": 1
-    },
-    "POW": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
-      "severity": "CRITICAL",
-      "published_at": "Thu, 24 Dec 2026 03:13:04 GMT",
-      "source_url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm",
-      "total_announcements": 1
-    },
-    "QTP": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
-      "severity": "CRITICAL",
-      "published_at": "Thu, 24 Dec 2026 03:13:04 GMT",
-      "source_url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm",
-      "total_announcements": 1
-    },
-    "REE": {
-      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "latest_title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
-      "severity": "CRITICAL",
-      "published_at": "Thu, 24 Dec 2026 03:13:04 GMT",
-      "source_url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm",
-      "total_announcements": 1
-    },
-    "NAB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Một cổ phiếu ngân hàng nguy cơ sắp bị loại khỏi rổ VNFinLead",
-      "severity": "INFO",
-      "published_at": "Thu, 24 Dec 2026 03:09:41 GMT",
-      "source_url": "https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm",
-      "total_announcements": 2
-    },
-    "VND": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Ba yếu tố giúp tỷ giá hạ nhiệt trước Tết Nguyên đán",
-      "severity": "INFO",
-      "published_at": "Mon, 28 Dec 2026 09:44:52 GMT",
-      "source_url": "https://vneconomy.vn/ba-yeu-to-giup-ty-gia-ha-nhiet-truoc-tet-nguyen-dan.htm",
-      "total_announcements": 1
-    },
     "VPB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
       "latest_title": "Chủ tịch VPBank rời danh sách tỷ phú thế giới",
       "severity": "INFO",
       "published_at": "Mon, 28 Dec 2026 14:36:47 +0700",
       "source_url": "https://vnexpress.net/chu-tich-vpbank-roi-danh-sach-ty-phu-the-gioi-5161020.html",
+      "total_announcements": 1
+    },
+    "HPG": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Dòng tiền tìm đến cổ phiếu thép",
+      "severity": "INFO",
+      "published_at": "Fri, 25 Dec 2026 15:45:42 +0700",
+      "source_url": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
+      "total_announcements": 1
+    },
+    "HSG": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Dòng tiền tìm đến cổ phiếu thép",
+      "severity": "INFO",
+      "published_at": "Fri, 25 Dec 2026 15:45:42 +0700",
+      "source_url": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
+      "total_announcements": 1
+    },
+    "NKG": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Dòng tiền tìm đến cổ phiếu thép",
+      "severity": "INFO",
+      "published_at": "Fri, 25 Dec 2026 15:45:42 +0700",
+      "source_url": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
       "total_announcements": 1
     }
   },
@@ -5303,6 +5247,66 @@
     {
       "market": "VIETNAM",
       "symbols": [
+        "FOX"
+      ],
+      "title": "Karofi mang năng lực chuyên sâu về nước và các giải pháp đột phá đến CES 2027",
+      "summary": "Theo thông cáo được đăng tải trên trang tin tức của đài truyền hình FOX 8 Cleveland (Mỹ), Karofi - chuyên gia hàng đầu về giải pháp nước sẽ giới thiệu hai nhóm giải pháp lọc tổng và lọc nước gia đình kết hợp pha chế tại ...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 15:30:00 +0700",
+      "source_url": "https://cafef.vn/karofi-mang-nang-luc-chuyen-sau-ve-nuoc-va-cac-giai-phap-dot-pha-den-ces-2027-188261229150328775.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "ACV"
+      ],
+      "title": "Ngoài Bamboo Airways, hãng hàng không nào đang nợ ACV?",
+      "summary": "ACV ghi nhận nhiều khoản phải thu lớn từ các hãng hàng không trong quý III, trong đó VietJet còn hơn 1.022 tỷ đồng, Pacific Airlines gần 877 tỷ đồng và Vietnam Airlines gần 346 tỷ đồng......",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 13:31:00 +0700",
+      "source_url": "https://cafef.vn/ngoai-bamboo-airways-hang-hang-khong-nao-dang-no-acv-188261229131250925.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "VND"
+      ],
+      "title": "IPA dùng 60 triệu cổ phiếu VND để góp vốn vào công ty con nào?",
+      "summary": "IPA hoàn tất việc đem 60 triệu cổ phiếu VND góp vốn vào CTCP IPA Living....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 08:20:00 +0700",
+      "source_url": "https://cafef.vn/ipa-dung-60-trieu-co-phieu-vnd-de-gop-von-vao-cong-ty-con-nao-188261229073837982.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "TNG"
+      ],
+      "title": "TNG chốt ngày tạm ứng cổ tức tiền mặt tỷ lệ 5%",
+      "summary": "Ngày 15/1/2027 tới đây, TNG sẽ chốt danh sách cổ đông để thực hiện tạm ứng cổ tức đợt 3 năm 2026 bằng tiền với tỷ lệ 5%....",
+      "event_type": "CO_TUC",
+      "severity": "WARNING",
+      "published_at": "Tue, 29 Dec 26 08:03:00 +0700",
+      "source_url": "https://cafef.vn/tng-chot-ngay-tam-ung-co-tuc-tien-mat-ty-le-5-188261229073731134.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HAG"
+      ],
+      "title": "Chủ tịch Đoàn Nguyên Đức đăng ký mua 50 triệu cổ phiếu HAG",
+      "summary": "Ông Đoàn Nguyên Đức- Chủ tịch HĐQT của HAGL, vừa đăng ký mua vào 50 triệu cổ phiếu HAG nhằm mục đích tăng tỷ lệ sở hữu....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 07:35:00 +0700",
+      "source_url": "https://cafef.vn/chu-tich-doan-nguyen-duc-dang-ky-mua-50-trieu-co-phieu-hag-188261229073555417.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
         "GAS"
       ],
       "title": "PV GAS khởi công kho cảng khí hóa lỏng lớn nhất cả nước hơn 30.000 tỷ đồng: Đắp 1,5 km đê chắn sóng, đón được tàu 123.000 tấn",
@@ -5351,16 +5355,74 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "HPG",
-        "HSG",
-        "NKG"
+        "VIC"
       ],
-      "title": "Doanh nghiệp xây dựng phân hóa lợi nhuận, ngành thép dự báo tăng trưởng mạnh",
-      "summary": "Đầu tư hạ tầng tiếp tục trở thành động lực tăng trưởng cho ngành xây dựng và thép trong năm 2026. Tuy nhiên, triển vọng lợi nhuận nhóm xây lắp có sự phân hóa rõ nét giữa các doanh nghiệp, trong khi Hòa Phát (HPG), Hoa Se...",
+      "title": "Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index hồi phục, tâm điểm bộ đôi cổ phiếu ngân hàng",
+      "summary": "Ở chiều ngược lại, VIC bị bán ròng gần 324 tỷ đồng, vượt xa các cổ phiếu còn lại....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 15:45:00 +0700",
+      "source_url": "https://cafef.vn/khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-hoi-phuc-tam-diem-bo-doi-co-phieu-ngan-hang-188261229153828308.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "PNJ"
+      ],
+      "title": "PNJ quay ngoắt 180 độ",
+      "summary": "Chỉ một ngày sau khi giảm hết biên độ, cổ phiếu PNJ bất ngờ tăng kịch trần, với hơn 2 triệu đơn vị chờ mua cuối phiên....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 15:17:00 +0700",
+      "source_url": "https://cafef.vn/pnj-quay-ngoat-180-do-188261229151707089.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "PNJ"
+      ],
+      "title": "Bất ngờ giá vàng PNJ",
+      "summary": "Giá bán vàng nhẫn PNJ hiện còn thấp hơn cả giá thu mua vàng nhẫn tại nhiều thương hiệu lớn trên thị trường....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 14:58:00 +0700",
+      "source_url": "https://cafef.vn/bat-ngo-gia-vang-pnj-188261229145724294.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "PNJ"
+      ],
+      "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
+      "summary": "Tổng giá trị quà tặng trong chương trình của PNJ lên tới hơn 800 triệu đồng....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 12:11:00 +0700",
+      "source_url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HCM"
+      ],
+      "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
+      "summary": "Theo ông Lê Hoàng Châu, Chủ tịch Hiệp hội bất động sản TP. HCM (HoREA), hiện nay, thị trường bất động sản vẫn phụ thuộc lớn vào tín dụng ngân hàng và vốn huy động từ khách hàng, trong khi các kênh vốn trung, dài hạn chưa...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 11:10:00 +0700",
+      "source_url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HHV"
+      ],
+      "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
+      "summary": "Tập đoàn Đèo Cả vừa đăng ký mua thêm 25 triệu cổ phiếu HHV. Động thái gia tăng tỷ lệ sở hữu của công ty mẹ thể hiện niềm tin vào triển vọng tăng trưởng dài hạn của HHV trong bối cảnh kết quả kinh doanh tiếp tục tăng trưở...",
       "event_type": "BCTC_KET_QUA_KINH_DOANH",
       "severity": "CRITICAL",
-      "published_at": "Sun, 27 Dec 26 13:34:00 +0700",
-      "source_url": "https://cafef.vn/doanh-nghiep-xay-dung-phan-hoa-loi-nhuan-nganh-thep-du-bao-tang-truong-manh-188261227133441879.chn"
+      "published_at": "Tue, 29 Dec 26 10:27:00 +0700",
+      "source_url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn"
     },
     {
       "market": "VIETNAM",
@@ -5427,24 +5489,48 @@
       "symbols": [
         "PNJ"
       ],
-      "title": "PNJ lại có biến ở công ty giám định kim cương",
-      "summary": "Nữ lãnh đạo có 36 năm gắn bó với PNJ vừa rời ghế Chủ tịch công ty giám định kim cương....",
+      "title": "Giá vàng miếng, vàng nhẫn trơn chiều 29/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+      "summary": "Giá vàng trong nước chiều ngày 29/12 tiếp tục duy trì ở mức 130,4 – 134,4 triệu đồng/lượng....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Sun, 27 Dec 26 21:30:00 +0700",
-      "source_url": "https://cafef.vn/pnj-lai-co-bien-o-cong-ty-giam-dinh-kim-cuong-188261227213032588.chn"
+      "published_at": "Tue, 29 Dec 26 13:43:00 +0700",
+      "source_url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-29-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261229014052565.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
-        "PNJ"
+        "SHB"
       ],
-      "title": "Giá vàng miếng, vàng nhẫn trơn sáng 29/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
-      "summary": "Giá vàng trong nước sáng 29/12 tiếp tục duy trì ở mức 130,4 – 134,4 triệu đồng/lượng. Trên thị trường quốc tế, giá vàng tiếp tục chịu áp lực và lùi về sát ngưỡng 3.590 USD/ounce....",
+      "title": "SHB ghi dấu với cú đúp giải thưởng từ Mastercard cho thẻ tín dụng cá nhân và doanh nghiệp 2026",
+      "summary": "Trong khuôn khổ Mastercard Customer Appreciation Dinner 2026, Ngân hàng TMCP Sài Gòn – Hà Nội (SHB) được Mastercard vinh danh ở hai hạng mục dành cho thẻ tín dụng cá nhân và thẻ tín dụng doanh nghiệp....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Tue, 29 Dec 26 01:40:00 +0700",
-      "source_url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-29-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261229014052565.chn"
+      "published_at": "Tue, 29 Dec 26 13:30:00 +0700",
+      "source_url": "https://cafef.vn/shb-ghi-dau-voi-cu-dup-giai-thuong-tu-mastercard-cho-the-tin-dung-ca-nhan-va-doanh-nghiep-2026-188261229115400515.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "VCB"
+      ],
+      "title": "Tổng Giám đốc Vietcombank đã mua khớp lệnh cổ phiếu VCB ở vùng giá thấp nhất 4 năm qua",
+      "summary": "Ước tính theo thị giá cổ phiếu VCB tại ngày thực hiện giao dịch, ông Lê Quang Vinh đã chi khoảng 835 triệu đồng để mua cổ phiếu ngân hàng do mình điều hành....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 12:00:00 +0700",
+      "source_url": "https://cafef.vn/tong-giam-doc-vietcombank-da-mua-khop-lenh-co-phieu-vcb-o-vung-gia-thap-nhat-4-nam-qua-188261229120120862.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "ACB"
+      ],
+      "title": "Từ công tác đến du lịch nước ngoài: Vì sao nên có ACB Visa Signature trong ví?",
+      "summary": "Đi ngắn ngày vì một sở thích riêng hay nối dài chuyến công tác để khám phá thành phố mới, một chiếc thẻ phù hợp sẽ giúp việc thanh toán linh hoạt hơn. Ngoài đặc quyền tại hơn 1200 phòng chờ sân bay, phí chuyển đối ngoại ...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 09:00:00 +0700",
+      "source_url": "https://cafef.vn/tu-cong-tac-den-du-lich-nuoc-ngoai-vi-sao-nen-co-acb-visa-signature-trong-vi-188261229090021697.chn"
     },
     {
       "market": "VIETNAM",
@@ -5573,73 +5659,84 @@
       "symbols": [
         "HCM"
       ],
-      "title": "Vikki Digital Bank mang đến trải nghiệm thanh toán số đa tiện ích mùa lễ hội",
-      "summary": "Tiếp nối chuỗi hoạt động hưởng ứng chương trình kích cầu tiêu dùng tại TP. HCM, Ngân hàng Số Vikki (Vikki Digital Bank) mang đến nhiều trải nghiệm mới cùng loạt ưu đãi ăn uống, giải trí dịp Giáng sinh và năm mới....",
+      "title": "Từ thiết kế đến tiện ích, Happy One Elite có gì trong tầm giá 55-60 triệu đồng/m²?",
+      "summary": "Happy One Elite tại Tam Bình, TP.HCM được giới thiệu với hệ thống 39 tiện ích nội khu, từ hồ bơi đáy kính, khu thể thao đến không gian xanh và vui chơi trẻ em....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Fri, 25 Dec 26 19:00:00 +0700",
-      "source_url": "https://cafef.vn/vikki-digital-bank-mang-den-trai-nghiem-thanh-toan-so-da-tien-ich-mua-le-hoi-188261225181551431.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "PNJ"
-      ],
-      "title": "Giá vàng miếng, vàng nhẫn trơn chiều 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Phú Quý và Bảo Tín Minh Châu",
-      "summary": "Chiều 25/12, Phú Quý hạ giá mua vào vàng miếng 500.000 đồng/lượng xuống 131 triệu đồng/lượng, trong khi giá vàng miếng và vàng nhẫn tại 5 thương hiệu còn lại không đổi so với buổi sáng. Thị trường Mỹ nghỉ lễ Giáng sinh, ...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Fri, 25 Dec 26 15:19:00 +0700",
-      "source_url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-25-12-tai-sjc-pnj-doji-bao-tin-manh-hai-phu-quy-va-bao-tin-minh-chau-188261225001812576.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "HCM",
-        "SHB"
-      ],
-      "title": "Cổ đông SHB đón \"song hỷ\": Cổ phiếu mua thêm được giao dịch từ 30/12, cổ tức bằng tiền mặt về ngay sau đó 1 tuần",
-      "summary": "Ngân hàng TMCP Sài Gòn – Hà Nội (SHB) công bố thông tin số cổ phiếu được phân phối cho cổ đông thực hiện quyền mua trong đợt tăng vốn năm 2026 dự kiến giao dịch trên Sở Giao dịch Chứng khoán TP.HCM (HOSE) từ ngày 30/12....",
-      "event_type": "CO_TUC",
-      "severity": "WARNING",
-      "published_at": "Fri, 25 Dec 26 12:52:00 +0700",
-      "source_url": "https://cafef.vn/co-dong-shb-don-song-hy-co-phieu-mua-them-duoc-giao-dich-tu-30-12-co-tuc-bang-tien-mat-ve-ngay-sau-do-1-tuan-188261225125242886.chn"
+      "published_at": "Tue, 29 Dec 26 14:30:00 +0700",
+      "source_url": "https://cafef.vn/tu-thiet-ke-den-tien-ich-happy-one-elite-co-gi-trong-tam-gia-55-60-trieu-dong-m-188261229140932792.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
         "HCM"
       ],
-      "title": "HoREA kiến nghị mở rộng tín dụng cho người mua nhà",
-      "summary": "Theo Hiệp hội Bất động sản TP HCM (HoREA), sức mua yếu cùng áp lực lãi suất thả nổi lên tới 14-15%/năm đang khiến thanh khoản thị trường trầm lắng đặt các doanh nghiệp trước áp lực ngày càng lớn về dòng vốn....",
+      "title": "Diện mạo mới tuyến đường ven biển gần 77 km nối TP.HCM với Lâm Đồng",
+      "summary": "Tuyến đường ven biển dài gần 77 km đang dần thay đổi diện mạo với nhiều đoạn mở rộng 6-8 làn xe, cầu mới và cầu cạn ven biển, hướng tới kết nối TP.HCM với Lâm Đồng....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Mon, 28 Dec 26 12:00:00 +0700",
-      "source_url": "https://cafef.vn/horea-kien-nghi-mo-rong-tin-dung-cho-nguoi-mua-nha-188261228110842695.chn"
+      "published_at": "Tue, 29 Dec 26 14:24:00 +0700",
+      "source_url": "https://cafef.vn/dien-mao-moi-tuyen-duong-ven-bien-gan-77-km-noi-tphcm-voi-lam-dong-188261229134609848.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
         "HCM"
       ],
-      "title": "Chưa đầy 10 ngày nữa, thành phố giàu nhất Việt Nam khởi công 3 tuyến metro dài gần 91 km, tổng vốn hơn 254.000 tỷ đồng",
-      "summary": "Ngày 4/1/2027, TP HCM dự kiến tổ chức khởi công cùng lúc 3 tuyến đường sắt đô thị gồm Bình Dương - Suối Tiên, Thủ Dầu Một - TP HCM và Tân Sơn Nhất - Phú Hữu....",
+      "title": "Happy One Elite: Những dự án đã bàn giao nói gì về năng lực Vạn Xuân Group?",
+      "summary": "Happy One Phú Hòa, Happy One Premier và Happy One Central đều đã đi qua các chặng triển khai, bàn giao nhà và trao sổ hồng cho cư dân. Với người mua đang tìm hiểu Happy One Elite tại TP.HCM, đây là cơ sở để đánh giá uy t...",
       "event_type": "NGHI_QUYET_HDQT_DU_AN",
       "severity": "INFO",
-      "published_at": "Mon, 28 Dec 26 10:35:00 +0700",
-      "source_url": "https://cafef.vn/chua-day-10-ngay-nua-thanh-pho-giau-nhat-viet-nam-khoi-cong-3-tuyen-metro-dai-gan-91-km-tong-von-hon-254000-ty-dong-188261228103530002.chn"
+      "published_at": "Tue, 29 Dec 26 12:30:00 +0700",
+      "source_url": "https://cafef.vn/happy-one-elite-nhung-du-an-da-ban-giao-noi-gi-ve-nang-luc-van-xuan-group-188261229100319203.chn"
     },
     {
       "market": "VIETNAM",
       "symbols": [
         "HCM"
       ],
-      "title": "Nhà phố TP.HCM ế khách, giá thuê vẫn vài trăm triệu/tháng",
-      "summary": "Nhiều căn nhà phố mặt tiền TP.HCM đóng cửa im lìm, kể cả trong mùa kinh doanh cao điểm cuối năm....",
+      "title": "Ngay tuần sau sẽ khởi công tuyến metro 148.000 tỷ đồng, đi qua 16 phường tại thành phố giàu nhất Việt Nam",
+      "summary": "Tuyến metro Thủ Dầu Một - TP.HCM đang được đẩy nhanh các thủ tục liên quan, triển khai đồng thời nhiều phần việc nhằm bảo đảm tiến độ khởi công vào ngày 4/1/2027, hướng tới hoàn thành vào cuối năm 2030....",
+      "event_type": "NGHI_QUYET_HDQT_DU_AN",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 11:11:00 +0700",
+      "source_url": "https://cafef.vn/ngay-tuan-sau-se-khoi-cong-tuyen-metro-148000-ty-dong-di-qua-16-phuong-tai-thanh-pho-giau-nhat-viet-nam-188261229110831307.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HCM"
+      ],
+      "title": "Đông Bắc TP.HCM - điểm sáng trên bản đồ bất động sản",
+      "summary": "Hạ tầng liên vùng tăng tốc, cùng nền tảng công nghiệp công nghệ cao đang mở ra dư địa phát triển nhà ở tại Đông Bắc TP.HCM. Tuy nhiên, để dòng tiền thực sự lựa chọn ở lại, lợi thế kết nối cần đi cùng pháp lý minh bạch và...",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Mon, 28 Dec 26 07:06:00 +0700",
-      "source_url": "https://cafef.vn/nha-pho-tphcm-e-khach-gia-thue-van-vai-tram-trieu-thang-18826122807062106.chn"
+      "published_at": "Tue, 29 Dec 26 08:00:00 +0700",
+      "source_url": "https://cafef.vn/dong-bac-tphcm-diem-sang-tren-ban-do-bat-dong-san-188261228215355363.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "HCM"
+      ],
+      "title": "Mitsubishi Corporation đồng hành cùng người Việt mua nhà không lo lãi suất đến năm 2031",
+      "summary": "TP.HCM, ngày 28/12/2026 – Mitsubishi Corporationchính thức công bố hai giải pháp hỗ trợ tài chính đặc biệt dành cho người mua căn hộ tại Monrei Saigon, “Thành phố Nước – Thủy liệu” đầu tiên tại Việt Nam. Thông qua chính ...",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Tue, 29 Dec 26 08:00:00 +0700",
+      "source_url": "https://cafef.vn/mitsubishi-corporation-dong-hanh-cung-nguoi-viet-mua-nha-khong-lo-lai-suat-den-nam-2031-188261228203014806.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "MBS"
+      ],
+      "title": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời",
+      "summary": "Theo MBS, năm 2027 là năm của sự phân hóa giữa các kênh tài sản. Lãi suất cao tiếp tục hạn chế dư địa tăng giá của cổ phiếu và bất động sản trong nửa đầu năm, trong khi vàng và trái phiếu chất lượng cao tạo thêm lựa chọn...",
+      "event_type": "ESOP_PHAT_HANH",
+      "severity": "WARNING",
+      "published_at": "Tue, 29 Dec 2026 04:25:36 GMT",
+      "source_url": "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm"
     },
     {
       "market": "VIETNAM",
@@ -5703,64 +5800,6 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "FPT",
-        "HPG",
-        "MBB",
-        "MSN",
-        "VIC"
-      ],
-      "title": "Khối ngoại bất ngờ gom hàng",
-      "summary": "Nhà đầu tư nước ngoài mua ròng 166,7 tỷ đồng. HPG dẫn đầu danh sách được mua ròng với 60,1 tỷ đồng, tiếp đến là FPT (43,7 tỷ đồng), MBB (32,7 tỷ đồng), MSN (31,3 tỷ đồng) và VIC (29 tỷ đồng)....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Fri, 25 Dec 2026 00:37:10 GMT",
-      "source_url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "KDH",
-        "PDR"
-      ],
-      "title": "Giá cổ phiếu giảm sâu liên tục, lãnh đạo doanh nghiệp cũng bắt đáy thất bại",
-      "summary": "Chỉ trong khoảng một tháng, hai lãnh đạo doanh nghiệp bất động sản đã chi gần 600 tỷ đồng để mua vào tổng cộng 40 triệu cổ phiếu KDH và PDR. Tuy nhiên, sau khoảng bốn tháng, diễn biến kém tích cực của thị giá khiến các k...",
-      "event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "severity": "CRITICAL",
-      "published_at": "Thu, 24 Dec 2026 09:27:13 GMT",
-      "source_url": "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "HDG",
-        "NT2",
-        "PC1",
-        "POW",
-        "QTP",
-        "REE"
-      ],
-      "title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
-      "summary": "Dự báo lợi nhuận các doanh nghiệp điện giảm 3% so với cùng kỳ. Trong đó, nhóm thủy điện và xây lắp như REE, HDG, PC1 kém khả quan; NT2, QTP có sản lượng huy động tốt nhưng dự kiến ghi nhận lợi nhuận giảm do các khoản bất...",
-      "event_type": "BCTC_KET_QUA_KINH_DOANH",
-      "severity": "CRITICAL",
-      "published_at": "Thu, 24 Dec 2026 03:13:04 GMT",
-      "source_url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "NAB"
-      ],
-      "title": "Một cổ phiếu ngân hàng nguy cơ sắp bị loại khỏi rổ VNFinLead",
-      "summary": "Mirae Asset cho rằng NAB nhiều khả năng rời rổ. Như vậy, VNFinLead dự kiến giảm từ 24 xuống 23 mã....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 24 Dec 2026 03:09:41 GMT",
-      "source_url": "https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
         "VND"
       ],
       "title": "Ba yếu tố giúp tỷ giá hạ nhiệt trước Tết Nguyên đán",
@@ -5817,18 +5856,6 @@
       "severity": "INFO",
       "published_at": "Thu, 24 Dec 2026 13:38:25 GMT",
       "source_url": "https://vneconomy.vn/techcombank-international-la-ngan-hang-dau-tien-cong-bo-duoc-chap-thuan-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam.htm"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "NAB"
-      ],
-      "title": "Nam A Bank thu hút hơn 10 định chế tài chính quốc tế cho khoản vay hợp vốn 100 triệu USD với UBOT",
-      "summary": "Ngân hàng TMCP Nam Á (Nam A Bank, HOSE: NAB) vừa đánh dấu bước tiến mới trong chiến lược mở rộng kết nối quốc tế khi thu hút sự quan tâm của hơn 10 định chế tài chính toàn cầu cho khoản vay hợp vốn đầu tiên quy mô lên đế...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Tue, 22 Dec 2026 04:48:45 GMT",
-      "source_url": "https://vneconomy.vn/nam-a-bank-thu-hut-hon-10-dinh-che-tai-chinh-quoc-te-cho-khoan-vay-hop-von-100-trieu-usd-voi-ubot.htm"
     },
     {
       "market": "VIETNAM",
