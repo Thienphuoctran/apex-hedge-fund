@@ -1,6 +1,6 @@
 {
   "session_date": "2026-12-29",
-  "recorded_at": "2026-12-29 14:57:36",
+  "recorded_at": "2026-12-29 23:24:53",
   "total_stocks_scanned": 145,
   "total_sectors_scanned": 18,
   "market_breadth": {
@@ -114,7 +114,7 @@
       "code": "LTG",
       "name": "Tập đoàn Lộc Trời",
       "price": 5300.0,
-      "rs_rating": 45,
+      "rs_rating": 44,
       "rejected_by": "Ban 4 VN (Quản trị Rủi ro Lô 100 CP)",
       "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 5,300 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 54136.87% tổng NAV (530,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
     }
