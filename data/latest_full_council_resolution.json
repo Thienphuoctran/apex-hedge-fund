@@ -1,7 +1,7 @@
 {
   "resolution_id": "APEX-COUNCIL-11DEPT-ADAPTIVE-2026-12-30",
-  "generated_at": "05:17:34 Thứ Tư, ngày 30/12/2026",
-  "execution_time_seconds": 19.18,
+  "generated_at": "10:53:53 Thứ Tư, ngày 30/12/2026",
+  "execution_time_seconds": 17.41,
   "account_id": "105C307855",
   "account_cash_vnd": 979.0,
   "account_nav_vnd": 20051117.0,
@@ -423,14 +423,14 @@
   "market_wide_scan_stats": {
     "total_stocks_scanned": 145,
     "total_sectors_covered": 18,
-    "pct_above_ma20": 6.2,
+    "pct_above_ma20": 5.5,
     "pct_above_ma200": 4.8,
     "emerging_rising_stocks_count": 0
   },
   "previous_session_continuity": {
     "has_previous_memory": true,
-    "last_session_date": "2026-12-29",
-    "what_we_did_last_session": "Phiên 2026-12-29: Hệ thống đã quét toàn diện 145 cổ phiếu thuộc 18 nhóm ngành trên 3 sàn HOSE/HNX/UPCoM. 10 Phòng ban đã họp tranh biện trực tiếp, loại bỏ thói quen chỉ nhìn vào 4 mã cũ (hạ bậc FPT do RS=18 gãy MA20, hạ bậc DGC do RS=22 yếu, loại MWG/FRT khỏi danh mục mua trực tiếp do 1 lô 100 CP chiếm >35% vốn 20M). Đã tuyển chọn bộ Tầm ngắm Vòng 2 đa ngành có RS 81-96 và BCTC hạng AAA/AA vừa khít quy mô vốn 20.16 triệu VNĐ.",
+    "last_session_date": "2026-12-30",
+    "what_we_did_last_session": "Phiên 2026-12-30: Hệ thống đã quét toàn diện 145 cổ phiếu thuộc 18 nhóm ngành trên 3 sàn HOSE/HNX/UPCoM. 10 Phòng ban đã họp tranh biện trực tiếp, loại bỏ thói quen chỉ nhìn vào 4 mã cũ (hạ bậc FPT do RS=18 gãy MA20, hạ bậc DGC do RS=22 yếu, loại MWG/FRT khỏi danh mục mua trực tiếp do 1 lô 100 CP chiếm >35% vốn 20M). Đã tuyển chọn bộ Tầm ngắm Vòng 2 đa ngành có RS 81-96 và BCTC hạng AAA/AA vừa khít quy mô vốn 20.16 triệu VNĐ.",
     "priority_watchlist": [],
     "rejected_stocks": [
       "FPT (Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,400 ₫) đang gãy dưới MA20 (50,320 ₫), sức mạnh giá RS rơi xuống 29/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 463738.51% NAV.)",
@@ -518,56 +518,56 @@
     {
       "code": "FPT",
       "name": "Tập đoàn FPT",
-      "price": 45400.0,
+      "price": 45300.0,
       "rs_rating": 29,
       "rejected_by": "Ban 3 VN (VSA/RS) & Ban 4 VN (Capital Fit)",
-      "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,400 ₫) đang gãy dưới MA20 (50,320 ₫), sức mạnh giá RS rơi xuống 29/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 463738.51% NAV."
+      "rejection_reason": "Hạ bậc khỏi danh sách mua ngay: Giá thực tế (45,300 ₫) đang gãy dưới MA20 (50,315 ₫), sức mạnh giá RS rơi xuống 29/99 (yếu hơn 82% thị trường), 1 lô 100 CP chiếm 462717.06% NAV."
     },
     {
       "code": "DGC",
       "name": "Tập đoàn Hóa chất Đức Giang",
       "price": 31000.0,
-      "rs_rating": 41,
+      "rs_rating": 42,
       "rejected_by": "Ban 3 VN (Wyckoff/RS)",
-      "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 41/99, giá 31,000 ₫ dưới MA20 32,598 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
+      "rejection_reason": "Tạm hoãn mua mới: Dù BCTC nhiều tiền mặt nhưng dòng tiền ngắn hạn đang yếu (RS = 42/99, giá 31,000 ₫ dưới MA20 32,598 ₫), tránh chôn vốn khi cổ phiếu chưa vào pha đẩy giá."
     },
     {
       "code": "MWG",
       "name": "Đầu tư Thế Giới Di Động",
-      "price": 65000.0,
+      "price": 64900.0,
       "rs_rating": 70,
       "rejected_by": "Ban 4 VN (Quản trị Rủi ro Lô 100 CP)",
-      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 65,000 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 663942.8% tổng NAV (6,500,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
+      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 64,900 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 662921.35% tổng NAV (6,490,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
     },
     {
       "code": "FRT",
       "name": "Bán lẻ Kỹ thuật số FPT (Long Châu)",
-      "price": 147000.0,
+      "price": 146600.0,
       "rs_rating": 96,
       "rejected_by": "Ban 4 VN (Quản trị Rủi ro Lô 100 CP)",
-      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 147,000 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 1501532.18% tổng NAV (14,700,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
+      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 146,600 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 1497446.37% tổng NAV (14,660,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
     },
     {
       "code": "DIG",
       "name": "Tổng Công ty Đầu tư Phát triển Xây dựng (DIC Corp)",
-      "price": 7720.0,
-      "rs_rating": 21,
+      "price": 7680.0,
+      "rs_rating": 22,
       "rejected_by": "Ban 4 VN (Quản trị Rủi ro Lô 100 CP)",
-      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 7,720 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 78855.98% tổng NAV (772,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
+      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 7,680 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 78447.4% tổng NAV (768,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
     },
     {
       "code": "DXG",
       "name": "Tập đoàn Đất Xanh",
-      "price": 9100.0,
-      "rs_rating": 34,
+      "price": 8900.0,
+      "rs_rating": 33,
       "rejected_by": "Ban 4 VN (Quản trị Rủi ro Lô 100 CP)",
-      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 9,100 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 92951.99% tổng NAV (910,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
+      "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 8,900 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 90909.09% tổng NAV (890,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
     },
     {
       "code": "LTG",
       "name": "Tập đoàn Lộc Trời",
       "price": 5300.0,
-      "rs_rating": 44,
+      "rs_rating": 43,
       "rejected_by": "Ban 4 VN (Quản trị Rủi ro Lô 100 CP)",
       "rejection_reason": "Loại khỏi rổ giải ngân trực tiếp của TK 20.16M VNĐ: Thị giá 5,300 ₫ khiến 1 lô tối thiểu 100 CP chiếm tới 54136.87% tổng NAV (530,000 ₫), vi phạm trần phân bổ rủi ro và không thể chia nhịp 30-40-30."
     }
