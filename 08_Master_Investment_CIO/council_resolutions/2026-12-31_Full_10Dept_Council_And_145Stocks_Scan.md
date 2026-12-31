@@ -1,6 +1,6 @@
 # BIÊN BẢN HỌP THƯỢNG ĐỈNH 11 ĐƠN VỊ ĐỘC LẬP & QUÉT TOÀN THỊ TRƯỜNG (145 MÃ / 18 NGÀNH)
 **Mã Nghị Quyết:** `APEX-COUNCIL-11DEPT-ADAPTIVE-2026-12-31`  
-**Thời điểm thực thi:** `14:46:19 Thứ Năm, ngày 31/12/2026` *(Thời gian xử lý: `19.21s`)*  
+**Thời điểm thực thi:** `23:06:29 Thứ Năm, ngày 31/12/2026` *(Thời gian xử lý: `23.71s`)*  
 **Tài khoản Chủ tịch:** TCBS `105C307855` — **NAV live:** `20,051,117 ₫` | **Tiền mặt:** `979 ₫` | **Đang giữ:** `0 CP (100% Cash)`  
 **Chế độ Thị trường sống:** `BEAR_WITH_SPRING_WATCH` (`VNI 1,688.79`, `Breadth>MA20 = 23.0%`)  
 
@@ -14,20 +14,20 @@
 | **02** | **Bán Lẻ & Phân Phối Hiện Đại** | 6 | **`46.3`** | `62.2` | `33.3%` | `-15.89%` | WEAKENING (Phân Hóa / Chững Lại) | **``** |
 | **03** | **Điện & Hạ Tầng Năng Lượng** | 7 | **`44.8`** | `74.1` | `14.3%` | `-4.09%` | WEAKENING (Phân Hóa / Chững Lại) | **`NT2, PC1, QTP`** |
 | **04** | **Dệt May Xuất Khẩu** | 5 | **`40.4`** | `65.4` | `20.0%` | `-12.68%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`VGT`** |
-| **05** | **Cảng Biển, Vận Tải Biển & Hàng Không** | 10 | **`36.2`** | `67.2` | `20.0%` | `-17.28%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`PVT, PVP, GMD`** |
+| **05** | **Cảng Biển, Vận Tải Biển & Hàng Không** | 10 | **`36.2`** | `67.2` | `20.0%` | `-17.33%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`PVT, PVP, GMD`** |
 | **06** | **Ngân Hàng TMCP** | 17 | **`33.1`** | `66.9` | `0.0%` | `-11.79%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`HDB, OCB, NAB`** |
 | **07** | **BĐS Khu Công Nghiệp & Cao Su** | 12 | **`29.0`** | `59.8` | `0.0%` | `-17.88%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`SIP, VGC, GVR`** |
-| **08** | **Hóa Chất Cơ Bản & Phân Bón** | 7 | **`28.2`** | `45.1` | `14.3%` | `-17.08%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`BFC, DPM, DCM`** |
+| **08** | **Hóa Chất Cơ Bản & Phân Bón** | 7 | **`28.2`** | `45.1` | `14.3%` | `-17.00%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`BFC, DPM, DCM`** |
 | **09** | **Bảo Hiểm Nhân Thọ & Phi Nhân Thọ** | 3 | **`27.3`** | `60.7` | `0.0%` | `-18.14%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`MIG`** |
 | **10** | **Thép & Kim Loại Công Nghiệp** | 6 | **`26.0`** | `57.7` | `0.0%` | `-11.55%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`HPG, TLH, NKG`** |
 | **11** | **Dầu Khí Thượng Nguồn & Phân Phối** | 6 | **`24.2`** | `53.8` | `0.0%` | `-25.34%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`BSR, GAS, PVS`** |
 | **12** | **Nông Nghiệp & Chăn Nuôi 3F** | 6 | **`24.1`** | `53.5` | `0.0%` | `-15.67%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`PAN, HAG`** |
 | **13** | **Thủy Sản Xuất Khẩu (Cá Tra & Tôm)** | 6 | **`23.9`** | `53.2` | `0.0%` | `-16.27%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`FMC`** |
 | **14** | **Chứng Khoán & Đầu Tư** | 13 | **`23.2`** | `47.2` | `0.0%` | `-14.68%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`SSI, MBS`** |
-| **15** | **Đầu Tư Công, Xây Dựng & Vật Liệu** | 11 | **`22.3`** | `44.5` | `0.0%` | `-17.32%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`CTD, PLC, FCN`** |
+| **15** | **Đầu Tư Công, Xây Dựng & Vật Liệu** | 11 | **`22.3`** | `44.5` | `0.0%` | `-17.13%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`CTD, PLC, FCN`** |
 | **16** | **Dược Phẩm & Bệnh Viện** | 5 | **`21.8`** | `48.4` | `0.0%` | `-21.07%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`DHG, TRA, IMP`** |
 | **17** | **Bất Động Sản Dân Cư & Đô Thị** | 12 | **`20.2`** | `34.8` | `8.3%` | `-18.96%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`VIC, VHM, DIG`** |
-| **18** | **Công Nghệ Thông Tin & Viễn Thông** | 7 | **`14.7`** | `32.6` | `0.0%` | `-18.05%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`ITD, CTR, VGI`** |
+| **18** | **Công Nghệ Thông Tin & Viễn Thông** | 7 | **`14.7`** | `32.6` | `0.0%` | `-18.07%` | LAGGING (Ngành Yếu / Dòng Tiền Rút Ra) | **`ITD, CTR, VGI`** |
 
 ---
 
