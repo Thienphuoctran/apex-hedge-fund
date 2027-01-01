@@ -1,18 +1,18 @@
 {
   "system_name": "APEX HEDGE FUND — UNIFIED EPISODIC MEMORY & TEMPORAL AWARENESS LEDGER",
-  "last_synchronized": "05:00:21 Thứ Sáu, ngày 01/01/2027",
+  "last_synchronized": "11:17:09 Thứ Sáu, ngày 01/01/2027",
   "temporal_awareness": {
-    "timestamp_iso": "2027-01-01T05:00:21.994068",
+    "timestamp_iso": "2027-01-01T11:17:09.282895",
     "date_str": "2027-01-01",
     "date_vn": "01/01/2027",
-    "time_vn": "05:00:21",
+    "time_vn": "11:17:09",
     "weekday_index": 4,
     "weekday_vn": "Thứ Sáu",
-    "full_time_label_vn": "05:00:21 Thứ Sáu, ngày 01/01/2027",
-    "market_phase": "PRE_MARKET_PREPARATION",
-    "market_phase_vn": "Trước giờ mở cửa phiên sáng (Thứ Sáu) — Chuẩn bị kế hoạch tác chiến",
-    "is_trading_hours": false,
-    "next_session_note": "Đợi qua 09:15 (sau ATO) để quan sát cung cầu thực chất."
+    "full_time_label_vn": "11:17:09 Thứ Sáu, ngày 01/01/2027",
+    "market_phase": "MORNING_SESSION",
+    "market_phase_vn": "Đang trong Phiên Sáng (Thứ Sáu) — Kỷ luật KHÔNG FOMO mua đuổi giá xanh",
+    "is_trading_hours": true,
+    "next_session_note": "Quan sát áp lực cung cầu; chờ nhịp hấp thụ chiều."
   },
   "current_situational_awareness": {
     "account_id": "105C307855",
