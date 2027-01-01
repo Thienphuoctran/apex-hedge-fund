@@ -1,6 +1,6 @@
 # RADAR CÔNG BỐ THÔNG TIN, BCTC & NGHỊ QUYẾT HĐQT (TOÀN THỊ TRƯỜNG 144+ MÃ TTCK VIỆT NAM)
-> **Thời gian quét:** 2027-01-01 03:29:54  
-> **Số sự kiện ghi nhận:** 54 thông báo  
+> **Thời gian quét:** 2027-01-01 08:37:04  
+> **Số sự kiện ghi nhận:** 43 thông báo  
 
 | Mã CK | Phân Loại Sự Kiện | Mức Độ | Tiêu Đề Công Bố | Nguồn Tin |
 | :--- | :---: | :---: | :--- | :---: |
@@ -22,8 +22,7 @@
 | **PNJ** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại | [Xem Link](https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn) |
 | **PNJ** | `NGHI_QUYET_HDQT_DU_AN` | ℹ️ TIN TỨC | PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1 | [Xem Link](https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn) |
 | **PNJ** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | PNJ “đắt hàng” | [Xem Link](https://cafef.vn/pnj-dat-hang-18826123015354361.chn) |
-| **PNJ** | `BCTC_KET_QUA_KINH_DOANH` | 🔥 BCTC MỚI | Giá cổ phiếu bán lẻ đi ngược với triển vọng lợi nhuận của doanh nghiệp | [Xem Link](https://cafef.vn/gia-co-phieu-ban-le-di-nguoc-voi-trien-vong-loi-nhuan-cua-doanh-nghiep-188261230100003461.chn) |
-| **CEO** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Chân dung nữ ứng viên thay thế CEO Mai Kiều Liên tại Vinamilk | [Xem Link](https://cafef.vn/chan-dung-nu-ung-vien-thay-the-ceo-mai-kieu-lien-tai-vinamilk-188261230095821479.chn) |
+| **PNJ** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Giá vàng miếng, vàng nhẫn 9999 sáng ngày 1/1 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải | [Xem Link](https://cafef.vn/gia-vang-mieng-vang-nhan-9999-sang-ngay-1-1-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-188270101072702202.chn) |
 | **ACB, SHB** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Ngày 31/12, gửi dưới 100 triệu đồng 12 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi? | [Xem Link](https://cafef.vn/ngay-31-12-gui-duoi-100-trieu-dong-12-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261231143842348.chn) |
 | **PNJ** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Giá vàng miếng, vàng nhẫn trơn chiều ngày 31/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu,... | [Xem Link](https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-ngay-31-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261231013733213.chn) |
 | **SHB, SHS** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Phó Chủ tịch SHB Đỗ Quang Vinh chia sẻ tại Phiên cấp cao Diễn đàn Kinh tế tư nhân Việt Nam 2026 | [Xem Link](https://cafef.vn/pho-chu-tich-shb-do-quang-vinh-chia-se-tai-phien-cap-cao-dien-dan-kinh-te-tu-nhan-viet-nam-2026-188261231101537376.chn) |
@@ -36,19 +35,9 @@
 | **VCB** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Từ 1/1/2027, tài khoản Vietcombank tự động trừ từ 18.000 đồng/tháng với những khách hàng sau | [Xem Link](https://cafef.vn/tu-1-1-2027-tai-khoan-vietcombank-tu-dong-tru-tu-18000-dong-thang-voi-nhung-khach-hang-sau-188261230145301552.chn) |
 | **PNJ** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Giá vàng miếng, vàng nhẫn trơn chiều 30/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu,... | [Xem Link](https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-30-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261230021652764.chn) |
 | **ACB** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Năm 2027, bạn sẽ tiết kiệm được nhiều hơn hay quản lý dòng tiền hiệu quả hơn? | [Xem Link](https://cafef.vn/nam-2027-ban-se-tiet-kiem-duoc-nhieu-hon-hay-quan-ly-dong-tien-hieu-qua-hon-188261229215042633.chn) |
-| **ACB, SHB** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Ngày 29/12, gửi dưới 100 triệu đồng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi? | [Xem Link](https://cafef.vn/ngay-29-12-gui-duoi-100-trieu-dong-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261229175821465.chn) |
 | **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Cận cảnh đường nghìn tỷ 'giải cứu' kẹt xe cửa ngõ TP.HCM trước ngày về đích | [Xem Link](https://cafef.vn/can-canh-duong-nghin-ty-giai-cuu-ket-xe-cua-ngo-tphcm-truoc-ngay-ve-dich-188261231132955264.chn) |
 | **HCM** | `NGHI_QUYET_HDQT_DU_AN` | ℹ️ TIN TỨC | Văn Phú sẽ có thêm 4 lô đất tại TP.HCM, mở rộng dư địa tăng trưởng tại thị trường phía Nam | [Xem Link](https://cafef.vn/van-phu-se-co-them-4-lo-dat-tai-tphcm-mo-rong-du-dia-tang-truong-tai-thi-truong-phia-nam-188261231095545739.chn) |
 | **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Từ phép cộng địa giới đến phép nhân giá trị và dấu ấn của Lê Phong tại siêu đô thị bậc nhất Việt Nam | [Xem Link](https://cafef.vn/tu-phep-cong-dia-gioi-den-phep-nhan-gia-tri-va-dau-an-cua-le-phong-tai-sieu-do-thi-bac-nhat-viet-nam-188261229210953769.chn) |
-| **DXG** | `NGHI_QUYET_HDQT_DU_AN` | ℹ️ TIN TỨC | Bluemarq Group (DXG) tính rót thêm 1.050 tỷ đồng vào chủ đầu tư Gem Sky World, The Privé | [Xem Link](https://cafef.vn/bluemarq-group-dxg-tinh-rot-them-1050-ty-dong-vao-chu-dau-tu-gem-sky-world-the-prive-188261231074116613.chn) |
-| **VHM, VIC** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật | [Xem Link](https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm) |
-| **VIC** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Quỹ ngoại: Định giá rẻ sẽ sớm trở thành động lực hỗ trợ thị trường trong năm 2027? | [Xem Link](https://vneconomy.vn/quy-ngoai-dinh-gia-re-se-som-tro-thanh-dong-luc-ho-tro-thi-truong-trong-nam-2027.htm) |
-| **MBS** | `ESOP_PHAT_HANH` | ⚠️ CHÚ Ý | Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời | [Xem Link](https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm) |
-| **ACB** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Năm 2027, bạn sẽ tiết kiệm được nhiều hơn hay quản lý dòng tiền hiệu quả hơn? | [Xem Link](https://vneconomy.vn/nam-2027-ban-se-tiet-kiem-duoc-nhieu-hon-hay-quan-ly-dong-tien-hieu-qua-hon.htm) |
-| **VND** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Ba yếu tố giúp tỷ giá hạ nhiệt trước Tết Nguyên đán | [Xem Link](https://vneconomy.vn/ba-yeu-to-giup-ty-gia-ha-nhiet-truoc-tet-nguyen-dan.htm) |
-| **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | SACOMBANK kiến tạo hạ tầng thanh toán, đồng hành phát triển giao thông xanh cùng TP.HCM | [Xem Link](https://vneconomy.vn/sacombank-kien-tao-ha-tang-thanh-toan-dong-hanh-phat-trien-giao-thong-xanh-cung-tphcm.htm) |
-| **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | VIFC-HCMC trao giấy phép thành lập và hoạt động cho Techcombank International | [Xem Link](https://vneconomy.vn/vifc-hcmc-trao-giay-phep-thanh-lap-va-hoat-dong-cho-techcombank-international.htm) |
-| **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Vikki Digital Bank mang đến trải nghiệm thanh toán số đa tiện ích mùa lễ hội | [Xem Link](https://vneconomy.vn/vikki-digital-bank-mang-den-trai-nghiem-thanh-toan-so-da-tien-ich-mua-le-hoi.htm) |
 | **PNJ** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | Chị gái cựu Giám đốc PNJ Lab rời Công ty Vàng bạc đá quý Phú Nhuận | [Xem Link](https://vnexpress.net/chi-gai-cuu-giam-doc-pnj-lab-roi-cong-ty-vang-bac-da-quy-phu-nhuan-5162448.html) |
 | **CEO, VIP** | `BCTC_KET_QUA_KINH_DOANH` | 🔥 BCTC MỚI | CEO công ty mẹ Gucci gọi khách VIP là 'kẻ điên' | [Xem Link](https://vnexpress.net/ceo-cong-ty-me-gucci-goi-khach-vip-la-ke-dien-5162076.html) |
 | **HCM** | `TIN_DOANH_NGHIEP` | ℹ️ TIN TỨC | TP HCM nhận gần 10 tỷ USD kiều hối dù biến động toàn cầu | [Xem Link](https://vnexpress.net/tp-hcm-nhan-gan-10-ty-usd-kieu-hoi-du-bien-dong-toan-cau-5162109.html) |

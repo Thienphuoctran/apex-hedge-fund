@@ -1,6 +1,6 @@
 # RADAR CÔNG BỐ THÔNG TIN & SEC EDGAR FILINGS (35 US LEADERS)
-> **Thời gian quét:** 2027-01-01 03:29:54  
-> **Số lượng hồ sơ ghi nhận:** 394 hồ sơ SEC chính thức  
+> **Thời gian quét:** 2027-01-01 08:37:04  
+> **Số lượng hồ sơ ghi nhận:** 392 hồ sơ SEC chính thức  
 
 | Ticker | Loại Form | Mức Độ | Ngày Nộp | Mô Tả Hồ Sơ | Đường Dẫn SEC |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -39,8 +39,8 @@
 | **MSFT** | `4` | ℹ️ INFO | 2026-12-11 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `4` | ℹ️ INFO | 2026-12-11 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
 | **MSFT** | `4` | ℹ️ INFO | 2026-12-11 | STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0000789019) |
-| **GOOGL** | `4` | ℹ️ INFO | 2026-12-29 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
-| **GOOGL** | `4` | ℹ️ INFO | 2026-12-29 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
+| **GOOGL** | `4` | ℹ️ INFO | 2026-12-31 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
+| **GOOGL** | `144` | ℹ️ INFO | 2026-12-31 | SEC Form 144 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-12-29 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-12-29 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
 | **GOOGL** | `4` | ℹ️ INFO | 2026-12-29 | 4 | [Xem SEC](https://www.sec.gov/edgar/browse/?CIK=0001652044) |
