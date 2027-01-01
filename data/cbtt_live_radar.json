@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2027-01-01T09:38:52.286452+00:00",
-  "scan_date": "2027-01-01",
+  "timestamp_utc": "2027-01-01T20:49:05.909753+00:00",
+  "scan_date": "2027-01-02",
   "total_us_filings_count": 393,
-  "total_vn_announcements_count": 49,
+  "total_vn_announcements_count": 47,
   "ticker_filing_summary": {
     "NVDA": {
       "latest_form": "4",
@@ -306,7 +306,7 @@
       "severity": "INFO",
       "published_at": "Thu, 31 Dec 26 13:29:00 +0700",
       "source_url": "https://cafef.vn/chu-sieu-du-an-do-thi-lan-bien-can-gio-duoc-cho-phep-khai-thac-85-trieu-m3-khoang-san-188261231133001606.chn",
-      "total_announcements": 9
+      "total_announcements": 8
     },
     "GAS": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -330,7 +330,7 @@
       "severity": "WARNING",
       "published_at": "Thu, 31 Dec 26 01:00:00 +0700",
       "source_url": "https://cafef.vn/bo-100-trieu-dong-vao-loat-co-phieu-ten-tuoi-tu-cuoi-nam-2025-co-ma-nay-con-53-trieu-co-ma-con-42-trieu-co-ma-chi-hon-20-trieu-dong-188261231010021745.chn",
-      "total_announcements": 10
+      "total_announcements": 8
     },
     "HSG": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -348,6 +348,14 @@
       "source_url": "https://cafef.vn/viettel-idc-khang-dinh-nang-luc-voi-18-giai-thuong-danh-hieu-trong-nam-2026-188261230201210033.chn",
       "total_announcements": 1
     },
+    "HDC": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Chủ tịch Hodeco và người thân bị bán giải chấp hơn 4 triệu cổ phiếu HDC",
+      "severity": "INFO",
+      "published_at": "Fri, 01 Jan 27 19:43:00 +0700",
+      "source_url": "https://cafef.vn/chu-tich-hodeco-va-nguoi-than-bi-ban-giai-chap-hon-4-trieu-co-phieu-hdc-188270101185834057.chn",
+      "total_announcements": 1
+    },
     "SSI": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
       "latest_title": "HD Securities ngày chào sàn: Thanh khoản “vô địch” thị trường, vốn hóa vượt ngưỡng 2 tỷ USD",
@@ -356,6 +364,22 @@
       "source_url": "https://cafef.vn/hd-securities-ngay-chao-san-thanh-khoan-vo-dich-thi-truong-von-hoa-vuot-nguong-2-ty-usd-18826123115311759.chn",
       "total_announcements": 1
     },
+    "ACB": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Lãi suất tiết kiệm ngày 1/1 tại ACB, SHB, LPBank, BIDV, Vietcombank,...: Gửi online 500 triệu, tiền lãi chênh bao nhiêu so với gửi tại quầy?",
+      "severity": "INFO",
+      "published_at": "Fri, 01 Jan 27 21:51:00 +0700",
+      "source_url": "https://cafef.vn/lai-suat-tiet-kiem-ngay-1-1-tai-acb-shb-lpbank-bidv-vietcombank-gui-online-500-trieu-tien-lai-chenh-bao-nhieu-so-voi-gui-tai-quay-18827010121512496.chn",
+      "total_announcements": 5
+    },
+    "SHB": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Lãi suất tiết kiệm ngày 1/1 tại ACB, SHB, LPBank, BIDV, Vietcombank,...: Gửi online 500 triệu, tiền lãi chênh bao nhiêu so với gửi tại quầy?",
+      "severity": "INFO",
+      "published_at": "Fri, 01 Jan 27 21:51:00 +0700",
+      "source_url": "https://cafef.vn/lai-suat-tiet-kiem-ngay-1-1-tai-acb-shb-lpbank-bidv-vietcombank-gui-online-500-trieu-tien-lai-chenh-bao-nhieu-so-voi-gui-tai-quay-18827010121512496.chn",
+      "total_announcements": 4
+    },
     "VCB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
       "latest_title": "VCB Money ra mắt EZMONEX: Gửi an tâm về nhà với ứng dụng chuyển tiền số từ Mỹ về Việt Nam",
@@ -363,22 +387,6 @@
       "published_at": "Fri, 01 Jan 27 09:05:00 +0700",
       "source_url": "https://cafef.vn/vcb-money-ra-mat-ezmonex-gui-an-tam-ve-nha-voi-ung-dung-chuyen-tien-so-tu-my-ve-viet-nam-188270101084820023.chn",
       "total_announcements": 3
-    },
-    "ACB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Ngày 31/12, gửi dưới 100 triệu đồng 12 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
-      "severity": "INFO",
-      "published_at": "Thu, 31 Dec 26 14:36:00 +0700",
-      "source_url": "https://cafef.vn/ngay-31-12-gui-duoi-100-trieu-dong-12-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261231143842348.chn",
-      "total_announcements": 3
-    },
-    "SHB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Ngày 31/12, gửi dưới 100 triệu đồng 12 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
-      "severity": "INFO",
-      "published_at": "Thu, 31 Dec 26 14:36:00 +0700",
-      "source_url": "https://cafef.vn/ngay-31-12-gui-duoi-100-trieu-dong-12-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261231143842348.chn",
-      "total_announcements": 2
     },
     "SHS": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -419,22 +427,6 @@
       "published_at": "Fri, 01 Jan 27 14:12:00 +0700",
       "source_url": "https://cafef.vn/cii-tiep-tuc-gom-co-phieu-pc1-nang-ty-le-so-huu-nhom-len-hon-17-188270101140131208.chn",
       "total_announcements": 1
-    },
-    "VHM": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
-      "severity": "INFO",
-      "published_at": "Thu, 31 Dec 2026 05:02:47 GMT",
-      "source_url": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm",
-      "total_announcements": 1
-    },
-    "VIC": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
-      "severity": "INFO",
-      "published_at": "Thu, 31 Dec 2026 05:02:47 GMT",
-      "source_url": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm",
-      "total_announcements": 2
     },
     "VND": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -5307,6 +5299,18 @@
     {
       "market": "VIETNAM",
       "symbols": [
+        "HDC"
+      ],
+      "title": "Chủ tịch Hodeco và người thân bị bán giải chấp hơn 4 triệu cổ phiếu HDC",
+      "summary": "Ông Đoàn Hữu Thuận- Chủ tịch HĐQT của Hodeco cùng vợ, 2 con trai và con dâu vừa bị công ty chứng khoán bán giải chấp tổng cộng gần 4,4 triệu cổ phiếu HDC....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Fri, 01 Jan 27 19:43:00 +0700",
+      "source_url": "https://cafef.vn/chu-tich-hodeco-va-nguoi-than-bi-ban-giai-chap-hon-4-trieu-co-phieu-hdc-188270101185834057.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
         "BSR"
       ],
       "title": "CTCK dự báo bất ngờ về lợi nhuận BSR sau năm bứt tốc",
@@ -5367,14 +5371,28 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "PNJ"
+        "ACB",
+        "SHB"
       ],
-      "title": "PNJ “đắt hàng”",
-      "summary": "Sau khi giảm sàn về 11.250 đồng, cổ phiếu PNJ đã hai phiên liên tiếp có thời điểm chạm giá trần....",
+      "title": "Lãi suất tiết kiệm ngày 1/1 tại ACB, SHB, LPBank, BIDV, Vietcombank,...: Gửi online 500 triệu, tiền lãi chênh bao nhiêu so với gửi tại quầy?",
+      "summary": "Khảo sát ngày đầu năm 2027 cho thấy có sự chênh lệch lãi suất giữa 2 kênh tiền gửi của các ngân hàng TMCP....",
       "event_type": "TIN_DOANH_NGHIEP",
       "severity": "INFO",
-      "published_at": "Wed, 30 Dec 26 15:45:00 +0700",
-      "source_url": "https://cafef.vn/pnj-dat-hang-18826123015354361.chn"
+      "published_at": "Fri, 01 Jan 27 21:51:00 +0700",
+      "source_url": "https://cafef.vn/lai-suat-tiet-kiem-ngay-1-1-tai-acb-shb-lpbank-bidv-vietcombank-gui-online-500-trieu-tien-lai-chenh-bao-nhieu-so-voi-gui-tai-quay-18827010121512496.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "ACB",
+        "SHB"
+      ],
+      "title": "Ngày 1/1, gửi dưới 100 triệu đồng 9 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
+      "summary": "Với khoản tiền gửi 90 triệu đồng trong ngày đầu tiên của năm 2027, khách hàng có thể nhận hơn 4,7 triệu đồng tiền lãi sau 9 tháng. Có 16 ngân hàng niêm yết lãi suất từ 6%/năm trở lên tại kỳ hạn này....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Fri, 01 Jan 27 17:23:00 +0700",
+      "source_url": "https://cafef.vn/ngay-1-1-gui-duoi-100-trieu-dong-9-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188270101172619242.chn"
     },
     {
       "market": "VIETNAM",
@@ -5525,18 +5543,6 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "PNJ"
-      ],
-      "title": "Giá vàng miếng, vàng nhẫn trơn chiều 30/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu,...",
-      "summary": "Giá vàng miếng SJC tại một số doanh nghiệp đã tăng trở lại 800.000 đồng/lượng ở cả hai chiều mua vào và bán ra....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Wed, 30 Dec 26 13:51:00 +0700",
-      "source_url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-30-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261230021652764.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
         "PC1"
       ],
       "title": "CII tiếp tục “gom” cổ phiếu PC1, nâng tỷ lệ sở hữu nhóm lên hơn 17%",
@@ -5557,43 +5563,6 @@
       "severity": "INFO",
       "published_at": "Thu, 31 Dec 26 15:29:00 +0700",
       "source_url": "https://cafef.vn/can-canh-duong-nghin-ty-giai-cuu-ket-xe-cua-ngo-tphcm-truoc-ngay-ve-dich-188261231132955264.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "HCM"
-      ],
-      "title": "HOSE công bố chỉ số VNPrime và VNStandard",
-      "summary": "Sở Giao dịch Chứng khoán TP.HCM (HOSE) công bố Quyết định ban hành Quy tắc Chỉ số Bảng cổ phiếu Chính (VNPrime) và Chỉ số Bảng cổ phiếu Tiêu chuẩn (VNStandard) phiên bản 1.0....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Fri, 01 Jan 2027 01:27:45 GMT",
-      "source_url": "https://vneconomy.vn/hose-cong-bo-chi-so-vnprime-va-vnstandard.htm"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "VHM",
-        "VIC"
-      ],
-      "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
-      "summary": "Gần như toàn bộ thời gian giao dịch của phiên sáng nay VN-Index “xanh” nhờ sự nâng đỡ từ nhóm cổ phiếu blue-chips. Tuy VIC và VHM tăng yếu nhưng cổ phiếu ngân hàng, chứng khoán đã thay thế kịp thời. Nền thanh khoản cực t...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 31 Dec 2026 05:02:47 GMT",
-      "source_url": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "VIC"
-      ],
-      "title": "Quỹ ngoại: Định giá rẻ sẽ sớm trở thành động lực hỗ trợ thị trường trong năm 2027?",
-      "summary": "Nếu loại trừ nhóm Vingroup, P/E thị trường ở mức 9,5 lần và P/B ở mức 1,40 lần. Ngay cả khi hệ số định giá chỉ phục hồi một phần, từ mức 9,2 lần (loại trừ VIC) lên 12,1 lần – tương ứng mức thấp hơn một độ lệch chuẩn so v...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 31 Dec 2026 02:11:51 GMT",
-      "source_url": "https://vneconomy.vn/quy-ngoai-dinh-gia-re-se-som-tro-thanh-dong-luc-ho-tro-thi-truong-trong-nam-2027.htm"
     },
     {
       "market": "VIETNAM",
