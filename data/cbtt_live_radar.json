@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2027-01-01T20:49:05.909753+00:00",
+  "timestamp_utc": "2027-01-02T01:44:14.913437+00:00",
   "scan_date": "2027-01-02",
   "total_us_filings_count": 393,
-  "total_vn_announcements_count": 47,
+  "total_vn_announcements_count": 49,
   "ticker_filing_summary": {
     "NVDA": {
       "latest_form": "4",
@@ -284,6 +284,30 @@
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=0000063908",
       "total_recent_filings": 11
     },
+    "CEO": {
+      "latest_event_type": "TIN_DOANH_NGHIEP",
+      "latest_title": "Điều hành 9 xí nghiệp, 134 xe bồn, cung cấp 8,8 triệu m³ bê tông, CEO Việt muốn xây hệ thống AI để yên tâm ăn cơm cùng gia đình",
+      "severity": "INFO",
+      "published_at": "Sat, 02 Jan 27 08:28:00 +0700",
+      "source_url": "https://cafef.vn/dieu-hanh-9-xi-nghiep-134-xe-bon-cung-cap-88-trieu-m-be-tong-ceo-viet-muon-xay-he-thong-ai-de-yen-tam-an-com-cung-gia-dinh-188270102082859808.chn",
+      "total_announcements": 7
+    },
+    "ACV": {
+      "latest_event_type": "CANH_BAO_RUI_RO",
+      "latest_title": "Hàng loạt lãnh đạo doanh nghiệp ACV, Hóa chất Đức Giang, PNJ-LAB bị khởi tố trong năm 2026: Riêng ngành điện có 5 chủ tịch HĐQT",
+      "severity": "RED_FLAG",
+      "published_at": "Sat, 02 Jan 27 08:28:00 +0700",
+      "source_url": "https://cafef.vn/hang-loat-lanh-dao-doanh-nghiep-acv-hoa-chat-duc-giang-pnj-lab-bi-khoi-to-trong-nam-2026-rieng-nganh-dien-co-5-chu-tich-hdqt-188270102082816166.chn",
+      "total_announcements": 1
+    },
+    "PNJ": {
+      "latest_event_type": "CANH_BAO_RUI_RO",
+      "latest_title": "Hàng loạt lãnh đạo doanh nghiệp ACV, Hóa chất Đức Giang, PNJ-LAB bị khởi tố trong năm 2026: Riêng ngành điện có 5 chủ tịch HĐQT",
+      "severity": "RED_FLAG",
+      "published_at": "Sat, 02 Jan 27 08:28:00 +0700",
+      "source_url": "https://cafef.vn/hang-loat-lanh-dao-doanh-nghiep-acv-hoa-chat-duc-giang-pnj-lab-bi-khoi-to-trong-nam-2026-rieng-nganh-dien-co-5-chu-tich-hdqt-188270102082816166.chn",
+      "total_announcements": 8
+    },
     "BSR": {
       "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
       "latest_title": "BSR dự kiến lợi nhuận trước thuế năm 2027 vượt 5.000 tỷ đồng",
@@ -292,21 +316,13 @@
       "source_url": "https://cafef.vn/bsr-du-kien-loi-nhuan-truoc-thue-nam-2027-vuot-5000-ty-dong-188270101121719251.chn",
       "total_announcements": 2
     },
-    "CEO": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "CEO VNG Kelly Wong thay nhà sáng lập Lê Hồng Minh làm Tổng giám đốc CTCP GreenNode",
-      "severity": "INFO",
-      "published_at": "Fri, 01 Jan 27 00:03:00 +0700",
-      "source_url": "https://cafef.vn/ceo-vng-kelly-wong-thay-nha-sang-lap-le-hong-minh-lam-tong-giam-doc-ctcp-greennode-188261231232947452.chn",
-      "total_announcements": 6
-    },
     "HCM": {
       "latest_event_type": "NGHI_QUYET_HDQT_DU_AN",
       "latest_title": "Chủ siêu dự án đô thị lấn biển Cần Giờ được cho phép khai thác 8,5 triệu m3 khoáng sản",
       "severity": "INFO",
       "published_at": "Thu, 31 Dec 26 13:29:00 +0700",
       "source_url": "https://cafef.vn/chu-sieu-du-an-do-thi-lan-bien-can-gio-duoc-cho-phep-khai-thac-85-trieu-m3-khoang-san-188261231133001606.chn",
-      "total_announcements": 8
+      "total_announcements": 7
     },
     "GAS": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -324,14 +340,6 @@
       "source_url": "https://cafef.vn/ree-lap-hai-cong-ty-de-lam-dien-gio-hon-21000-ty-dong-von-dieu-le-ban-dau-chi-80-ty-dong-188261231094859302.chn",
       "total_announcements": 1
     },
-    "PNJ": {
-      "latest_event_type": "CO_TUC",
-      "latest_title": "Bỏ 100 triệu đồng vào loạt cổ phiếu tên tuổi từ cuối năm 2025: Có mã nay còn 53 triệu, có mã còn 42 triệu, có mã chỉ hơn 20 triệu đồng",
-      "severity": "WARNING",
-      "published_at": "Thu, 31 Dec 26 01:00:00 +0700",
-      "source_url": "https://cafef.vn/bo-100-trieu-dong-vao-loat-co-phieu-ten-tuoi-tu-cuoi-nam-2025-co-ma-nay-con-53-trieu-co-ma-con-42-trieu-co-ma-chi-hon-20-trieu-dong-188261231010021745.chn",
-      "total_announcements": 8
-    },
     "HSG": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
       "latest_title": "Tập đoàn Hoa Sen của ông Lê Phước Vũ muốn mua lại tối đa 100 triệu cổ phiếu, giảm vốn điều lệ cả nghìn tỷ đồng",
@@ -340,12 +348,12 @@
       "source_url": "https://cafef.vn/tap-doan-hoa-sen-cua-ong-le-phuoc-vu-muon-mua-lai-toi-da-100-trieu-co-phieu-giam-von-dieu-le-ca-nghin-ty-dong-188261230212446759.chn",
       "total_announcements": 1
     },
-    "IDC": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "Viettel IDC khẳng định năng lực  với 18 giải thưởng, danh hiệu trong năm 2026",
-      "severity": "INFO",
-      "published_at": "Wed, 30 Dec 26 20:30:00 +0700",
-      "source_url": "https://cafef.vn/viettel-idc-khang-dinh-nang-luc-voi-18-giai-thuong-danh-hieu-trong-nam-2026-188261230201210033.chn",
+    "DBC": {
+      "latest_event_type": "BCTC_KET_QUA_KINH_DOANH",
+      "latest_title": "Dabaco (DBC) đặt mục tiêu doanh thu năm 2027 hơn 33.800 tỷ đồng, lợi nhuận sau thuế đạt 1.239 tỷ đồng",
+      "severity": "CRITICAL",
+      "published_at": "Sat, 02 Jan 27 08:25:00 +0700",
+      "source_url": "https://cafef.vn/dabaco-dbc-dat-muc-tieu-doanh-thu-nam-2027-hon-33800-ty-dong-loi-nhuan-sau-thue-dat-1239-ty-dong-188270101224516019.chn",
       "total_announcements": 1
     },
     "HDC": {
@@ -363,6 +371,14 @@
       "published_at": "Thu, 31 Dec 26 15:50:00 +0700",
       "source_url": "https://cafef.vn/hd-securities-ngay-chao-san-thanh-khoan-vo-dich-thi-truong-von-hoa-vuot-nguong-2-ty-usd-18826123115311759.chn",
       "total_announcements": 1
+    },
+    "MSB": {
+      "latest_event_type": "ESOP_PHAT_HANH",
+      "latest_title": "S&P Global Ratings đánh giá tích cực khuôn khổ trái phiếu bền vững của 2 ngân hàng Việt Nam",
+      "severity": "WARNING",
+      "published_at": "Sat, 02 Jan 27 06:52:00 +0700",
+      "source_url": "https://cafef.vn/sp-global-ratings-danh-gia-tich-cuc-khuon-kho-trai-phieu-ben-vung-cua-2-ngan-hang-viet-nam-188270101175246795.chn",
+      "total_announcements": 5
     },
     "ACB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -386,7 +402,7 @@
       "severity": "INFO",
       "published_at": "Fri, 01 Jan 27 09:05:00 +0700",
       "source_url": "https://cafef.vn/vcb-money-ra-mat-ezmonex-gui-an-tam-ve-nha-voi-ung-dung-chuyen-tien-so-tu-my-ve-viet-nam-188270101084820023.chn",
-      "total_announcements": 3
+      "total_announcements": 4
     },
     "SHS": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -395,14 +411,6 @@
       "published_at": "Thu, 31 Dec 26 11:30:00 +0700",
       "source_url": "https://cafef.vn/pho-chu-tich-shb-do-quang-vinh-chia-se-tai-phien-cap-cao-dien-dan-kinh-te-tu-nhan-viet-nam-2026-188261231101537376.chn",
       "total_announcements": 1
-    },
-    "MSB": {
-      "latest_event_type": "TIN_DOANH_NGHIEP",
-      "latest_title": "MSB đưa thẻ tín dụng M•Wave đến gần hơn với chủ hộ kinh doanh",
-      "severity": "INFO",
-      "published_at": "Thu, 31 Dec 26 11:00:00 +0700",
-      "source_url": "https://cafef.vn/msb-dua-the-tin-dung-mwave-den-gan-hon-voi-chu-ho-kinh-doanh-188261231103714225.chn",
-      "total_announcements": 4
     },
     "OCB": {
       "latest_event_type": "TIN_DOANH_NGHIEP",
@@ -5167,6 +5175,31 @@
     {
       "market": "VIETNAM",
       "symbols": [
+        "CEO"
+      ],
+      "title": "Điều hành 9 xí nghiệp, 134 xe bồn, cung cấp 8,8 triệu m³ bê tông, CEO Việt muốn xây hệ thống AI để yên tâm ăn cơm cùng gia đình",
+      "summary": "Từng sử dụng hơn 5 phần mềm quản lý nhưng dữ liệu vẫn phân tán, doanh nghiệp bê tông này đã bắt tay với một công ty công nghệ Việt để đưa AI vào điều hành....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Sat, 02 Jan 27 08:28:00 +0700",
+      "source_url": "https://cafef.vn/dieu-hanh-9-xi-nghiep-134-xe-bon-cung-cap-88-trieu-m-be-tong-ceo-viet-muon-xay-he-thong-ai-de-yen-tam-an-com-cung-gia-dinh-188270102082859808.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "ACV",
+        "PNJ"
+      ],
+      "title": "Hàng loạt lãnh đạo doanh nghiệp ACV, Hóa chất Đức Giang, PNJ-LAB bị khởi tố trong năm 2026: Riêng ngành điện có 5 chủ tịch HĐQT",
+      "summary": "Từ hàng không, xây dựng, hóa chất đến kinh doanh vàng bạc, đá quý, năm 2026 ghi nhận hàng loạt vụ án kinh tế liên quan đến lãnh đạo các doanh nghiệp tên tuổi trên thị trường....",
+      "event_type": "CANH_BAO_RUI_RO",
+      "severity": "RED_FLAG",
+      "published_at": "Sat, 02 Jan 27 08:28:00 +0700",
+      "source_url": "https://cafef.vn/hang-loat-lanh-dao-doanh-nghiep-acv-hoa-chat-duc-giang-pnj-lab-bi-khoi-to-trong-nam-2026-rieng-nganh-dien-co-5-chu-tich-hdqt-188270102082816166.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
         "BSR"
       ],
       "title": "BSR dự kiến lợi nhuận trước thuế năm 2027 vượt 5.000 tỷ đồng",
@@ -5275,26 +5308,14 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "IDC"
+        "DBC"
       ],
-      "title": "Viettel IDC khẳng định năng lực  với 18 giải thưởng, danh hiệu trong năm 2026",
-      "summary": "Với 18 giải thưởng, chứng nhận và danh hiệu năm 2026, nổi bật là chứng nhận DCOS:2021 cấp độ 4 tiên phong tại Việt Nam cho Trung tâm dữ liệu Hòa Lạc 3, Viettel IDC tiếp tục khẳng định năng lực hạ tầng số toàn diện, cho t...",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Wed, 30 Dec 26 20:30:00 +0700",
-      "source_url": "https://cafef.vn/viettel-idc-khang-dinh-nang-luc-voi-18-giai-thuong-danh-hieu-trong-nam-2026-188261230201210033.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
-        "PNJ"
-      ],
-      "title": "PNJ tìm thành viên độc lập HĐQT, hạn nhận hồ sơ đến ngày 10/1",
-      "summary": "PNJ dự kiến bầu bổ sung một thành viên độc lập HĐQT nhiệm kỳ 5 năm, trong khi danh tính ứng viên chưa được công bố....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Wed, 30 Dec 26 19:04:00 +0700",
-      "source_url": "https://cafef.vn/pnj-tim-thanh-vien-doc-lap-hdqt-han-nhan-ho-so-den-ngay-10-1-188261230190403347.chn"
+      "title": "Dabaco (DBC) đặt mục tiêu doanh thu năm 2027 hơn 33.800 tỷ đồng, lợi nhuận sau thuế đạt 1.239 tỷ đồng",
+      "summary": "CTCP Tập đoàn Dabaco Việt Nam (MCK: DBC) vừa thông qua kế hoạch sản xuất kinh doanh năm 2027 với mục tiêu doanh thu hơn 33.800 tỷ đồng và lợi nhuận sau thuế đạt 1.239 tỷ đồng....",
+      "event_type": "BCTC_KET_QUA_KINH_DOANH",
+      "severity": "CRITICAL",
+      "published_at": "Sat, 02 Jan 27 08:25:00 +0700",
+      "source_url": "https://cafef.vn/dabaco-dbc-dat-muc-tieu-doanh-thu-nam-2027-hon-33800-ty-dong-loi-nhuan-sau-thue-dat-1239-ty-dong-188270101224516019.chn"
     },
     {
       "market": "VIETNAM",
@@ -5367,6 +5388,18 @@
       "severity": "INFO",
       "published_at": "Wed, 30 Dec 26 21:11:00 +0700",
       "source_url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "MSB"
+      ],
+      "title": "S&P Global Ratings đánh giá tích cực khuôn khổ trái phiếu bền vững của 2 ngân hàng Việt Nam",
+      "summary": "Techcombank và MSB mở rộng huy động vốn bền vững, với khuôn khổ phát hành được S&P Global Ratings đánh giá phù hợp các nguyên tắc quốc tế, góp phần tăng tính minh bạch và đa dạng hóa nguồn vốn....",
+      "event_type": "ESOP_PHAT_HANH",
+      "severity": "WARNING",
+      "published_at": "Sat, 02 Jan 27 06:52:00 +0700",
+      "source_url": "https://cafef.vn/sp-global-ratings-danh-gia-tich-cuc-khuon-kho-trai-phieu-ben-vung-cua-2-ngan-hang-viet-nam-188270101175246795.chn"
     },
     {
       "market": "VIETNAM",
@@ -5555,18 +5588,6 @@
     {
       "market": "VIETNAM",
       "symbols": [
-        "HCM"
-      ],
-      "title": "Cận cảnh đường nghìn tỷ 'giải cứu' kẹt xe cửa ngõ TP.HCM trước ngày về đích",
-      "summary": "Sau gần 2 năm thi công, đường Nguyễn Thị Định (TP.HCM) dần hoàn thiện với mặt đường rộng 30 m, quy mô 6 làn xe, công trình dự kiến hoàn thành ngày 4/1/2027....",
-      "event_type": "TIN_DOANH_NGHIEP",
-      "severity": "INFO",
-      "published_at": "Thu, 31 Dec 26 15:29:00 +0700",
-      "source_url": "https://cafef.vn/can-canh-duong-nghin-ty-giai-cuu-ket-xe-cua-ngo-tphcm-truoc-ngay-ve-dich-188261231132955264.chn"
-    },
-    {
-      "market": "VIETNAM",
-      "symbols": [
         "ACB"
       ],
       "title": "Năm 2027, bạn sẽ tiết kiệm được nhiều hơn hay quản lý dòng tiền hiệu quả hơn?",
@@ -5611,6 +5632,18 @@
       "severity": "INFO",
       "published_at": "Sun, 27 Dec 2026 05:57:04 GMT",
       "source_url": "https://vneconomy.vn/vifc-hcmc-trao-giay-phep-thanh-lap-va-hoat-dong-cho-techcombank-international.htm"
+    },
+    {
+      "market": "VIETNAM",
+      "symbols": [
+        "VCB"
+      ],
+      "title": "Vietcombank ra mắt ứng dụng chuyển tiền từ Mỹ về Việt Nam",
+      "summary": "VCB Money ra mắt ứng dụng EZMonex, cho phép khách hàng chuyển tiền trực tuyến từ Mỹ về Việt Nam, theo dõi trạng thái giao dịch và lựa chọn phương thức nhận tiền phù hợp....",
+      "event_type": "TIN_DOANH_NGHIEP",
+      "severity": "INFO",
+      "published_at": "Sat, 02 Jan 2027 08:00:00 +0700",
+      "source_url": "https://vnexpress.net/vietcombank-ra-mat-ung-dung-chuyen-tien-tu-my-ve-viet-nam-5162695.html"
     },
     {
       "market": "VIETNAM",
